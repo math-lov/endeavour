@@ -8,12 +8,13 @@
     "en": "Solving a quadratic equation: three practical methods"
    },
    "body": {
-    "zh": "解一元二次方程的方法不只一種 —— 因式分解、二次公式、配方法，或者兩邊有相同因式時直接約簡。本課集中三個最實用的：\n① 因式分解（用計算機求根，再逆推因式）—— 唔需要硬做十字相乘；\n② 兩邊有相同因式時：先取「它 $=0$」得一個根，再在「它 $\\ne 0$」時約走它得另一個根；\n③ 二次公式 $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ —— 根是根式、或係數唔靚時用。\n方法一（計算機因式分解）：Casio fx-50FH II 按【FMLA 01】（或 fx-3650P II 執行 Prog 1），輸入 $a$、$b$、$c$ 求兩根。逆推口訣：分數根 $x=\\frac{p}{q}$ → 因式 $(qx-p)$；整數根 $x=k$ → 因式 $(x-k)$：\n{{math:0}}\n方法二（兩邊有相同因式）：分兩種情況就唔會漏根 ——\nⓐ 先假設那個共同因式 $=0$：它一定滿足方程（兩邊都變成 0），所以立即得到一個根；\nⓑ 其餘情況（它是 $\\ne 0$）才可以兩邊約走它，解剩下的一條一次方程，得到另一個根。\n✗ 錯（不分情況就直接約走 $x$）：{{math:1}} → 只剩 $x=-8$，$x=0$ 漏掉了\n✓ 對（先分情況）：{{math:2}}\n本課的 $(x-2t)(x-3t)=(6t-x)(x-3t)$ 就是這種：先取 $(x-3t)=0$ 得 $x=3t$；其餘情況約走 $(x-3t)$，得 $2x-8t=0$，即 $x=4t$ —— 兩根齊全。\n（「移項後抽公因式」係進階做法，對同學來說較難掌握，所以先學上面這個分情況的做法。）\n方法三（二次公式）：因式分解唔靚（根是根式）時用：{{math:3}}\n最後：不論用哪個方法，答案一定要寫齊所有根（「or」前後都要）。",
-    "en": "There is more than one way to solve a quadratic equation — factorisation, the quadratic formula, completing the square, or cancelling when both sides share the same factor. This lesson focuses on the three most useful:\n(1) factorisation (find the roots with the calculator, then work back to the factors) — no need to force the cross-method;\n(2) a factor on both sides: take it $=0$ first for one root, then cancel it for the other root;\n(3) the quadratic formula $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ — for surd roots or awkward coefficients.\nMethod 1 (calculator factorisation): on a Casio fx-50FH II press [FMLA 01] (or run Prog 1 on a fx-3650P II) and enter $a$, $b$, $c$ to get the two roots. Reverse rule: a fraction root $x=\\frac{p}{q}$ gives the factor $(qx-p)$; an integer root $x=k$ gives $(x-k)$:\n{{math:0}}\nMethod 2 (a factor on both sides): split it into two cases and no root is lost —\n(a) first assume that common factor $=0$: it always satisfies the equation (both sides become 0), so you get one root straight away;\n(b) for everything else (the factor is $\\ne 0$), you may cancel it and solve the remaining linear equation — that gives the other root.\n✗ Wrong (cancelling $x$ without splitting the cases): {{math:1}} → only $x=-8$ is left, $x=0$ is lost\n✓ Right (split the cases first): {{math:2}}\nThis lesson's $(x-2t)(x-3t)=(6t-x)(x-3t)$ is exactly that kind: take $(x-3t)=0$ to get $x=3t$; in the other case cancel $(x-3t)$ to get $2x-8t=0$, i.e. $x=4t$ — both roots kept.\n(“Move everything to one side and factor” is the advanced route — harder for students, so learn the two-case method above first.)\nMethod 3 (quadratic formula): use it when factorisation is not clean (surd roots): {{math:3}}\nFinally: whichever method you use, always write every root (both sides of “or”)."
+    "zh": "解一元二次方程的方法不只一種。本課集中三個最實用的，同時分清楚「卷一作答」與「卷二速解」的分工：\n① 因式分解（用計算機求根，再逆推因式）—— 毋須盲目嘗試十字相乘；\n② 兩邊有相同因式時：移項至同一側，使方程一端為 0，再整體提出公因式；\n③ 二次公式 $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ —— 當方程無法簡易因式分解（根涉及無理數或係數繁複）時使用。\n方法一（計算機因式分解）：Casio fx-50FH II 按【FMLA 01】（或 fx-3650P II 執行 Prog 1），輸入 $a$、$b$、$c$ 求兩根。逆推口訣：分數根 $x=\\frac{p}{q}$ → 因式 $(qx-p)$；整數根 $x=k$ → 因式 $(x-k)$：\n{{math:0}}\n方法二（兩邊有相同因式）—— 卷一標準做法：移項至同一側，令一端為 0，再整體提出公因式：\n{{math:2}}\n卷一只寫這三步就夠：移項、提公因式、令每個因式 $=0$。分解式寫得出來，方法分（1M）就到手，也不會出現「漏了其中一個根」的爭議。\n✗ 錯（未移項就直接兩邊約走 $x$）：{{math:1}} → 只剩 $x=-8$，$x=0$ 漏掉了\n〔卷二速解視角〕分情況討論：先取「公因式 $=0$」得一個根，再在「它 $\\ne 0$」時約走它得另一個根。這個想法在 MC 心算時很快（見 {{math:3}}），但卷一作答仍應以「移項＋提公因」書寫，避免被視為跳步。\n方法三（二次公式）：當方程無法簡易因式分解時使用：{{math:4}}\n最後：不論用哪個方法，答案一定要寫齊所有根（「or」前後都要）。",
+    "en": "There is more than one way to solve a quadratic equation. This lesson covers the three most useful, and it also separates “Paper 1 working” from “Paper 2 quick thinking”:\n(1) factorisation (find the roots with the calculator, then work back to the factors) — no need to grope for the cross-method;\n(2) the same factor on both sides: move every term to one side so that one side is 0, then take out the common factor;\n(3) the quadratic formula $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ — use it when the equation does not factorise neatly (surd roots or awkward coefficients).\nMethod 1 (calculator factorisation): on a Casio fx-50FH II press [FMLA 01] (or run Prog 1 on a fx-3650P II) and enter $a$, $b$, $c$. Reverse rule: a fraction root $x=\\frac{p}{q}$ gives $(qx-p)$; an integer root $x=k$ gives $(x-k)$:\n{{math:0}}\nMethod 2 (a factor on both sides) — the Paper 1 standard: move every term to one side, make that side 0, then factor out the common term:\n{{math:2}}\nThree lines are enough in Paper 1: move, factorise, set each factor to $0$. Once the factorisation is written down, the method mark (1M) is secure and there is no argument about a “lost root”.\n✗ Wrong (cancelling $x$ without moving first): {{math:1}} → only $x=-8$ is left, $x=0$ is lost\n[Paper 2 quick view] splitting into cases: take the common factor $=0$ for one root, then cancel it (when it is $\\ne 0$) for the other. This is fast mental work in an MC question (see {{math:3}}), but Paper 1 answers should still be written as “move, then factor out” to avoid looking like a skipped step.\nMethod 3 (quadratic formula): use it when the equation does not factorise neatly: {{math:4}}\nFinally: whichever method you use, always write every root (both sides of “or”)."
    },
    "math": [
     "3x^{2}-14x+8=0\n\\Rightarrow x=\\frac{2}{3}\\text{ or }4\n\\Rightarrow (3x-2)(x-4)=0",
     "x(2x+3)=x(x-5)\n\\Rightarrow 2x+3=x-5\n\\Rightarrow x=-8",
+    "x(2x+3)=x(x-5)\n\\Rightarrow x(2x+3)-x(x-5)=0\n\\Rightarrow x[(2x+3)-(x-5)]=0\n\\Rightarrow x(x+8)=0\n\\Rightarrow x=0\\text{ or }x=-8",
     "x(2x+3)=x(x-5)\n\\text{Case 1: }x=0:\\ \\text{both sides}=0\\ \\Rightarrow\\ x=0\n\\text{Case 2: }x\\ne 0:\\ 2x+3=x-5\\ \\Rightarrow\\ x=-8\n\\text{Roots: }x=0\\text{ or }-8",
     "x^{2}-4x-2=0\n\\Rightarrow x=\\frac{4\\pm\\sqrt{16+8}}{2}=\\frac{4\\pm 2\\sqrt{6}}{2}=2\\pm\\sqrt{6}"
    ],
@@ -32,8 +33,8 @@
     }
    ],
    "warn": {
-    "zh": "兩邊「約走」相同因式 ＝ 假設它 $\\ne 0$：不分情況就會漏掉「它 $=0$」那個根。做法：先取「公因式 $=0$」得一個根，再在「它 $\\ne 0$」時約走，取另一個根。答案務必寫齊所有根。",
-    "en": "“Cancelling” a factor that appears on both sides assumes it is $\\ne 0$: without splitting cases you lose the root “it $=0$”. Take the factor $=0$ for one root first, then cancel it for the other. Always write every root."
+    "zh": "兩邊「約走」相同因式 ＝ 假設它 $\\ne 0$：不分情況就會漏掉「它 $=0$」那個根。卷一請用標準做法：移項至同一側，令一端為 0，再整體提出公因式（分解式寫得出來，方法分最穩）。分情況討論只宜作卷二速解，不要當成長題的正規寫法。答案務必寫齊所有根。",
+    "en": "“Cancelling” a factor that appears on both sides assumes it is $\\ne 0$: without splitting cases the root “it $=0$” is lost. In Paper 1 use the standard method — move every term to one side, make that side 0, then factor out the common term. Splitting into cases is a Paper 2 shortcut, not the formal long-question working. Always write every root."
    }
   },
   {
@@ -44,12 +45,13 @@
     "en": "“$\\alpha$ is a root” means substituting it gives 0"
    },
    "body": {
-    "zh": "卷二最愛考這種題：已知一個根，要求另一條式子的值 —— 做法通常是兩步：① 寫下 $a\\alpha^{2}+b\\alpha+c=0$；② 把方程整理成「$\\alpha^{2}=$（一條含有 $\\alpha$ 的式子）」，再整塊代入目標式：那個式子是分數也可以 —— 分子整塊乘，約簡時每一項都要除。\n例：已知 $\\alpha$ 是方程 $x^{2}-4x-2=0$ 的一個根，求 $3+8\\alpha-2\\alpha^{2}$ 的值。{{math:0}}\n不需要求出 $\\alpha$ 的數值（它通常是無理數）；用「根」這個關係就夠。\n另一個例子：已知 $\\beta$ 是方程 $3\\beta^{2}-5\\beta-7=0$ 的一個根，求 $4+10\\beta-6\\beta^{2}$ 的值。{{math:1}}",
-    "en": "A Paper 2 favourite: given one root, find the value of another expression — usually two steps: (1) write down $a\\alpha^{2}+b\\alpha+c=0$; (2) rearrange the equation into $\\alpha^{2}=$ (an expression in $\\alpha$), then substitute that whole expression into the target; a fraction is fine — multiply the whole numerator, and divide every term when cancelling.\nExample: given that $\\alpha$ is a root of $x^{2}-4x-2=0$, find the value of $3+8\\alpha-2\\alpha^{2}$. {{math:0}}\nYou do not need the value of $\\alpha$ itself (it is usually irrational); the root relation is enough.\nAnother example: given that $\\beta$ is a root of $3\\beta^{2}-5\\beta-7=0$, find the value of $4+10\\beta-6\\beta^{2}$. {{math:1}}"
+    "zh": "卷二最愛考這種題：已知一個根，要求另一條式子的值 —— 做法通常是兩步：① 寫下 $a\\alpha^{2}+b\\alpha+c=0$；② 把方程整理成「$\\alpha^{2}=$（一條含有 $\\alpha$ 的式子）」，再整塊代入目標式：那個式子是分數也可以 —— 分子整塊乘，約簡時每一項都要除。\n例：已知 $\\alpha$ 是方程 $x^{2}-4x-2=0$ 的一個根，求 $3+8\\alpha-2\\alpha^{2}$ 的值。{{math:0}}\n不需要求出 $\\alpha$ 的數值（它通常是無理數）；用「根」這個關係就夠。\n另一個例子：已知 $\\beta$ 是方程 $3\\beta^{2}-5\\beta-7=0$ 的一個根，求 $4+10\\beta-6\\beta^{2}$ 的值。{{math:1}}\n同一題有兩種等價寫法，任選一種：\nⓐ 降次法：由方程解出 $\\alpha^{2}=4\\alpha+2$，再整塊代入目標式：{{math:2}}\nⓑ 模塊代入法（block substitution）：把 $\\alpha^{2}-4\\alpha$ 整塊當作 $2$，目標式提出 $-2$ 就完成 —— 上面第一個例子用的就是這種寫法，係數成比例時一行心算即可。\n兩種寫法答案一樣；考場上哪一種順手就用哪一種。",
+    "en": "A Paper 2 favourite: given one root, find the value of another expression — usually two steps: (1) write down $a\\alpha^{2}+b\\alpha+c=0$; (2) rearrange the equation into $\\alpha^{2}=$ (an expression in $\\alpha$), then substitute that whole expression into the target; a fraction is fine — multiply the whole numerator, and divide every term when cancelling.\nExample: given that $\\alpha$ is a root of $x^{2}-4x-2=0$, find the value of $3+8\\alpha-2\\alpha^{2}$. {{math:0}}\nYou do not need the value of $\\alpha$ itself (it is usually irrational); the root relation is enough.\nAnother example: given that $\\beta$ is a root of $3\\beta^{2}-5\\beta-7=0$, find the value of $4+10\\beta-6\\beta^{2}$. {{math:1}}\nThe same question can be written in two equivalent ways; use whichever feels natural:\n(a) reduce the degree: make $\\alpha^{2}=4\\alpha+2$ the subject, then substitute the whole expression: {{math:2}}\n(b) block substitution: treat $\\alpha^{2}-4\\alpha$ as a single block equal to $2$ and take out $-2$ from the target — that is what the first example above does, and it becomes one line of mental arithmetic when the coefficients are proportional.\nBoth give the same answer."
    },
    "math": [
     "\\alpha^{2}-4\\alpha-2=0\n\\Rightarrow \\alpha^{2}-4\\alpha=2\n\\Rightarrow 3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1",
-    "3\\beta^{2}-5\\beta-7=0\n\\Rightarrow \\beta^{2}=\\frac{5\\beta+7}{3}\n\\Rightarrow -6\\beta^{2}=-6\\cdot\\frac{5\\beta+7}{3}=-2(5\\beta+7)=-10\\beta-14\n\\Rightarrow 4+10\\beta-6\\beta^{2}=4+10\\beta-(10\\beta+14)=-10"
+    "3\\beta^{2}-5\\beta-7=0\n\\Rightarrow \\beta^{2}=\\frac{5\\beta+7}{3}\n\\Rightarrow -6\\beta^{2}=-6\\cdot\\frac{5\\beta+7}{3}=-2(5\\beta+7)=-10\\beta-14\n\\Rightarrow 4+10\\beta-6\\beta^{2}=4+10\\beta-(10\\beta+14)=-10",
+    "3+8\\alpha-2\\alpha^{2}=3+8\\alpha-2(4\\alpha+2)\n=3+8\\alpha-8\\alpha-4=-1"
    ],
    "vocab": [
     {
@@ -74,8 +76,8 @@
     "en": "The discriminant $\\Delta=b^{2}-4ac$: real, equal or no real roots"
    },
    "body": {
-    "zh": "先寫成 $ax^{2}+bx+c=0$，再算 $\\Delta=b^{2}-4ac$：{{math:0}}\n題目字眼對照：\n· 「有實根」→ $\\Delta\\ge 0$（包含等根，所以有等號）\n· 「有兩個相異實根」→ $\\Delta>0$\n· 「有等根／重根」→ $\\Delta=0$\n· 「無實根」→ $\\Delta<0$\n使用判別式，多數是用來求未知的係數（如下列例子中的 $k$），因為判別式是不會包含方程式中的未知數（如下列例子中的 $x$）。{{math:1}}",
-    "en": "Write the equation as $ax^{2}+bx+c=0$, then compute $\\Delta=b^{2}-4ac$: {{math:0}}\nMatching the wording:\n· “has real roots” → $\\Delta\\ge 0$ (equal roots count, so the equality is included)\n· “has two distinct real roots” → $\\Delta>0$\n· “has equal (repeated) roots” → $\\Delta=0$\n· “has no real roots” → $\\Delta<0$\nThe discriminant is mostly used to find an unknown coefficient (such as $k$ in the example below), because the discriminant never contains the unknown in the equation (such as $x$ in the example below). {{math:1}}"
+    "zh": "先寫成 $ax^{2}+bx+c=0$，再算 $\\Delta=b^{2}-4ac$：{{math:0}}\n題目字眼對照：\n· 「有實根」→ $\\Delta\\ge 0$（包含等根，所以有等號）\n· 「有兩個相異實根」→ $\\Delta>0$\n· 「有等根／重根」→ $\\Delta=0$\n· 「無實根」→ $\\Delta<0$\n特別留意：「有兩個相異實根」的「相異（distinct）」一票否決等號 —— 只可以寫 $\\Delta>0$；寫成 $\\Delta\\ge 0$ 會把「等根」也算進去。\n使用判別式，多數是用來求未知的係數（如下列例子中的 $k$），因為判別式是不會包含方程式中的未知數（如下列例子中的 $x$）。{{math:1}}",
+    "en": "Write the equation as $ax^{2}+bx+c=0$, then compute $\\Delta=b^{2}-4ac$: {{math:0}}\nMatching the wording:\n· “has real roots” → $\\Delta\\ge 0$ (equal roots count, so the equality is included)\n· “has two distinct real roots” → $\\Delta>0$\n· “has equal (repeated) roots” → $\\Delta=0$\n· “has no real roots” → $\\Delta<0$\nWatch the word “distinct”: it rules out the equality at once, so only $\\Delta>0$ is correct; $\\Delta\\ge 0$ would also count equal roots.\nThe discriminant is mostly used to find an unknown coefficient (such as $k$ in the example below), because the discriminant never contains the unknown in the equation (such as $x$ in the example below). {{math:1}}"
    },
    "math": [
     "\\Delta>0:\\ \\text{two distinct real roots}\n\\Delta=0:\\ \\text{equal roots}\n\\Delta<0:\\ \\text{no real roots}",
@@ -100,8 +102,8 @@
     }
    ],
    "warn": {
-    "zh": "最常見錯誤：忘記把方程搬成「$=0$」的標準形，令常數項寫錯（例如 $k=1$ 要搬過去變成 $k-1$）。",
-    "en": "The most common mistake: forgetting to rearrange into the “$=0$” standard form, so the constant term is wrong (e.g. $k=1$ must move across to become $k-1$)."
+    "zh": "最常見錯誤：忘記先移項整理成一端為「$=0$」的標準形，令常數項寫錯（例如 $k=1$ 要搬過去變成 $k-1$）。",
+    "en": "The most common mistake: forgetting to rearrange so that one side is “$=0$”, so the constant term is wrong (e.g. $k=1$ must move across to become $k-1$)."
    }
   },
   {
@@ -112,13 +114,14 @@
     "en": "Sum and product of roots, and $\\alpha^{2}+\\beta^{2}$"
    },
    "body": {
-    "zh": "如果 $\\alpha$、$\\beta$ 是方程 $ax^{2}+bx+c=0$ 的兩個根：\n{{math:0}}\n不用解方程（根通常是無理數，解出來也不漂亮）—— 用這兩個關係就夠。\n最常考的目標式：\n{{math:1}}\n例（本課第 4 題）：$x^{2}+kx-15=0$ 的根是 $\\alpha$ 與 $\\beta$，以 $k$ 表示 $\\alpha^{2}+\\beta^{2}$：\n{{math:2}}\n（延伸：$(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$；$\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$。）\n這一課的第 4、5 題就是考這一招（各 3 分）：(1M) 寫出 $\\alpha+\\beta$ 與 $\\alpha\\beta$、(1M) 用恆等式拆開 $\\alpha^{2}+\\beta^{2}$、(1A) 代入並寫出答案。",
-    "en": "If $\\alpha$ and $\\beta$ are the roots of $ax^{2}+bx+c=0$:\n{{math:0}}\nThere is no need to solve the equation (the roots are usually irrational) — these two relations are enough.\nThe most common target expression:\n{{math:1}}\nExample (question 4 of this lesson): the roots of $x^{2}+kx-15=0$ are $\\alpha$ and $\\beta$; express $\\alpha^{2}+\\beta^{2}$ in terms of $k$:\n{{math:2}}\n(Also useful: $(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$ and $\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$.)\nQuestions 4 and 5 of this lesson test exactly this routine (3 marks each): one mark for the sum and the product, one for the identity, and one for the final answer."
+    "zh": "如果 $\\alpha$、$\\beta$ 是方程 $ax^{2}+bx+c=0$ 的兩個根：\n{{math:0}}\n不用解方程（根通常是無理數，解出來也不漂亮）—— 用這兩個關係就夠。\n負號疊加時的寫法：把公式讀成「負（$x$ 的係數）除以 $a$」，再把係數連符號整塊放進去 —— 方程寫成 $2x^{2}-bx+8=0$ 時，$x$ 的係數是 $-b$：\n{{math:3}}\n最常考的目標式：\n{{math:1}}\n例（本課第 4 題）：$x^{2}+kx-15=0$ 的根是 $\\alpha$ 與 $\\beta$，以 $k$ 表示 $\\alpha^{2}+\\beta^{2}$：\n{{math:2}}\n（延伸：$(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$；$\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$。）\n這一課的第 4、5 題就是考這一招（各 3 分）：(1M) 寫出 $\\alpha+\\beta$ 與 $\\alpha\\beta$、(1M) 用恆等式拆開 $\\alpha^{2}+\\beta^{2}$、(1A) 代入並寫出答案。",
+    "en": "If $\\alpha$ and $\\beta$ are the roots of $ax^{2}+bx+c=0$:\n{{math:0}}\nThere is no need to solve the equation (the roots are usually irrational) — these two relations are enough.\nWhen two minus signs pile up, read the formula as “minus (coefficient of $x$) over $a$” and substitute the coefficient with its sign — for $2x^{2}-bx+8=0$ the coefficient of $x$ is $-b$:\n{{math:3}}\nThe most common target expression:\n{{math:1}}\nExample (question 4 of this lesson): the roots of $x^{2}+kx-15=0$ are $\\alpha$ and $\\beta$; express $\\alpha^{2}+\\beta^{2}$ in terms of $k$:\n{{math:2}}\n(Also useful: $(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$ and $\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$.)\nQuestions 4 and 5 of this lesson test exactly this routine (3 marks each): one mark for the sum and the product, one for the identity, and one for the final answer."
    },
    "math": [
     "\\alpha+\\beta=-\\frac{b}{a},\\ \\alpha\\beta=\\frac{c}{a}",
     "\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta",
-    "x^{2}+kx-15=0\n\\Rightarrow \\alpha+\\beta=-k,\\ \\alpha\\beta=-15\n\\Rightarrow \\alpha^{2}+\\beta^{2}=(-k)^{2}-2(-15)\n=k^{2}+30"
+    "x^{2}+kx-15=0\n\\Rightarrow \\alpha+\\beta=-k,\\ \\alpha\\beta=-15\n\\Rightarrow \\alpha^{2}+\\beta^{2}=(-k)^{2}-2(-15)\n=k^{2}+30",
+    "\\alpha+\\beta=-\\frac{\\text{coefficient of }x}{\\text{coefficient of }x^{2}}\n=-\\frac{-b}{2}=+\\frac{b}{2}"
    ],
    "vocab": [
     {
@@ -263,8 +266,8 @@
     "en": "Three forms of a straight line and the slope"
    },
    "body": {
-    "zh": "同一條直線可以寫成不同形式，認得三種就足夠應付本課：\n斜截式（一眼看到斜率與 $y$ 截距）：\n{{math:0}}\n點斜式（有一點＋斜率時最好用）：\n{{math:1}}\n一般式（題目只說「find the equation」時最穩）：\n{{math:2}}\n由兩點求斜率：\n{{math:3}}\n做題時先問自己「手上有甚麼」：有兩點 → 先求斜率；有一點＋斜率 → 用點斜式；有斜率＋$y$ 截距 → 直接寫斜截式；最後整理成一般式（習慣令 $x$ 的係數為正）。",
-    "en": "The same straight line can be written in several forms; three of them are enough for this lesson:\nSlope-intercept form (the slope and the $y$-intercept are visible at once):\n{{math:0}}\nPoint-slope form (best when you have one point and the slope):\n{{math:1}}\nGeneral form (safest when the question only says “find the equation”):\n{{math:2}}\nThe slope from two points:\n{{math:3}}\nStart every question by asking what you already have: two points → find the slope first; one point and the slope → use point-slope form; the slope and the $y$-intercept → write the slope-intercept form straight away; then tidy the answer into the general form with a positive coefficient of $x$."
+    "zh": "同一條直線可以寫成不同形式，認得三種就足夠應付本課：\n斜截式（一眼看到斜率與 $y$ 截距）：\n{{math:0}}\n點斜式（有一點＋斜率時最好用）：\n{{math:1}}\n一般式（題目只說「find the equation」時最穩）：\n{{math:2}}\n由兩點求斜率：\n{{math:3}}\n截距與交點是兩件事：截距（intercept）是一個數值 —— $x$ 截距是圖像與 $x$ 軸相交處的 $x$ 坐標值（例：$x$ 截距 $=0$、$5$），$y$ 截距同理。只有題目問「與 $x$ 軸的交點坐標（coordinates of the intersection with the $x$-axis）」時，才寫成 $(0,\\ 0)$、$(5,\\ 0)$。\n做題時先問自己「手上有甚麼」：有兩點 → 先求斜率；有一點＋斜率 → 用點斜式；有斜率＋$y$ 截距 → 直接寫斜截式；最後整理成一般式（習慣令 $x$ 的係數為正）。",
+    "en": "The same straight line can be written in several forms; three of them are enough for this lesson:\nSlope-intercept form (the slope and the $y$-intercept are visible at once):\n{{math:0}}\nPoint-slope form (best when you have one point and the slope):\n{{math:1}}\nGeneral form (safest when the question only says “find the equation”):\n{{math:2}}\nThe slope from two points:\n{{math:3}}\nAn intercept and a point of intersection are different things: an intercept is a number — the $x$-intercept is the $x$-coordinate where the graph meets the $x$-axis (for example $x$-intercept $=0$, $5$), and the same goes for the $y$-intercept. Only when the question asks for the “coordinates of the intersection with the $x$-axis” do you write $(0,\\ 0)$ and $(5,\\ 0)$.\nStart every question by asking what you already have: two points → find the slope first; one point and the slope → use point-slope form; the slope and the $y$-intercept → write the slope-intercept form straight away; then tidy the answer into the general form with a positive coefficient of $x$."
    },
    "math": [
     "y=mx+c",
@@ -287,7 +290,7 @@
     }
    ],
    "warn": {
-    "zh": "「點在直線上」＝ 該點的坐標代入方程之後等於 0 —— 忘記代入就無從入手。另外，代入負數一定要連括號：$x=-3$ 代入 $3x$ 是 $3(-3)=-9$，不是 $-9$ 與 $9$ 之間的混亂。",
+    "zh": "「點在直線上」＝ 該點的坐標代入方程之後等於 0 —— 忘記代入就無從入手。另外，題目問截距就寫數值，問交點坐標才寫 $(x,\\ y)$。代入負數一定要連括號：$x=-3$ 代入 $3x$ 是 $3(-3)=-9$，不是 $-9$ 與 $9$ 之間的混亂。",
     "en": "“A point lies on the line” means that substituting its coordinates gives 0 — without that substitution there is no way to start. Always keep the bracket for a negative value: $x=-3$ in $3x$ means $3(-3)=-9$."
    }
   },
@@ -534,8 +537,8 @@
     "en": "Cubic equations: rational, irrational and real roots"
    },
    "body": {
-    "zh": "三次方程 $f(x)=0$ 通常先抽一個因式，剩下一條二次方程，再用判別式判斷。\n{{math:0}}\n二次部分 $ax^{2}+bx+c=0$ 的判別式：\n{{math:1}}\n三種情況要分清楚：$\\Delta<0$ 代表二次部分沒有實根；$\\Delta$ 是完全平方數（例如 $49$、$64$）代表兩個有理根；$\\Delta>0$ 但不是完全平方數，代表兩個無理根（答案帶根號）。\n{{math:2}}\n所以「有無理根」和「無實根」是兩件完全不同的事，這是這一課最常見的混淆。",
-    "en": "To solve a cubic equation $f(x)=0$, find one linear factor first. Then solve the remaining quadratic equation using the discriminant:\n{{math:0}}\nFor the quadratic equation $ax^{2}+bx+c=0$, the discriminant is:\n{{math:1}}\nIdentify the three cases:\n(1) $\\Delta<0$: no real roots.\n(2) $\\Delta>0$ and $\\Delta$ is a perfect square: two rational roots.\n(3) $\\Delta>0$ but $\\Delta$ is not a perfect square: two irrational roots (roots with surds):\n{{math:2}}\n“Irrational roots” and “no real roots” have different meanings. Do not confuse them."
+    "zh": "三次方程 $f(x)=0$ 通常先抽一個因式，剩下一條二次方程，再用判別式判斷。\n{{math:0}}\n二次部分 $ax^{2}+bx+c=0$ 的判別式：\n{{math:1}}\n四種情況要分清楚：$\\Delta<0$ 代表二次部分沒有實根；$\\Delta>0$ 而 $\\Delta$ 是完全平方數（例如 $49$、$64$）代表兩個相異有理根；$\\Delta>0$ 但不是完全平方數，代表兩個無理根（答案帶根號）；$\\Delta=0$ 則是一個重根（重複的有理根）。\n前提：「完全平方數 $\\Rightarrow$ 有理根」只成立於二次部分各項係數皆為有理數（DSE 通常為整數）時；若係數本身帶根式（例如 $x^{2}-\\sqrt{2}x=0$），即使 $\\Delta$ 是平方數，根也不一定是有理數。\n{{math:2}}\n所以「有無理根」和「無實根」是兩件完全不同的事，這是這一課最常見的混淆。",
+    "en": "To solve a cubic equation $f(x)=0$, find one linear factor first. Then solve the remaining quadratic equation using the discriminant:\n{{math:0}}\nFor the quadratic equation $ax^{2}+bx+c=0$, the discriminant is:\n{{math:1}}\nIdentify the four cases:\n(1) $\\Delta<0$: no real roots.\n(2) $\\Delta>0$ and $\\Delta$ is a perfect square: two rational roots.\n(3) $\\Delta>0$ but $\\Delta$ is not a perfect square: two irrational roots (roots with surds);\n(4) $\\Delta=0$: a repeated (double) rational root.\nNote: “perfect square $\\Rightarrow$ rational roots” holds only when every coefficient of the quadratic part is rational (integers in the DSE). If a coefficient itself contains a surd (for example $x^{2}-\\sqrt{2}x=0$), a perfect-square $\\Delta$ does not guarantee rational roots:\n{{math:2}}\n“Irrational roots” and “no real roots” have different meanings. Do not confuse them."
    },
    "math": [
     "f(x)=(x-r)(ax^{2}+bx+c)",
@@ -750,11 +753,12 @@
     "en": "Percentage change: turn percentages into multipliers"
    },
    "body": {
-    "zh": "「增加 25%」＝ 乘 $1.25$；「減少 36%」＝ 乘 $0.64$（因為 $1-0.36=0.64$）。把每個量換成倍數，再代進關係式：\n{{math:0}}\n平方與平方根要一齊處理：$y$ 減少 36% 之後是 $0.64y$，而 $\\sqrt{0.64y}=0.8\\sqrt{y}$（因為 $0.8^{2}=0.64$）。\n最後把倍數變回百分數：$1.8$ ＝ 增加 $80\\%$；$0.64$ ＝ 減少 $36\\%$；$0.8$ ＝ 減少 $20\\%$。",
-    "en": "“Increased by 25%” means multiply by $1.25$; “decreased by 36%” means multiply by $0.64$ (since $1-0.36=0.64$). Replace every quantity by its multiplier, then substitute:\n{{math:0}}\nSquares and roots must be handled too: after a 36% decrease $y$ becomes $0.64y$, and $\\sqrt{0.64y}=0.8\\sqrt{y}$ (because $0.8^{2}=0.64$).\nFinally turn the multiplier back into a percentage: $1.8$ is an increase of $80\\%$, $0.64$ is a decrease of $36\\%$, and $0.8$ is a decrease of $20\\%$."
+    "zh": "「增加 25%」＝ 乘 $1.25$；「減少 36%」＝ 乘 $0.64$（因為 $1-0.36=0.64$）。把每個量換成倍數，再代進關係式：\n{{math:0}}\n平方與平方根要一齊處理：$y$ 減少 36% 之後是 $0.64y$，而 $\\sqrt{0.64y}=0.8\\sqrt{y}$（因為 $0.8^{2}=0.64$）。\n把倍數換回百分數的橋樑：{{math:1}}\n例如倍數 $1.8$：$(1.8-1)\\times100\\%=+80\\%$（正號＝增加）；倍數 $0.64$：$-36\\%$（負號＝減少）；倍數 $0.875$：$-12.5\\%$。有了這條式，小數位較多的倍數也不會靠估。\n最後把倍數變回百分數：$1.8$ ＝ 增加 $80\\%$；$0.64$ ＝ 減少 $36\\%$；$0.8$ ＝ 減少 $20\\%$。",
+    "en": "“Increased by 25%” means multiply by $1.25$; “decreased by 36%” means multiply by $0.64$ (since $1-0.36=0.64$). Replace every quantity by its multiplier, then substitute:\n{{math:0}}\nSquares and roots must be handled too: after a 36% decrease $y$ becomes $0.64y$, and $\\sqrt{0.64y}=0.8\\sqrt{y}$ (because $0.8^{2}=0.64$).\nThe bridge from a multiplier back to a percentage: {{math:1}}\nFor a multiplier of $1.8$: $(1.8-1)\\times100\\%=+80\\%$ (a plus sign means an increase); $0.64$ gives $-36\\%$ (a minus sign means a decrease); $0.875$ gives $-12.5\\%$. With this formula even awkward decimals are handled without guessing.\nFinally turn the multiplier back into a percentage: $1.8$ is an increase of $80\\%$, $0.64$ is a decrease of $36\\%$, and $0.8$ is a decrease of $20\\%$."
    },
    "math": [
-    "z=kxy^{2}\nz'=k(1.25x)(1.2y)^{2}\n=1.25\\times 1.44\\,kxy^{2}\n=1.8z"
+    "z=kxy^{2}\nz'=k(1.25x)(1.2y)^{2}\n=1.25\\times 1.44\\,kxy^{2}\n=1.8z",
+    "\\text{percentage change}=(\\text{new multiplier}-1)\\times100\\%"
    ],
    "vocab": [
     {

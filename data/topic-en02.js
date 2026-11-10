@@ -55,13 +55,14 @@ window.LEARN_TOPIC_EN02 = {
       "en": "Sum and product of roots, and $\\alpha^{2}+\\beta^{2}$"
      },
      "body": {
-      "zh": "如果 $\\alpha$、$\\beta$ 是方程 $ax^{2}+bx+c=0$ 的兩個根：\n{{math:0}}\n不用解方程（根通常是無理數，解出來也不漂亮）—— 用這兩個關係就夠。\n最常考的目標式：\n{{math:1}}\n例（本課第 4 題）：$x^{2}+kx-15=0$ 的根是 $\\alpha$ 與 $\\beta$，以 $k$ 表示 $\\alpha^{2}+\\beta^{2}$：\n{{math:2}}\n（延伸：$(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$；$\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$。）\n這一課的第 4、5 題就是考這一招（各 3 分）：(1M) 寫出 $\\alpha+\\beta$ 與 $\\alpha\\beta$、(1M) 用恆等式拆開 $\\alpha^{2}+\\beta^{2}$、(1A) 代入並寫出答案。",
-      "en": "If $\\alpha$ and $\\beta$ are the roots of $ax^{2}+bx+c=0$:\n{{math:0}}\nThere is no need to solve the equation (the roots are usually irrational) — these two relations are enough.\nThe most common target expression:\n{{math:1}}\nExample (question 4 of this lesson): the roots of $x^{2}+kx-15=0$ are $\\alpha$ and $\\beta$; express $\\alpha^{2}+\\beta^{2}$ in terms of $k$:\n{{math:2}}\n(Also useful: $(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$ and $\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$.)\nQuestions 4 and 5 of this lesson test exactly this routine (3 marks each): one mark for the sum and the product, one for the identity, and one for the final answer."
+      "zh": "如果 $\\alpha$、$\\beta$ 是方程 $ax^{2}+bx+c=0$ 的兩個根：\n{{math:0}}\n不用解方程（根通常是無理數，解出來也不漂亮）—— 用這兩個關係就夠。\n負號疊加時的寫法：把公式讀成「負（$x$ 的係數）除以 $a$」，再把係數連符號整塊放進去 —— 方程寫成 $2x^{2}-bx+8=0$ 時，$x$ 的係數是 $-b$：\n{{math:3}}\n最常考的目標式：\n{{math:1}}\n例（本課第 4 題）：$x^{2}+kx-15=0$ 的根是 $\\alpha$ 與 $\\beta$，以 $k$ 表示 $\\alpha^{2}+\\beta^{2}$：\n{{math:2}}\n（延伸：$(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$；$\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$。）\n這一課的第 4、5 題就是考這一招（各 3 分）：(1M) 寫出 $\\alpha+\\beta$ 與 $\\alpha\\beta$、(1M) 用恆等式拆開 $\\alpha^{2}+\\beta^{2}$、(1A) 代入並寫出答案。",
+      "en": "If $\\alpha$ and $\\beta$ are the roots of $ax^{2}+bx+c=0$:\n{{math:0}}\nThere is no need to solve the equation (the roots are usually irrational) — these two relations are enough.\nWhen two minus signs pile up, read the formula as “minus (coefficient of $x$) over $a$” and substitute the coefficient with its sign — for $2x^{2}-bx+8=0$ the coefficient of $x$ is $-b$:\n{{math:3}}\nThe most common target expression:\n{{math:1}}\nExample (question 4 of this lesson): the roots of $x^{2}+kx-15=0$ are $\\alpha$ and $\\beta$; express $\\alpha^{2}+\\beta^{2}$ in terms of $k$:\n{{math:2}}\n(Also useful: $(\\alpha-\\beta)^{2}=(\\alpha+\\beta)^{2}-4\\alpha\\beta$ and $\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}$.)\nQuestions 4 and 5 of this lesson test exactly this routine (3 marks each): one mark for the sum and the product, one for the identity, and one for the final answer."
      },
      "math": [
       "\\alpha+\\beta=-\\frac{b}{a},\\ \\alpha\\beta=\\frac{c}{a}",
       "\\alpha^{2}+\\beta^{2}=(\\alpha+\\beta)^{2}-2\\alpha\\beta",
-      "x^{2}+kx-15=0\n\\Rightarrow \\alpha+\\beta=-k,\\ \\alpha\\beta=-15\n\\Rightarrow \\alpha^{2}+\\beta^{2}=(-k)^{2}-2(-15)\n=k^{2}+30"
+      "x^{2}+kx-15=0\n\\Rightarrow \\alpha+\\beta=-k,\\ \\alpha\\beta=-15\n\\Rightarrow \\alpha^{2}+\\beta^{2}=(-k)^{2}-2(-15)\n=k^{2}+30",
+      "\\alpha+\\beta=-\\frac{\\text{coefficient of }x}{\\text{coefficient of }x^{2}}\n=-\\frac{-b}{2}=+\\frac{b}{2}"
      ],
      "vocab": [
       {
@@ -269,7 +270,7 @@ window.LEARN_TOPIC_EN02 = {
          "en": "(b) Set the discriminant to zero and solve"
         },
         "math": "900-36k=0\n\\Rightarrow 36k=900\n\\Rightarrow k=25",
-        "zh": "相等實根 ⇒ $\\Delta=0$：$36k=900$，所以 $k=25$。兩個答案一起寫：$k=4$ 或 $k=25$。",
+        "zh": "相等實根 ⇒ $\\Delta=0$：$36k=900$，所以 $k=25$。(a) 的答案是 $k=4$，(b) 的答案是 $k=25$。兩小題互相獨立，要分開寫（不要用「或」把兩個 $k$ 連起來，否則會被讀成同一條方程有兩個解）。",
         "en": "Equal roots means 900 - 36k = 0, hence 36k = 900 and k = 25.",
         "marking": "(1A)",
         "highlight": [
@@ -299,7 +300,7 @@ window.LEARN_TOPIC_EN02 = {
        }
       ],
       "tip": {
-       "zh": "「相等實根」＝ $\\Delta=0$。先把方程寫成標準形，再把 $a$、$b$、$c$ 連符號整塊代入 —— 二次項係數含 $k$ 時最容易漏。",
+       "zh": "「相等實根」＝ $\\Delta=0$。兩小題要分開作答（(a) $k=4$、(b) $k=25$），不要用「或」連寫。先把方程寫成標準形，再把 $a$、$b$、$c$ 連符號整塊代入 —— 二次項係數含 $k$ 時最容易漏。",
        "en": "Equal roots means the discriminant is zero. Write the equation in standard form first, then substitute a, b and c with their signs; a coefficient containing k is the easiest one to drop."
       },
       "alt": [
@@ -375,7 +376,7 @@ window.LEARN_TOPIC_EN02 = {
          "en": "(b) Identify a, b and c: here c is minus k"
         },
         "math": "(b)\\ a=9,\\ b=3,\\ c=-k\n\\Delta=3^{2}-4(9)(-k)\n=9+36k",
-        "zh": "「有兩個相異實根」＝$\\Delta>0$。$c=-k$，所以 $-4ac=-4(9)(-k)=+36k$ —— 負負得正，這一步最容易漏掉。",
+        "zh": "「有兩個相異實根」＝$\\Delta>0$：題目寫的是相異（distinct），所以用嚴格不等號，不可以寫 $\\ge 0$。$c=-k$，所以 $-4ac=-4(9)(-k)=+36k$ —— 負負得正，這一步最容易漏掉。",
         "en": "Two unequal real roots means the discriminant is positive. Since c = -k, the term -4ac becomes +36k; the double negative is the usual slip.",
         "marking": "(1M)"
        },
@@ -662,7 +663,7 @@ window.LEARN_TOPIC_EN02 = {
          "en": "Step 1 · Sum and product (the coefficient is minus b)"
         },
         "math": "\\alpha+\\beta=-\\frac{-b}{2}=\\frac{b}{2}\n\\alpha\\beta=\\frac{8}{2}=4",
-        "zh": "$a=2$、一次項係數是 $-b$（方程寫作 $-bx$），所以 $\\alpha+\\beta=-\\frac{-b}{2}=\\frac{b}{2}$；兩根之積 $\\alpha\\beta=\\frac{c}{a}=\\frac{8}{2}=4$。",
+        "zh": "$a=2$、一次項係數是 $-b$（方程寫作 $-bx$），把公式讀成「負（$x$ 的係數）除以 $a$」：$-(-b)\\div2=\\frac{b}{2}$，所以 $\\alpha+\\beta=\\frac{b}{2}$；兩根之積 $\\alpha\\beta=\\frac{c}{a}=\\frac{8}{2}=4$。",
         "en": "Here a = 2 and the coefficient of x is -b, so the sum of the roots is b over 2, and the product is 8 over 2, which is 4.",
         "marking": "(1M)"
        },

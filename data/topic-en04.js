@@ -165,8 +165,8 @@ window.LEARN_TOPIC_EN04 = {
       "en": "Cubic equations: rational, irrational and real roots"
      },
      "body": {
-      "zh": "三次方程 $f(x)=0$ 通常先抽一個因式，剩下一條二次方程，再用判別式判斷。\n{{math:0}}\n二次部分 $ax^{2}+bx+c=0$ 的判別式：\n{{math:1}}\n三種情況要分清楚：$\\Delta<0$ 代表二次部分沒有實根；$\\Delta$ 是完全平方數（例如 $49$、$64$）代表兩個有理根；$\\Delta>0$ 但不是完全平方數，代表兩個無理根（答案帶根號）。\n{{math:2}}\n所以「有無理根」和「無實根」是兩件完全不同的事，這是這一課最常見的混淆。",
-      "en": "To solve a cubic equation $f(x)=0$, find one linear factor first. Then solve the remaining quadratic equation using the discriminant:\n{{math:0}}\nFor the quadratic equation $ax^{2}+bx+c=0$, the discriminant is:\n{{math:1}}\nIdentify the three cases:\n(1) $\\Delta<0$: no real roots.\n(2) $\\Delta>0$ and $\\Delta$ is a perfect square: two rational roots.\n(3) $\\Delta>0$ but $\\Delta$ is not a perfect square: two irrational roots (roots with surds):\n{{math:2}}\n“Irrational roots” and “no real roots” have different meanings. Do not confuse them."
+      "zh": "三次方程 $f(x)=0$ 通常先抽一個因式，剩下一條二次方程，再用判別式判斷。\n{{math:0}}\n二次部分 $ax^{2}+bx+c=0$ 的判別式：\n{{math:1}}\n四種情況要分清楚：$\\Delta<0$ 代表二次部分沒有實根；$\\Delta>0$ 而 $\\Delta$ 是完全平方數（例如 $49$、$64$）代表兩個相異有理根；$\\Delta>0$ 但不是完全平方數，代表兩個無理根（答案帶根號）；$\\Delta=0$ 則是一個重根（重複的有理根）。\n前提：「完全平方數 $\\Rightarrow$ 有理根」只成立於二次部分各項係數皆為有理數（DSE 通常為整數）時；若係數本身帶根式（例如 $x^{2}-\\sqrt{2}x=0$），即使 $\\Delta$ 是平方數，根也不一定是有理數。\n{{math:2}}\n所以「有無理根」和「無實根」是兩件完全不同的事，這是這一課最常見的混淆。",
+      "en": "To solve a cubic equation $f(x)=0$, find one linear factor first. Then solve the remaining quadratic equation using the discriminant:\n{{math:0}}\nFor the quadratic equation $ax^{2}+bx+c=0$, the discriminant is:\n{{math:1}}\nIdentify the four cases:\n(1) $\\Delta<0$: no real roots.\n(2) $\\Delta>0$ and $\\Delta$ is a perfect square: two rational roots.\n(3) $\\Delta>0$ but $\\Delta$ is not a perfect square: two irrational roots (roots with surds);\n(4) $\\Delta=0$: a repeated (double) rational root.\nNote: “perfect square $\\Rightarrow$ rational roots” holds only when every coefficient of the quadratic part is rational (integers in the DSE). If a coefficient itself contains a surd (for example $x^{2}-\\sqrt{2}x=0$), a perfect-square $\\Delta$ does not guarantee rational roots:\n{{math:2}}\n“Irrational roots” and “no real roots” have different meanings. Do not confuse them."
      },
      "math": [
       "f(x)=(x-r)(ax^{2}+bx+c)",
@@ -1251,7 +1251,7 @@ window.LEARN_TOPIC_EN04 = {
          "en": "Step 6 · Conclude that the quadratic part has no real roots"
         },
         "math": "\\Delta<0\n\\Rightarrow 4x^{2}-x+3=0\n\\ \\text{has no real roots}",
-        "zh": "判別式 $-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。也就是說，三次方程的三個根之中，只有 $x=-3$ 這一個。",
+        "zh": "判別式 $-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。也就是說，$f(x)=0$ 的三個根之中，只有 $x=-3$ 是實根，其餘兩個為非實數根。",
         "en": "Since $\\Delta = -47 < 0$, the quadratic equation $4x^{2}-x+3=0$ has no real roots.",
         "marking": "(1A)"
        },
@@ -1260,9 +1260,9 @@ window.LEARN_TOPIC_EN04 = {
          "zh": "第 7 步 · 回應聲稱",
          "en": "Step 7 · State your decision on the claim"
         },
-        "math": "f(x)=0\\Rightarrow x=-3\\ \\text{only}\n\\therefore\\ \\text{disagree}",
-        "zh": "$f(x)=0$ 只有 $x=-3$ 一個根，而 $-3$ 是有理數，所以方程沒有兩個無理根，更沒有兩個根。聲稱不成立，答案是「不同意」。",
-        "en": "The only real root of $f(x)=0$ is $x = -3$, which is a rational number. The equation does not have two irrational roots. Therefore, I disagree with the claim.",
+        "math": "f(x)=0\\Rightarrow x=-3\\ (\\text{only real root})\n\\therefore\\ \\text{disagree}",
+        "zh": "考慮二次部分：判別式 $\\Delta=(-1)^{2}-4(4)(3)=-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。因此 $f(x)=0$ 只有一個實根 $x=-3$（$-3$ 是有理數），其餘兩個根為非實數根；方程沒有任何無理實根（無理根的數目是 0）。故不同意該聲稱。",
+        "en": "Consider the quadratic part: $\\Delta=(-1)^{2}-4(4)(3)=-47<0$, so $4x^{2}-x+3=0$ has no real roots. Hence $f(x)=0$ has exactly one real root, $x=-3$ (a rational number); the other two roots are non-real, and there is no irrational real root (the number of irrational roots is 0). Therefore we disagree with the claim.",
         "marking": "(1A)",
         "highlight": [
          "\\text{disagree}"

@@ -161,11 +161,12 @@ window.LEARN_TOPIC_EN05 = {
       "en": "Percentage change: turn percentages into multipliers"
      },
      "body": {
-      "zh": "「增加 25%」＝ 乘 $1.25$；「減少 36%」＝ 乘 $0.64$（因為 $1-0.36=0.64$）。把每個量換成倍數，再代進關係式：\n{{math:0}}\n平方與平方根要一齊處理：$y$ 減少 36% 之後是 $0.64y$，而 $\\sqrt{0.64y}=0.8\\sqrt{y}$（因為 $0.8^{2}=0.64$）。\n最後把倍數變回百分數：$1.8$ ＝ 增加 $80\\%$；$0.64$ ＝ 減少 $36\\%$；$0.8$ ＝ 減少 $20\\%$。",
-      "en": "“Increased by 25%” means multiply by $1.25$; “decreased by 36%” means multiply by $0.64$ (since $1-0.36=0.64$). Replace every quantity by its multiplier, then substitute:\n{{math:0}}\nSquares and roots must be handled too: after a 36% decrease $y$ becomes $0.64y$, and $\\sqrt{0.64y}=0.8\\sqrt{y}$ (because $0.8^{2}=0.64$).\nFinally turn the multiplier back into a percentage: $1.8$ is an increase of $80\\%$, $0.64$ is a decrease of $36\\%$, and $0.8$ is a decrease of $20\\%$."
+      "zh": "「增加 25%」＝ 乘 $1.25$；「減少 36%」＝ 乘 $0.64$（因為 $1-0.36=0.64$）。把每個量換成倍數，再代進關係式：\n{{math:0}}\n平方與平方根要一齊處理：$y$ 減少 36% 之後是 $0.64y$，而 $\\sqrt{0.64y}=0.8\\sqrt{y}$（因為 $0.8^{2}=0.64$）。\n把倍數換回百分數的橋樑：{{math:1}}\n例如倍數 $1.8$：$(1.8-1)\\times100\\%=+80\\%$（正號＝增加）；倍數 $0.64$：$-36\\%$（負號＝減少）；倍數 $0.875$：$-12.5\\%$。有了這條式，小數位較多的倍數也不會靠估。\n最後把倍數變回百分數：$1.8$ ＝ 增加 $80\\%$；$0.64$ ＝ 減少 $36\\%$；$0.8$ ＝ 減少 $20\\%$。",
+      "en": "“Increased by 25%” means multiply by $1.25$; “decreased by 36%” means multiply by $0.64$ (since $1-0.36=0.64$). Replace every quantity by its multiplier, then substitute:\n{{math:0}}\nSquares and roots must be handled too: after a 36% decrease $y$ becomes $0.64y$, and $\\sqrt{0.64y}=0.8\\sqrt{y}$ (because $0.8^{2}=0.64$).\nThe bridge from a multiplier back to a percentage: {{math:1}}\nFor a multiplier of $1.8$: $(1.8-1)\\times100\\%=+80\\%$ (a plus sign means an increase); $0.64$ gives $-36\\%$ (a minus sign means a decrease); $0.875$ gives $-12.5\\%$. With this formula even awkward decimals are handled without guessing.\nFinally turn the multiplier back into a percentage: $1.8$ is an increase of $80\\%$, $0.64$ is a decrease of $36\\%$, and $0.8$ is a decrease of $20\\%$."
      },
      "math": [
-      "z=kxy^{2}\nz'=k(1.25x)(1.2y)^{2}\n=1.25\\times 1.44\\,kxy^{2}\n=1.8z"
+      "z=kxy^{2}\nz'=k(1.25x)(1.2y)^{2}\n=1.25\\times 1.44\\,kxy^{2}\n=1.8z",
+      "\\text{percentage change}=(\\text{new multiplier}-1)\\times100\\%"
      ],
      "vocab": [
       {
@@ -1175,8 +1176,8 @@ window.LEARN_TOPIC_EN05 = {
          "en": "Step 4 · (b) Find the $x$-intercepts of $y=7f(x)$"
         },
         "math": "7f(x)=0\n\\Rightarrow 2x(x-5)=0\n\\Rightarrow x=0\\text{ or }5",
-        "zh": "圖像與 $x$ 軸相交即 $7f(x)=0$，也就是 $f(x)=0$：$2x^{2}-10x=2x(x-5)=0$，得 $x=0$ 或 $x=5$，截距是 $(0,0)$ 與 $(5,0)$。",
-        "en": "The graph meets the $x$-axis where $7f(x)=0$, i.e. $f(x)=0$: $2x^{2}-10x=2x(x-5)=0$, so $x=0$ or $x=5$; the intercepts are $(0,0)$ and $(5,0)$.",
+        "zh": "圖像與 $x$ 軸相交即 $7f(x)=0$，也就是 $f(x)=0$：$2x^{2}-10x=2x(x-5)=0$，得 $x=0$ 或 $x=5$。所以 $x$ 截距是 $0$ 與 $5$（截距是數值，不是坐標）；只有題目問「與 $x$ 軸的交點坐標」時，才寫 $(0,\\ 0)$ 與 $(5,\\ 0)$。",
+        "en": "The graph meets the $x$-axis where $7f(x)=0$, i.e. $f(x)=0$: $2x^{2}-10x=2x(x-5)=0$, so $x=0$ or $x=5$. The $x$-intercepts are therefore $0$ and $5$ (an intercept is a number, not a coordinate); write $(0,\\ 0)$ and $(5,\\ 0)$ only when the question asks for the coordinates of the intersections.",
         "marking": "(1A)",
         "highlight": [
          "0",
@@ -1189,7 +1190,7 @@ window.LEARN_TOPIC_EN05 = {
          "en": "Step 5 · (c) Rearrange and use the discriminant"
         },
         "math": "2x^{2}-10x-k=0\n\\Rightarrow \\Delta=100+8k>0",
-        "zh": "$f(x)=k$ 即 $2x^{2}-10x-k=0$。有兩個相異實根代表 $\\Delta>0$：$\\Delta=(-10)^{2}-4(2)(-k)=100+8k$。",
+        "zh": "$f(x)=k$ 即 $2x^{2}-10x-k=0$。題目寫「兩個相異實根（two distinct real roots）」，所以是嚴格不等號 $\\Delta>0$ —— 見到「實根」二字就寫 $\\ge$ 是這一題最常見的失分：$\\Delta=(-10)^{2}-4(2)(-k)=100+8k$。",
         "en": "$f(x)=k$ means $2x^{2}-10x-k=0$. Two distinct real roots mean $\\Delta>0$: $\\Delta=(-10)^{2}-4(2)(-k)=100+8k$.",
         "marking": "(1M)"
        },
@@ -1215,10 +1216,10 @@ window.LEARN_TOPIC_EN05 = {
         "en": "“Two distinct real roots” means $\\Delta>0$; the version with equality is “real roots” or “equal roots”. Using $\\ge$ wrongly includes $k=-12.5$."
        },
        {
-        "label": "(b) 只寫數字",
-        "labelEn": "Giving bare numbers in part (b)",
-        "zh": "問 $x$ 截距，寫成 $x=0$ 與 $x=5$（或座標 $(0,0)$、$(5,0)$）都可以，但要兩個；只寫「5」會漏了原點。",
-        "en": "For $x$-intercepts, write $x=0$ and $x=5$ (or the points $(0,0)$ and $(5,0)$). Both are needed — writing only 5 misses the origin."
+        "label": "把截距寫成坐標",
+        "labelEn": "Writing an intercept as coordinates",
+        "zh": "問 $x$ 截距，答案要寫數值 $0$ 與 $5$；$(0,\\ 0)$、$(5,\\ 0)$ 是「與 $x$ 軸的交點坐標」，不是截距。只有題目明問 coordinates of the intersection 時，才寫坐標。",
+        "en": "For $x$-intercepts give the numbers $0$ and $5$; $(0,\\ 0)$ and $(5,\\ 0)$ are the coordinates of the intersections, not intercepts. Use coordinate form only when the question asks for the coordinates."
        }
       ],
       "tip": {

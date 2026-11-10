@@ -55,8 +55,8 @@ window.LEARN_TOPIC_EN03 = {
       "en": "Three forms of a straight line and the slope"
      },
      "body": {
-      "zh": "同一條直線可以寫成不同形式，認得三種就足夠應付本課：\n斜截式（一眼看到斜率與 $y$ 截距）：\n{{math:0}}\n點斜式（有一點＋斜率時最好用）：\n{{math:1}}\n一般式（題目只說「find the equation」時最穩）：\n{{math:2}}\n由兩點求斜率：\n{{math:3}}\n做題時先問自己「手上有甚麼」：有兩點 → 先求斜率；有一點＋斜率 → 用點斜式；有斜率＋$y$ 截距 → 直接寫斜截式；最後整理成一般式（習慣令 $x$ 的係數為正）。",
-      "en": "The same straight line can be written in several forms; three of them are enough for this lesson:\nSlope-intercept form (the slope and the $y$-intercept are visible at once):\n{{math:0}}\nPoint-slope form (best when you have one point and the slope):\n{{math:1}}\nGeneral form (safest when the question only says “find the equation”):\n{{math:2}}\nThe slope from two points:\n{{math:3}}\nStart every question by asking what you already have: two points → find the slope first; one point and the slope → use point-slope form; the slope and the $y$-intercept → write the slope-intercept form straight away; then tidy the answer into the general form with a positive coefficient of $x$."
+      "zh": "同一條直線可以寫成不同形式，認得三種就足夠應付本課：\n斜截式（一眼看到斜率與 $y$ 截距）：\n{{math:0}}\n點斜式（有一點＋斜率時最好用）：\n{{math:1}}\n一般式（題目只說「find the equation」時最穩）：\n{{math:2}}\n由兩點求斜率：\n{{math:3}}\n截距與交點是兩件事：截距（intercept）是一個數值 —— $x$ 截距是圖像與 $x$ 軸相交處的 $x$ 坐標值（例：$x$ 截距 $=0$、$5$），$y$ 截距同理。只有題目問「與 $x$ 軸的交點坐標（coordinates of the intersection with the $x$-axis）」時，才寫成 $(0,\\ 0)$、$(5,\\ 0)$。\n做題時先問自己「手上有甚麼」：有兩點 → 先求斜率；有一點＋斜率 → 用點斜式；有斜率＋$y$ 截距 → 直接寫斜截式；最後整理成一般式（習慣令 $x$ 的係數為正）。",
+      "en": "The same straight line can be written in several forms; three of them are enough for this lesson:\nSlope-intercept form (the slope and the $y$-intercept are visible at once):\n{{math:0}}\nPoint-slope form (best when you have one point and the slope):\n{{math:1}}\nGeneral form (safest when the question only says “find the equation”):\n{{math:2}}\nThe slope from two points:\n{{math:3}}\nAn intercept and a point of intersection are different things: an intercept is a number — the $x$-intercept is the $x$-coordinate where the graph meets the $x$-axis (for example $x$-intercept $=0$, $5$), and the same goes for the $y$-intercept. Only when the question asks for the “coordinates of the intersection with the $x$-axis” do you write $(0,\\ 0)$ and $(5,\\ 0)$.\nStart every question by asking what you already have: two points → find the slope first; one point and the slope → use point-slope form; the slope and the $y$-intercept → write the slope-intercept form straight away; then tidy the answer into the general form with a positive coefficient of $x$."
      },
      "math": [
       "y=mx+c",
@@ -79,7 +79,7 @@ window.LEARN_TOPIC_EN03 = {
       }
      ],
      "warn": {
-      "zh": "「點在直線上」＝ 該點的坐標代入方程之後等於 0 —— 忘記代入就無從入手。另外，代入負數一定要連括號：$x=-3$ 代入 $3x$ 是 $3(-3)=-9$，不是 $-9$ 與 $9$ 之間的混亂。",
+      "zh": "「點在直線上」＝ 該點的坐標代入方程之後等於 0 —— 忘記代入就無從入手。另外，題目問截距就寫數值，問交點坐標才寫 $(x,\\ y)$。代入負數一定要連括號：$x=-3$ 代入 $3x$ 是 $3(-3)=-9$，不是 $-9$ 與 $9$ 之間的混亂。",
       "en": "“A point lies on the line” means that substituting its coordinates gives 0 — without that substitution there is no way to start. Always keep the bracket for a negative value: $x=-3$ in $3x$ means $3(-3)=-9$."
      }
     },
@@ -744,7 +744,7 @@ window.LEARN_TOPIC_EN03 = {
          "en": "Step 3 · Set up $AB=BC$ with $C(0,\\ c)$"
         },
         "math": "AB=\\sqrt{(-4-0)^{2}+[0-(-3)]^{2}}=\\sqrt{16+9}=5\nBC=|-3-c|\n-3-c=5\\ \\text{or}\\ -3-c=-5\\ (\\text{rejected})",
-        "zh": "先求 $AB$：$\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$（是 3-4-5 直角三角形）。設 $C(0,\\ c)$，則 $BC=|-3-c|$。由 $AB=BC$ 得 $-3-c=5$ 或 $-3-c=-5$；圖中 $C$ 在 $B$ 之下，所以 $c$ 比 $-3$ 更小，取 $-3-c=5$，另一個解 $c=2$（$B$ 之上）要捨去。",
+        "zh": "先求 $AB$：$\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$（是 3-4-5 直角三角形）。設 $C(0,\\ c)$，則 $BC=|-3-c|$。由 $AB=BC$ 得 $-3-c=5$ 或 $-3-c=-5$；由附圖可見，點 $C$ 位於點 $B(0,\\ -3)$ 的下方，因此點 $C$ 的 $y$ 坐標必須小於 $-3$（即 $c<-3$），故取 $-3-c=5$；另一個解 $c=2$（在 $B$ 之上）予以捨去（rejected）。",
         "en": "First $AB=\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$ (a 3-4-5 right triangle). Let $C(0,\\ c)$, then $BC=|-3-c|$. From $AB=BC$: $-3-c=5$ or $-3-c=-5$. The figure puts $C$ below $B$, so $c<-3$ and we take $-3-c=5$; the other solution $c=2$ (above $B$) is rejected.",
         "marking": "(1M)"
        },
@@ -873,9 +873,9 @@ window.LEARN_TOPIC_EN03 = {
          "en": "Step 3 · Use the area to find $B(0,\\ b)$"
         },
         "math": "\\frac{1}{2}\\times\\left(\\frac{20}{3}-b\\right)\\times10=50\n\\Rightarrow\\ \\frac{20}{3}-b=10",
-        "zh": "設 $B(0,\\ b)$。$\\triangle ABC$ 的底是 $y$ 軸上的 $AB={\\frac{20}{3}-b}$，高是 $C$ 到 $y$ 軸的距離 $=10$。面積：$\\frac{1}{2}\\times({\\frac{20}{3}-b})\\times10=50$，兩邊化簡得 ${\\frac{20}{3}-b}=10$，所以 $b={\\frac{20}{3}}-10=-{\\frac{10}{3}}$。$b$ 是負數才符合圖中 $B$ 在 $x$ 軸之下。",
-        "en": "Let $B(0,\\ b)$. The base of $\\triangle ABC$ is $AB={\\frac{20}{3}-b}$ on the $y$-axis, and the height is the distance from $C$ to the $y$-axis, which is 10. So $\\frac{1}{2}\\times({\\frac{20}{3}-b})\\times10=50$, giving ${\\frac{20}{3}-b}=10$ and $b=-{\\frac{10}{3}}$ — negative, matching $B$ below the $x$-axis in the figure.",
-        "marking": "(1A + 1A)",
+        "zh": "設 $B(0,\\ b)$。三點都在兩條坐標軸上，所以底與高都可以由坐標直接讀出：\n· 底：$A(0,\\ \\frac{20}{3})$ 與 $B(0,\\ b)$ 同在 $y$ 軸，線段 $AB$ 是鉛直底邊，長度＝兩點 $y$ 坐標相減＝$\\frac{20}{3}-b$；\n· 高：$C(10,\\ 0)$ 在 $x$ 軸上，由 $C$ 垂直引到 $y$ 軸的水平距離，就是 $C$ 的 $x$ 坐標的絕對值＝$10$。\n面積：$\\frac{1}{2}\\times(\\frac{20}{3}-b)\\times10=50$，化簡得 $\\frac{20}{3}-b=10$，所以 $b=\\frac{20}{3}-10=-\\frac{10}{3}$。$b$ 是負數才符合圖中 $B$ 在 $x$ 軸之下。",
+        "en": "Let $B$ be $(0,\\ b)$. All three vertices lie on the coordinate axes, so the base and the height can be read straight from the coordinates:\n• Base: $A(0,\\ \\frac{20}{3})$ and $B(0,\\ b)$ both lie on the $y$-axis, so $AB$ is a vertical base of length equal to the difference of the $y$-coordinates, $\\frac{20}{3}-b$.\n• Height: $C(10,\\ 0)$ lies on the $x$-axis, so the horizontal distance from $C$ to the $y$-axis is the absolute value of its $x$-coordinate, $10$.\nArea: $\\frac{1}{2}\\times(\\frac{20}{3}-b)\\times10=50$, which simplifies to $\\frac{20}{3}-b=10$, so $b=-\\frac{10}{3}$. A negative $b$ matches the figure, where $B$ lies below the $x$-axis.",
+        "marking": "(1M + 1A)",
         "highlight": [
          "B\\left(0,\\ -\\frac{10}{3}\\right)"
         ]

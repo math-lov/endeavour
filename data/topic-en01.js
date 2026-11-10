@@ -51,12 +51,13 @@ window.LEARN_TOPIC_EN01 = {
       "en": "Solving a quadratic equation: three practical methods"
      },
      "body": {
-      "zh": "解一元二次方程的方法不只一種 —— 因式分解、二次公式、配方法，或者兩邊有相同因式時直接約簡。本課集中三個最實用的：\n① 因式分解（用計算機求根，再逆推因式）—— 唔需要硬做十字相乘；\n② 兩邊有相同因式時：先取「它 $=0$」得一個根，再在「它 $\\ne 0$」時約走它得另一個根；\n③ 二次公式 $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ —— 根是根式、或係數唔靚時用。\n方法一（計算機因式分解）：Casio fx-50FH II 按【FMLA 01】（或 fx-3650P II 執行 Prog 1），輸入 $a$、$b$、$c$ 求兩根。逆推口訣：分數根 $x=\\frac{p}{q}$ → 因式 $(qx-p)$；整數根 $x=k$ → 因式 $(x-k)$：\n{{math:0}}\n方法二（兩邊有相同因式）：分兩種情況就唔會漏根 ——\nⓐ 先假設那個共同因式 $=0$：它一定滿足方程（兩邊都變成 0），所以立即得到一個根；\nⓑ 其餘情況（它是 $\\ne 0$）才可以兩邊約走它，解剩下的一條一次方程，得到另一個根。\n✗ 錯（不分情況就直接約走 $x$）：{{math:1}} → 只剩 $x=-8$，$x=0$ 漏掉了\n✓ 對（先分情況）：{{math:2}}\n本課的 $(x-2t)(x-3t)=(6t-x)(x-3t)$ 就是這種：先取 $(x-3t)=0$ 得 $x=3t$；其餘情況約走 $(x-3t)$，得 $2x-8t=0$，即 $x=4t$ —— 兩根齊全。\n（「移項後抽公因式」係進階做法，對同學來說較難掌握，所以先學上面這個分情況的做法。）\n方法三（二次公式）：因式分解唔靚（根是根式）時用：{{math:3}}\n最後：不論用哪個方法，答案一定要寫齊所有根（「or」前後都要）。",
-      "en": "There is more than one way to solve a quadratic equation — factorisation, the quadratic formula, completing the square, or cancelling when both sides share the same factor. This lesson focuses on the three most useful:\n(1) factorisation (find the roots with the calculator, then work back to the factors) — no need to force the cross-method;\n(2) a factor on both sides: take it $=0$ first for one root, then cancel it for the other root;\n(3) the quadratic formula $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ — for surd roots or awkward coefficients.\nMethod 1 (calculator factorisation): on a Casio fx-50FH II press [FMLA 01] (or run Prog 1 on a fx-3650P II) and enter $a$, $b$, $c$ to get the two roots. Reverse rule: a fraction root $x=\\frac{p}{q}$ gives the factor $(qx-p)$; an integer root $x=k$ gives $(x-k)$:\n{{math:0}}\nMethod 2 (a factor on both sides): split it into two cases and no root is lost —\n(a) first assume that common factor $=0$: it always satisfies the equation (both sides become 0), so you get one root straight away;\n(b) for everything else (the factor is $\\ne 0$), you may cancel it and solve the remaining linear equation — that gives the other root.\n✗ Wrong (cancelling $x$ without splitting the cases): {{math:1}} → only $x=-8$ is left, $x=0$ is lost\n✓ Right (split the cases first): {{math:2}}\nThis lesson's $(x-2t)(x-3t)=(6t-x)(x-3t)$ is exactly that kind: take $(x-3t)=0$ to get $x=3t$; in the other case cancel $(x-3t)$ to get $2x-8t=0$, i.e. $x=4t$ — both roots kept.\n(“Move everything to one side and factor” is the advanced route — harder for students, so learn the two-case method above first.)\nMethod 3 (quadratic formula): use it when factorisation is not clean (surd roots): {{math:3}}\nFinally: whichever method you use, always write every root (both sides of “or”)."
+      "zh": "解一元二次方程的方法不只一種。本課集中三個最實用的，同時分清楚「卷一作答」與「卷二速解」的分工：\n① 因式分解（用計算機求根，再逆推因式）—— 毋須盲目嘗試十字相乘；\n② 兩邊有相同因式時：移項至同一側，使方程一端為 0，再整體提出公因式；\n③ 二次公式 $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ —— 當方程無法簡易因式分解（根涉及無理數或係數繁複）時使用。\n方法一（計算機因式分解）：Casio fx-50FH II 按【FMLA 01】（或 fx-3650P II 執行 Prog 1），輸入 $a$、$b$、$c$ 求兩根。逆推口訣：分數根 $x=\\frac{p}{q}$ → 因式 $(qx-p)$；整數根 $x=k$ → 因式 $(x-k)$：\n{{math:0}}\n方法二（兩邊有相同因式）—— 卷一標準做法：移項至同一側，令一端為 0，再整體提出公因式：\n{{math:2}}\n卷一只寫這三步就夠：移項、提公因式、令每個因式 $=0$。分解式寫得出來，方法分（1M）就到手，也不會出現「漏了其中一個根」的爭議。\n✗ 錯（未移項就直接兩邊約走 $x$）：{{math:1}} → 只剩 $x=-8$，$x=0$ 漏掉了\n〔卷二速解視角〕分情況討論：先取「公因式 $=0$」得一個根，再在「它 $\\ne 0$」時約走它得另一個根。這個想法在 MC 心算時很快（見 {{math:3}}），但卷一作答仍應以「移項＋提公因」書寫，避免被視為跳步。\n方法三（二次公式）：當方程無法簡易因式分解時使用：{{math:4}}\n最後：不論用哪個方法，答案一定要寫齊所有根（「or」前後都要）。",
+      "en": "There is more than one way to solve a quadratic equation. This lesson covers the three most useful, and it also separates “Paper 1 working” from “Paper 2 quick thinking”:\n(1) factorisation (find the roots with the calculator, then work back to the factors) — no need to grope for the cross-method;\n(2) the same factor on both sides: move every term to one side so that one side is 0, then take out the common factor;\n(3) the quadratic formula $x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$ — use it when the equation does not factorise neatly (surd roots or awkward coefficients).\nMethod 1 (calculator factorisation): on a Casio fx-50FH II press [FMLA 01] (or run Prog 1 on a fx-3650P II) and enter $a$, $b$, $c$. Reverse rule: a fraction root $x=\\frac{p}{q}$ gives $(qx-p)$; an integer root $x=k$ gives $(x-k)$:\n{{math:0}}\nMethod 2 (a factor on both sides) — the Paper 1 standard: move every term to one side, make that side 0, then factor out the common term:\n{{math:2}}\nThree lines are enough in Paper 1: move, factorise, set each factor to $0$. Once the factorisation is written down, the method mark (1M) is secure and there is no argument about a “lost root”.\n✗ Wrong (cancelling $x$ without moving first): {{math:1}} → only $x=-8$ is left, $x=0$ is lost\n[Paper 2 quick view] splitting into cases: take the common factor $=0$ for one root, then cancel it (when it is $\\ne 0$) for the other. This is fast mental work in an MC question (see {{math:3}}), but Paper 1 answers should still be written as “move, then factor out” to avoid looking like a skipped step.\nMethod 3 (quadratic formula): use it when the equation does not factorise neatly: {{math:4}}\nFinally: whichever method you use, always write every root (both sides of “or”)."
      },
      "math": [
       "3x^{2}-14x+8=0\n\\Rightarrow x=\\frac{2}{3}\\text{ or }4\n\\Rightarrow (3x-2)(x-4)=0",
       "x(2x+3)=x(x-5)\n\\Rightarrow 2x+3=x-5\n\\Rightarrow x=-8",
+      "x(2x+3)=x(x-5)\n\\Rightarrow x(2x+3)-x(x-5)=0\n\\Rightarrow x[(2x+3)-(x-5)]=0\n\\Rightarrow x(x+8)=0\n\\Rightarrow x=0\\text{ or }x=-8",
       "x(2x+3)=x(x-5)\n\\text{Case 1: }x=0:\\ \\text{both sides}=0\\ \\Rightarrow\\ x=0\n\\text{Case 2: }x\\ne 0:\\ 2x+3=x-5\\ \\Rightarrow\\ x=-8\n\\text{Roots: }x=0\\text{ or }-8",
       "x^{2}-4x-2=0\n\\Rightarrow x=\\frac{4\\pm\\sqrt{16+8}}{2}=\\frac{4\\pm 2\\sqrt{6}}{2}=2\\pm\\sqrt{6}"
      ],
@@ -75,8 +76,8 @@ window.LEARN_TOPIC_EN01 = {
       }
      ],
      "warn": {
-      "zh": "兩邊「約走」相同因式 ＝ 假設它 $\\ne 0$：不分情況就會漏掉「它 $=0$」那個根。做法：先取「公因式 $=0$」得一個根，再在「它 $\\ne 0$」時約走，取另一個根。答案務必寫齊所有根。",
-      "en": "“Cancelling” a factor that appears on both sides assumes it is $\\ne 0$: without splitting cases you lose the root “it $=0$”. Take the factor $=0$ for one root first, then cancel it for the other. Always write every root."
+      "zh": "兩邊「約走」相同因式 ＝ 假設它 $\\ne 0$：不分情況就會漏掉「它 $=0$」那個根。卷一請用標準做法：移項至同一側，令一端為 0，再整體提出公因式（分解式寫得出來，方法分最穩）。分情況討論只宜作卷二速解，不要當成長題的正規寫法。答案務必寫齊所有根。",
+      "en": "“Cancelling” a factor that appears on both sides assumes it is $\\ne 0$: without splitting cases the root “it $=0$” is lost. In Paper 1 use the standard method — move every term to one side, make that side 0, then factor out the common term. Splitting into cases is a Paper 2 shortcut, not the formal long-question working. Always write every root."
      }
     },
     {
@@ -87,12 +88,13 @@ window.LEARN_TOPIC_EN01 = {
       "en": "“$\\alpha$ is a root” means substituting it gives 0"
      },
      "body": {
-      "zh": "卷二最愛考這種題：已知一個根，要求另一條式子的值 —— 做法通常是兩步：① 寫下 $a\\alpha^{2}+b\\alpha+c=0$；② 把方程整理成「$\\alpha^{2}=$（一條含有 $\\alpha$ 的式子）」，再整塊代入目標式：那個式子是分數也可以 —— 分子整塊乘，約簡時每一項都要除。\n例：已知 $\\alpha$ 是方程 $x^{2}-4x-2=0$ 的一個根，求 $3+8\\alpha-2\\alpha^{2}$ 的值。{{math:0}}\n不需要求出 $\\alpha$ 的數值（它通常是無理數）；用「根」這個關係就夠。\n另一個例子：已知 $\\beta$ 是方程 $3\\beta^{2}-5\\beta-7=0$ 的一個根，求 $4+10\\beta-6\\beta^{2}$ 的值。{{math:1}}",
-      "en": "A Paper 2 favourite: given one root, find the value of another expression — usually two steps: (1) write down $a\\alpha^{2}+b\\alpha+c=0$; (2) rearrange the equation into $\\alpha^{2}=$ (an expression in $\\alpha$), then substitute that whole expression into the target; a fraction is fine — multiply the whole numerator, and divide every term when cancelling.\nExample: given that $\\alpha$ is a root of $x^{2}-4x-2=0$, find the value of $3+8\\alpha-2\\alpha^{2}$. {{math:0}}\nYou do not need the value of $\\alpha$ itself (it is usually irrational); the root relation is enough.\nAnother example: given that $\\beta$ is a root of $3\\beta^{2}-5\\beta-7=0$, find the value of $4+10\\beta-6\\beta^{2}$. {{math:1}}"
+      "zh": "卷二最愛考這種題：已知一個根，要求另一條式子的值 —— 做法通常是兩步：① 寫下 $a\\alpha^{2}+b\\alpha+c=0$；② 把方程整理成「$\\alpha^{2}=$（一條含有 $\\alpha$ 的式子）」，再整塊代入目標式：那個式子是分數也可以 —— 分子整塊乘，約簡時每一項都要除。\n例：已知 $\\alpha$ 是方程 $x^{2}-4x-2=0$ 的一個根，求 $3+8\\alpha-2\\alpha^{2}$ 的值。{{math:0}}\n不需要求出 $\\alpha$ 的數值（它通常是無理數）；用「根」這個關係就夠。\n另一個例子：已知 $\\beta$ 是方程 $3\\beta^{2}-5\\beta-7=0$ 的一個根，求 $4+10\\beta-6\\beta^{2}$ 的值。{{math:1}}\n同一題有兩種等價寫法，任選一種：\nⓐ 降次法：由方程解出 $\\alpha^{2}=4\\alpha+2$，再整塊代入目標式：{{math:2}}\nⓑ 模塊代入法（block substitution）：把 $\\alpha^{2}-4\\alpha$ 整塊當作 $2$，目標式提出 $-2$ 就完成 —— 上面第一個例子用的就是這種寫法，係數成比例時一行心算即可。\n兩種寫法答案一樣；考場上哪一種順手就用哪一種。",
+      "en": "A Paper 2 favourite: given one root, find the value of another expression — usually two steps: (1) write down $a\\alpha^{2}+b\\alpha+c=0$; (2) rearrange the equation into $\\alpha^{2}=$ (an expression in $\\alpha$), then substitute that whole expression into the target; a fraction is fine — multiply the whole numerator, and divide every term when cancelling.\nExample: given that $\\alpha$ is a root of $x^{2}-4x-2=0$, find the value of $3+8\\alpha-2\\alpha^{2}$. {{math:0}}\nYou do not need the value of $\\alpha$ itself (it is usually irrational); the root relation is enough.\nAnother example: given that $\\beta$ is a root of $3\\beta^{2}-5\\beta-7=0$, find the value of $4+10\\beta-6\\beta^{2}$. {{math:1}}\nThe same question can be written in two equivalent ways; use whichever feels natural:\n(a) reduce the degree: make $\\alpha^{2}=4\\alpha+2$ the subject, then substitute the whole expression: {{math:2}}\n(b) block substitution: treat $\\alpha^{2}-4\\alpha$ as a single block equal to $2$ and take out $-2$ from the target — that is what the first example above does, and it becomes one line of mental arithmetic when the coefficients are proportional.\nBoth give the same answer."
      },
      "math": [
       "\\alpha^{2}-4\\alpha-2=0\n\\Rightarrow \\alpha^{2}-4\\alpha=2\n\\Rightarrow 3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1",
-      "3\\beta^{2}-5\\beta-7=0\n\\Rightarrow \\beta^{2}=\\frac{5\\beta+7}{3}\n\\Rightarrow -6\\beta^{2}=-6\\cdot\\frac{5\\beta+7}{3}=-2(5\\beta+7)=-10\\beta-14\n\\Rightarrow 4+10\\beta-6\\beta^{2}=4+10\\beta-(10\\beta+14)=-10"
+      "3\\beta^{2}-5\\beta-7=0\n\\Rightarrow \\beta^{2}=\\frac{5\\beta+7}{3}\n\\Rightarrow -6\\beta^{2}=-6\\cdot\\frac{5\\beta+7}{3}=-2(5\\beta+7)=-10\\beta-14\n\\Rightarrow 4+10\\beta-6\\beta^{2}=4+10\\beta-(10\\beta+14)=-10",
+      "3+8\\alpha-2\\alpha^{2}=3+8\\alpha-2(4\\alpha+2)\n=3+8\\alpha-8\\alpha-4=-1"
      ],
      "vocab": [
       {
@@ -117,8 +119,8 @@ window.LEARN_TOPIC_EN01 = {
       "en": "The discriminant $\\Delta=b^{2}-4ac$: real, equal or no real roots"
      },
      "body": {
-      "zh": "先寫成 $ax^{2}+bx+c=0$，再算 $\\Delta=b^{2}-4ac$：{{math:0}}\n題目字眼對照：\n· 「有實根」→ $\\Delta\\ge 0$（包含等根，所以有等號）\n· 「有兩個相異實根」→ $\\Delta>0$\n· 「有等根／重根」→ $\\Delta=0$\n· 「無實根」→ $\\Delta<0$\n使用判別式，多數是用來求未知的係數（如下列例子中的 $k$），因為判別式是不會包含方程式中的未知數（如下列例子中的 $x$）。{{math:1}}",
-      "en": "Write the equation as $ax^{2}+bx+c=0$, then compute $\\Delta=b^{2}-4ac$: {{math:0}}\nMatching the wording:\n· “has real roots” → $\\Delta\\ge 0$ (equal roots count, so the equality is included)\n· “has two distinct real roots” → $\\Delta>0$\n· “has equal (repeated) roots” → $\\Delta=0$\n· “has no real roots” → $\\Delta<0$\nThe discriminant is mostly used to find an unknown coefficient (such as $k$ in the example below), because the discriminant never contains the unknown in the equation (such as $x$ in the example below). {{math:1}}"
+      "zh": "先寫成 $ax^{2}+bx+c=0$，再算 $\\Delta=b^{2}-4ac$：{{math:0}}\n題目字眼對照：\n· 「有實根」→ $\\Delta\\ge 0$（包含等根，所以有等號）\n· 「有兩個相異實根」→ $\\Delta>0$\n· 「有等根／重根」→ $\\Delta=0$\n· 「無實根」→ $\\Delta<0$\n特別留意：「有兩個相異實根」的「相異（distinct）」一票否決等號 —— 只可以寫 $\\Delta>0$；寫成 $\\Delta\\ge 0$ 會把「等根」也算進去。\n使用判別式，多數是用來求未知的係數（如下列例子中的 $k$），因為判別式是不會包含方程式中的未知數（如下列例子中的 $x$）。{{math:1}}",
+      "en": "Write the equation as $ax^{2}+bx+c=0$, then compute $\\Delta=b^{2}-4ac$: {{math:0}}\nMatching the wording:\n· “has real roots” → $\\Delta\\ge 0$ (equal roots count, so the equality is included)\n· “has two distinct real roots” → $\\Delta>0$\n· “has equal (repeated) roots” → $\\Delta=0$\n· “has no real roots” → $\\Delta<0$\nWatch the word “distinct”: it rules out the equality at once, so only $\\Delta>0$ is correct; $\\Delta\\ge 0$ would also count equal roots.\nThe discriminant is mostly used to find an unknown coefficient (such as $k$ in the example below), because the discriminant never contains the unknown in the equation (such as $x$ in the example below). {{math:1}}"
      },
      "math": [
       "\\Delta>0:\\ \\text{two distinct real roots}\n\\Delta=0:\\ \\text{equal roots}\n\\Delta<0:\\ \\text{no real roots}",
@@ -143,8 +145,8 @@ window.LEARN_TOPIC_EN01 = {
       }
      ],
      "warn": {
-      "zh": "最常見錯誤：忘記把方程搬成「$=0$」的標準形，令常數項寫錯（例如 $k=1$ 要搬過去變成 $k-1$）。",
-      "en": "The most common mistake: forgetting to rearrange into the “$=0$” standard form, so the constant term is wrong (e.g. $k=1$ must move across to become $k-1$)."
+      "zh": "最常見錯誤：忘記先移項整理成一端為「$=0$」的標準形，令常數項寫錯（例如 $k=1$ 要搬過去變成 $k-1$）。",
+      "en": "The most common mistake: forgetting to rearrange so that one side is “$=0$”, so the constant term is wrong (e.g. $k=1$ must move across to become $k-1$)."
      }
     }
    ],
@@ -597,7 +599,7 @@ window.LEARN_TOPIC_EN01 = {
         }
        ],
        "tip": {
-        "zh": "相減時括號內每一項都要變號：$-(6t-x)=-6t+x$。這一步錯了，之後的答案一定錯。",
+        "zh": "相減時括號內每一項都要變號：$-(6t-x)=-6t+x$。這一步錯了，之後的答案一定錯。卷一作答請用「移項 → 提公因式」，分情況只宜作卷二速解。",
         "en": "When both sides share the same bracket, move everything to one side and factor it out — never cancel it."
        },
        "alt": [
@@ -611,8 +613,8 @@ window.LEARN_TOPIC_EN01 = {
         },
         {
          "name": {
-          "zh": "另解：分兩種情況（先取公因式為 0，再約走）",
-          "en": "Method 2: two cases (take the factor = 0 first, then cancel)"
+          "zh": "卷二速解視角：分情況（先取公因式為 $0$ 再約走）",
+          "en": "Paper 2 quick view: split into cases"
          },
          "zh": "分兩種情況：\n① 先取共同括號 $(x-3t)=0$ —— 兩邊都變成 $0$，所以 $x=3t$ 是一個根；\n② 其餘情況 $x-3t\\ne 0$，才可以放心兩邊約走 $(x-3t)$：$x-2t=6t-x\\ \\Rightarrow\\ 2x=8t\\ \\Rightarrow\\ x=4t$。\n兩個根齊全：$x=3t$ 或 $x=4t$，答案 D。",
          "en": "Two cases:\n(1) take the shared bracket $(x-3t)=0$ — both sides become $0$, so $x=3t$ is a root;\n(2) otherwise $x-3t\\ne 0$, so you may safely cancel $(x-3t)$: $x-2t=6t-x\\ \\Rightarrow\\ 2x=8t\\ \\Rightarrow\\ x=4t$.\nBoth roots: $x=3t$ or $x=4t$, answer D."
@@ -784,6 +786,14 @@ window.LEARN_TOPIC_EN01 = {
         "en": "For any “given a root” question, write the equation equal to 0 first, then build the target expression as a multiple of it."
        },
        "alt": [
+        {
+         "name": {
+          "zh": "另解：整體模塊代入（一行心算）",
+          "en": "Method 2: block substitution (one line)"
+         },
+         "zh": "把 $\\alpha^{2}-4\\alpha$ 整塊當作 $2$：$3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1$。不必先把 $\\alpha^{2}$ 寫成主項；係數成比例時特別快。",
+         "en": "Treat $\\alpha^{2}-4\\alpha$ as one block equal to $2$: $3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1$. There is no need to make $\\alpha^{2}$ the subject first."
+        },
         {
          "name": {
           "zh": "計算機保底：求根後 Ans 鍵秒殺法",
@@ -1056,6 +1066,14 @@ window.LEARN_TOPIC_EN01 = {
         "en": "For any “given a root” question: (1) write $a\\beta^{2}+b\\beta+c=0$; (2) divide the whole relation by $a$ to get $\\beta^{2}$ as a fraction; (3) substitute that whole fraction into the target — multiply every numerator term and divide every term when cancelling."
        },
        "alt": [
+        {
+         "name": {
+          "zh": "另解：整體模塊代入（把 $6\\beta^{2}-10\\beta$ 當作一塊）",
+          "en": "Method 2: block substitution"
+         },
+         "zh": "由 $3\\beta^{2}-5\\beta-7=0$ 得 $3\\beta^{2}-5\\beta=7$，全式乘 $2$：$6\\beta^{2}-10\\beta=14$。於是 $4+10\\beta-6\\beta^{2}=4-(6\\beta^{2}-10\\beta)=4-14=-10$，不必處理分數。",
+         "en": "From $3\\beta^{2}-5\\beta-7=0$ we get $3\\beta^{2}-5\\beta=7$; doubling gives $6\\beta^{2}-10\\beta=14$. Then $4+10\\beta-6\\beta^{2}=4-(6\\beta^{2}-10\\beta)=4-14=-10$, with no fractions at all."
+        },
         {
          "name": {
           "zh": "計算機保底：求根後 Ans 鍵秒殺法",

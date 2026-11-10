@@ -52,7 +52,7 @@
      }
     ],
     "tip": {
-     "zh": "相減時括號內每一項都要變號：$-(6t-x)=-6t+x$。這一步錯了，之後的答案一定錯。",
+     "zh": "相減時括號內每一項都要變號：$-(6t-x)=-6t+x$。這一步錯了，之後的答案一定錯。卷一作答請用「移項 → 提公因式」，分情況只宜作卷二速解。",
      "en": "When both sides share the same bracket, move everything to one side and factor it out — never cancel it."
     },
     "alt": [
@@ -66,8 +66,8 @@
      },
      {
       "name": {
-       "zh": "另解：分兩種情況（先取公因式為 0，再約走）",
-       "en": "Method 2: two cases (take the factor = 0 first, then cancel)"
+       "zh": "卷二速解視角：分情況（先取公因式為 $0$ 再約走）",
+       "en": "Paper 2 quick view: split into cases"
       },
       "zh": "分兩種情況：\n① 先取共同括號 $(x-3t)=0$ —— 兩邊都變成 $0$，所以 $x=3t$ 是一個根；\n② 其餘情況 $x-3t\\ne 0$，才可以放心兩邊約走 $(x-3t)$：$x-2t=6t-x\\ \\Rightarrow\\ 2x=8t\\ \\Rightarrow\\ x=4t$。\n兩個根齊全：$x=3t$ 或 $x=4t$，答案 D。",
       "en": "Two cases:\n(1) take the shared bracket $(x-3t)=0$ — both sides become $0$, so $x=3t$ is a root;\n(2) otherwise $x-3t\\ne 0$, so you may safely cancel $(x-3t)$: $x-2t=6t-x\\ \\Rightarrow\\ 2x=8t\\ \\Rightarrow\\ x=4t$.\nBoth roots: $x=3t$ or $x=4t$, answer D."
@@ -205,6 +205,14 @@
      "en": "For any “given a root” question, write the equation equal to 0 first, then build the target expression as a multiple of it."
     },
     "alt": [
+     {
+      "name": {
+       "zh": "另解：整體模塊代入（一行心算）",
+       "en": "Method 2: block substitution (one line)"
+      },
+      "zh": "把 $\\alpha^{2}-4\\alpha$ 整塊當作 $2$：$3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1$。不必先把 $\\alpha^{2}$ 寫成主項；係數成比例時特別快。",
+      "en": "Treat $\\alpha^{2}-4\\alpha$ as one block equal to $2$: $3+8\\alpha-2\\alpha^{2}=3-2(\\alpha^{2}-4\\alpha)=3-2(2)=-1$. There is no need to make $\\alpha^{2}$ the subject first."
+     },
      {
       "name": {
        "zh": "計算機保底：求根後 Ans 鍵秒殺法",
@@ -424,6 +432,14 @@
      "en": "For any “given a root” question: (1) write $a\\beta^{2}+b\\beta+c=0$; (2) divide the whole relation by $a$ to get $\\beta^{2}$ as a fraction; (3) substitute that whole fraction into the target — multiply every numerator term and divide every term when cancelling."
     },
     "alt": [
+     {
+      "name": {
+       "zh": "另解：整體模塊代入（把 $6\\beta^{2}-10\\beta$ 當作一塊）",
+       "en": "Method 2: block substitution"
+      },
+      "zh": "由 $3\\beta^{2}-5\\beta-7=0$ 得 $3\\beta^{2}-5\\beta=7$，全式乘 $2$：$6\\beta^{2}-10\\beta=14$。於是 $4+10\\beta-6\\beta^{2}=4-(6\\beta^{2}-10\\beta)=4-14=-10$，不必處理分數。",
+      "en": "From $3\\beta^{2}-5\\beta-7=0$ we get $3\\beta^{2}-5\\beta=7$; doubling gives $6\\beta^{2}-10\\beta=14$. Then $4+10\\beta-6\\beta^{2}=4-(6\\beta^{2}-10\\beta)=4-14=-10$, with no fractions at all."
+     },
      {
       "name": {
        "zh": "計算機保底：求根後 Ans 鍵秒殺法",
@@ -942,7 +958,7 @@
        "en": "(b) Set the discriminant to zero and solve"
       },
       "math": "900-36k=0\n\\Rightarrow 36k=900\n\\Rightarrow k=25",
-      "zh": "相等實根 ⇒ $\\Delta=0$：$36k=900$，所以 $k=25$。兩個答案一起寫：$k=4$ 或 $k=25$。",
+      "zh": "相等實根 ⇒ $\\Delta=0$：$36k=900$，所以 $k=25$。(a) 的答案是 $k=4$，(b) 的答案是 $k=25$。兩小題互相獨立，要分開寫（不要用「或」把兩個 $k$ 連起來，否則會被讀成同一條方程有兩個解）。",
       "en": "Equal roots means 900 - 36k = 0, hence 36k = 900 and k = 25.",
       "marking": "(1A)",
       "highlight": [
@@ -972,7 +988,7 @@
      }
     ],
     "tip": {
-     "zh": "「相等實根」＝ $\\Delta=0$。先把方程寫成標準形，再把 $a$、$b$、$c$ 連符號整塊代入 —— 二次項係數含 $k$ 時最容易漏。",
+     "zh": "「相等實根」＝ $\\Delta=0$。兩小題要分開作答（(a) $k=4$、(b) $k=25$），不要用「或」連寫。先把方程寫成標準形，再把 $a$、$b$、$c$ 連符號整塊代入 —— 二次項係數含 $k$ 時最容易漏。",
      "en": "Equal roots means the discriminant is zero. Write the equation in standard form first, then substitute a, b and c with their signs; a coefficient containing k is the easiest one to drop."
     },
     "alt": [
@@ -1020,7 +1036,7 @@
        "en": "(b) Identify a, b and c: here c is minus k"
       },
       "math": "(b)\\ a=9,\\ b=3,\\ c=-k\n\\Delta=3^{2}-4(9)(-k)\n=9+36k",
-      "zh": "「有兩個相異實根」＝$\\Delta>0$。$c=-k$，所以 $-4ac=-4(9)(-k)=+36k$ —— 負負得正，這一步最容易漏掉。",
+      "zh": "「有兩個相異實根」＝$\\Delta>0$：題目寫的是相異（distinct），所以用嚴格不等號，不可以寫 $\\ge 0$。$c=-k$，所以 $-4ac=-4(9)(-k)=+36k$ —— 負負得正，這一步最容易漏掉。",
       "en": "Two unequal real roots means the discriminant is positive. Since c = -k, the term -4ac becomes +36k; the double negative is the usual slip.",
       "marking": "(1M)"
      },
@@ -1253,7 +1269,7 @@
        "en": "Step 1 · Sum and product (the coefficient is minus b)"
       },
       "math": "\\alpha+\\beta=-\\frac{-b}{2}=\\frac{b}{2}\n\\alpha\\beta=\\frac{8}{2}=4",
-      "zh": "$a=2$、一次項係數是 $-b$（方程寫作 $-bx$），所以 $\\alpha+\\beta=-\\frac{-b}{2}=\\frac{b}{2}$；兩根之積 $\\alpha\\beta=\\frac{c}{a}=\\frac{8}{2}=4$。",
+      "zh": "$a=2$、一次項係數是 $-b$（方程寫作 $-bx$），把公式讀成「負（$x$ 的係數）除以 $a$」：$-(-b)\\div2=\\frac{b}{2}$，所以 $\\alpha+\\beta=\\frac{b}{2}$；兩根之積 $\\alpha\\beta=\\frac{c}{a}=\\frac{8}{2}=4$。",
       "en": "Here a = 2 and the coefficient of x is -b, so the sum of the roots is b over 2, and the product is 8 over 2, which is 4.",
       "marking": "(1M)"
      },
@@ -2455,7 +2471,7 @@
        "en": "Step 3 · Set up $AB=BC$ with $C(0,\\ c)$"
       },
       "math": "AB=\\sqrt{(-4-0)^{2}+[0-(-3)]^{2}}=\\sqrt{16+9}=5\nBC=|-3-c|\n-3-c=5\\ \\text{or}\\ -3-c=-5\\ (\\text{rejected})",
-      "zh": "先求 $AB$：$\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$（是 3-4-5 直角三角形）。設 $C(0,\\ c)$，則 $BC=|-3-c|$。由 $AB=BC$ 得 $-3-c=5$ 或 $-3-c=-5$；圖中 $C$ 在 $B$ 之下，所以 $c$ 比 $-3$ 更小，取 $-3-c=5$，另一個解 $c=2$（$B$ 之上）要捨去。",
+      "zh": "先求 $AB$：$\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$（是 3-4-5 直角三角形）。設 $C(0,\\ c)$，則 $BC=|-3-c|$。由 $AB=BC$ 得 $-3-c=5$ 或 $-3-c=-5$；由附圖可見，點 $C$ 位於點 $B(0,\\ -3)$ 的下方，因此點 $C$ 的 $y$ 坐標必須小於 $-3$（即 $c<-3$），故取 $-3-c=5$；另一個解 $c=2$（在 $B$ 之上）予以捨去（rejected）。",
       "en": "First $AB=\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{25}=5$ (a 3-4-5 right triangle). Let $C(0,\\ c)$, then $BC=|-3-c|$. From $AB=BC$: $-3-c=5$ or $-3-c=-5$. The figure puts $C$ below $B$, so $c<-3$ and we take $-3-c=5$; the other solution $c=2$ (above $B$) is rejected.",
       "marking": "(1M)"
      },
@@ -2571,9 +2587,9 @@
        "en": "Step 3 · Use the area to find $B(0,\\ b)$"
       },
       "math": "\\frac{1}{2}\\times\\left(\\frac{20}{3}-b\\right)\\times10=50\n\\Rightarrow\\ \\frac{20}{3}-b=10",
-      "zh": "設 $B(0,\\ b)$。$\\triangle ABC$ 的底是 $y$ 軸上的 $AB={\\frac{20}{3}-b}$，高是 $C$ 到 $y$ 軸的距離 $=10$。面積：$\\frac{1}{2}\\times({\\frac{20}{3}-b})\\times10=50$，兩邊化簡得 ${\\frac{20}{3}-b}=10$，所以 $b={\\frac{20}{3}}-10=-{\\frac{10}{3}}$。$b$ 是負數才符合圖中 $B$ 在 $x$ 軸之下。",
-      "en": "Let $B(0,\\ b)$. The base of $\\triangle ABC$ is $AB={\\frac{20}{3}-b}$ on the $y$-axis, and the height is the distance from $C$ to the $y$-axis, which is 10. So $\\frac{1}{2}\\times({\\frac{20}{3}-b})\\times10=50$, giving ${\\frac{20}{3}-b}=10$ and $b=-{\\frac{10}{3}}$ — negative, matching $B$ below the $x$-axis in the figure.",
-      "marking": "(1A + 1A)",
+      "zh": "設 $B(0,\\ b)$。三點都在兩條坐標軸上，所以底與高都可以由坐標直接讀出：\n· 底：$A(0,\\ \\frac{20}{3})$ 與 $B(0,\\ b)$ 同在 $y$ 軸，線段 $AB$ 是鉛直底邊，長度＝兩點 $y$ 坐標相減＝$\\frac{20}{3}-b$；\n· 高：$C(10,\\ 0)$ 在 $x$ 軸上，由 $C$ 垂直引到 $y$ 軸的水平距離，就是 $C$ 的 $x$ 坐標的絕對值＝$10$。\n面積：$\\frac{1}{2}\\times(\\frac{20}{3}-b)\\times10=50$，化簡得 $\\frac{20}{3}-b=10$，所以 $b=\\frac{20}{3}-10=-\\frac{10}{3}$。$b$ 是負數才符合圖中 $B$ 在 $x$ 軸之下。",
+      "en": "Let $B$ be $(0,\\ b)$. All three vertices lie on the coordinate axes, so the base and the height can be read straight from the coordinates:\n• Base: $A(0,\\ \\frac{20}{3})$ and $B(0,\\ b)$ both lie on the $y$-axis, so $AB$ is a vertical base of length equal to the difference of the $y$-coordinates, $\\frac{20}{3}-b$.\n• Height: $C(10,\\ 0)$ lies on the $x$-axis, so the horizontal distance from $C$ to the $y$-axis is the absolute value of its $x$-coordinate, $10$.\nArea: $\\frac{1}{2}\\times(\\frac{20}{3}-b)\\times10=50$, which simplifies to $\\frac{20}{3}-b=10$, so $b=-\\frac{10}{3}$. A negative $b$ matches the figure, where $B$ lies below the $x$-axis.",
+      "marking": "(1M + 1A)",
       "highlight": [
        "B\\left(0,\\ -\\frac{10}{3}\\right)"
       ]
@@ -3615,7 +3631,7 @@
        "en": "Step 6 · Conclude that the quadratic part has no real roots"
       },
       "math": "\\Delta<0\n\\Rightarrow 4x^{2}-x+3=0\n\\ \\text{has no real roots}",
-      "zh": "判別式 $-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。也就是說，三次方程的三個根之中，只有 $x=-3$ 這一個。",
+      "zh": "判別式 $-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。也就是說，$f(x)=0$ 的三個根之中，只有 $x=-3$ 是實根，其餘兩個為非實數根。",
       "en": "Since $\\Delta = -47 < 0$, the quadratic equation $4x^{2}-x+3=0$ has no real roots.",
       "marking": "(1A)"
      },
@@ -3624,9 +3640,9 @@
        "zh": "第 7 步 · 回應聲稱",
        "en": "Step 7 · State your decision on the claim"
       },
-      "math": "f(x)=0\\Rightarrow x=-3\\ \\text{only}\n\\therefore\\ \\text{disagree}",
-      "zh": "$f(x)=0$ 只有 $x=-3$ 一個根，而 $-3$ 是有理數，所以方程沒有兩個無理根，更沒有兩個根。聲稱不成立，答案是「不同意」。",
-      "en": "The only real root of $f(x)=0$ is $x = -3$, which is a rational number. The equation does not have two irrational roots. Therefore, I disagree with the claim.",
+      "math": "f(x)=0\\Rightarrow x=-3\\ (\\text{only real root})\n\\therefore\\ \\text{disagree}",
+      "zh": "考慮二次部分：判別式 $\\Delta=(-1)^{2}-4(4)(3)=-47<0$，所以 $4x^{2}-x+3=0$ 沒有實根。因此 $f(x)=0$ 只有一個實根 $x=-3$（$-3$ 是有理數），其餘兩個根為非實數根；方程沒有任何無理實根（無理根的數目是 0）。故不同意該聲稱。",
+      "en": "Consider the quadratic part: $\\Delta=(-1)^{2}-4(4)(3)=-47<0$, so $4x^{2}-x+3=0$ has no real roots. Hence $f(x)=0$ has exactly one real root, $x=-3$ (a rational number); the other two roots are non-real, and there is no irrational real root (the number of irrational roots is 0). Therefore we disagree with the claim.",
       "marking": "(1A)",
       "highlight": [
        "\\text{disagree}"
@@ -4898,8 +4914,8 @@
        "en": "Step 4 · (b) Find the $x$-intercepts of $y=7f(x)$"
       },
       "math": "7f(x)=0\n\\Rightarrow 2x(x-5)=0\n\\Rightarrow x=0\\text{ or }5",
-      "zh": "圖像與 $x$ 軸相交即 $7f(x)=0$，也就是 $f(x)=0$：$2x^{2}-10x=2x(x-5)=0$，得 $x=0$ 或 $x=5$，截距是 $(0,0)$ 與 $(5,0)$。",
-      "en": "The graph meets the $x$-axis where $7f(x)=0$, i.e. $f(x)=0$: $2x^{2}-10x=2x(x-5)=0$, so $x=0$ or $x=5$; the intercepts are $(0,0)$ and $(5,0)$.",
+      "zh": "圖像與 $x$ 軸相交即 $7f(x)=0$，也就是 $f(x)=0$：$2x^{2}-10x=2x(x-5)=0$，得 $x=0$ 或 $x=5$。所以 $x$ 截距是 $0$ 與 $5$（截距是數值，不是坐標）；只有題目問「與 $x$ 軸的交點坐標」時，才寫 $(0,\\ 0)$ 與 $(5,\\ 0)$。",
+      "en": "The graph meets the $x$-axis where $7f(x)=0$, i.e. $f(x)=0$: $2x^{2}-10x=2x(x-5)=0$, so $x=0$ or $x=5$. The $x$-intercepts are therefore $0$ and $5$ (an intercept is a number, not a coordinate); write $(0,\\ 0)$ and $(5,\\ 0)$ only when the question asks for the coordinates of the intersections.",
       "marking": "(1A)",
       "highlight": [
        "0",
@@ -4912,7 +4928,7 @@
        "en": "Step 5 · (c) Rearrange and use the discriminant"
       },
       "math": "2x^{2}-10x-k=0\n\\Rightarrow \\Delta=100+8k>0",
-      "zh": "$f(x)=k$ 即 $2x^{2}-10x-k=0$。有兩個相異實根代表 $\\Delta>0$：$\\Delta=(-10)^{2}-4(2)(-k)=100+8k$。",
+      "zh": "$f(x)=k$ 即 $2x^{2}-10x-k=0$。題目寫「兩個相異實根（two distinct real roots）」，所以是嚴格不等號 $\\Delta>0$ —— 見到「實根」二字就寫 $\\ge$ 是這一題最常見的失分：$\\Delta=(-10)^{2}-4(2)(-k)=100+8k$。",
       "en": "$f(x)=k$ means $2x^{2}-10x-k=0$. Two distinct real roots mean $\\Delta>0$: $\\Delta=(-10)^{2}-4(2)(-k)=100+8k$.",
       "marking": "(1M)"
      },
@@ -4938,10 +4954,10 @@
       "en": "“Two distinct real roots” means $\\Delta>0$; the version with equality is “real roots” or “equal roots”. Using $\\ge$ wrongly includes $k=-12.5$."
      },
      {
-      "label": "(b) 只寫數字",
-      "labelEn": "Giving bare numbers in part (b)",
-      "zh": "問 $x$ 截距，寫成 $x=0$ 與 $x=5$（或座標 $(0,0)$、$(5,0)$）都可以，但要兩個；只寫「5」會漏了原點。",
-      "en": "For $x$-intercepts, write $x=0$ and $x=5$ (or the points $(0,0)$ and $(5,0)$). Both are needed — writing only 5 misses the origin."
+      "label": "把截距寫成坐標",
+      "labelEn": "Writing an intercept as coordinates",
+      "zh": "問 $x$ 截距，答案要寫數值 $0$ 與 $5$；$(0,\\ 0)$、$(5,\\ 0)$ 是「與 $x$ 軸的交點坐標」，不是截距。只有題目明問 coordinates of the intersection 時，才寫坐標。",
+      "en": "For $x$-intercepts give the numbers $0$ and $5$; $(0,\\ 0)$ and $(5,\\ 0)$ are the coordinates of the intersections, not intercepts. Use coordinate form only when the question asks for the coordinates."
      }
     ],
     "tip": {
