@@ -344,13 +344,43 @@ ok(mcQs.every((q) => (((SOLS[q.id] || {}).solution.tip || {}).zh || "").length >
    "every MC carries a takeaway tip");
 const markSum = (q) => ((SOLS[q.id] || {}).solution.steps || []).reduce((n, st) =>
   n + ((st.marking || "").match(/\d+\s*[MA]/g) || []).reduce((m, s) => m + parseInt(s, 10), 0), 0);
-const badMarks = longQs.filter((q) => markSum(q) !== q.marks);
+// Revision documents without a source mark allocation remain ungraded.
+const badMarks = longQs.filter((q) => q.marks != null && markSum(q) !== q.marks);
 ok(badMarks.length === 0,
    "every demo's step marks add up to its marks" +
    (badMarks.length ? " (" + badMarks.map((q) => q.code + ":" + markSum(q) + "/" + q.marks).join(", ") + ")" : ""));
 ok(CARDS.every((c) => (c.vocab || []).every((v) => v.en && v.zh)), "every card's vocab has en and zh");
 ok(LESSONS.topics.every((t) => (t.cmdHints || []).length >= 4 && (t.cmdHints || []).length <= 6),
    "every topic keeps 4–6 command words");
+
+/* Revision worksheet: preserve all source questions and the ungraded format. */
+for (const [tid, count] of [["en06", 14], ["en07", 14], ["en08", 12]]) {
+  const qs = BANK.filter((q) => q.topic === tid);
+  const topic = LESSONS.topics.find((t) => t.id === tid);
+  ok(qs.length === count && topic.lessons[0].longQuestionIds.length === count,
+     tid + " includes all " + count + " original revision questions");
+  ok(qs.every((q) => q.marks == null && markSum(q) === 0),
+     tid + " does not invent marks absent from the source");
+  for (let i = 0; i < count; i++) {
+    const q = qs[i];
+    const view = boot("topic.html", "?t=" + tid + "&p=" + (i + 1));
+    const stems = view.$$(".card[data-qid] > .q-stem");
+    ok(stems.length === 1 + q.parts.length && stems.every((s) => s.textContent.trim()),
+       q.code + " renders its question and every subpart");
+    view.$(".demo-try .btn").click();
+    view.$$(".card .row .btn").find((b) => /全部顯示/.test(b.textContent)).click();
+    ok(view.$$(".steps .step").length === SOLS[q.id].solution.steps.length &&
+       view.$$(".step .why").every((s) => s.querySelector(".l-zh") && s.querySelector(".l-en")) &&
+       !!view.$(".done-banner") && view.$$(".katex-error").length === 0,
+       q.code + " reveals every bilingual step and finishes without formula errors");
+    view.dom.window.close();
+  }
+}
+const marbleSteps = SOLS["eph-en08-q12"].solution.steps;
+ok(marbleSteps.some((s) => s.math.includes("\\binom{8}{6}")) &&
+   JSON.stringify(marbleSteps.at(-1).highlight) ===
+   JSON.stringify(["\\frac{34}{6325}", "\\frac{6291}{6325}"]),
+   "revision probability Q12 includes all-green selections and both corrected fractions");
 
 /* ── 8. 二次不等式探索器（獨立頁）────────────────────────────────────── */
 console.log("\n— 二次不等式探索器（獨立頁）—");

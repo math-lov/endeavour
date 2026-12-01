@@ -1575,6 +1575,888 @@
     "D": "$50$"
    },
    "review": null
+  },
+  {
+   "id": "eph-en06-q1",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q1",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q1",
+   "stem": {
+    "en": "Solve the inequality $4x+16\\le0$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q2",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q2",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q2",
+   "stem": {
+    "en": "Solve the inequality $-2x+9>-5$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q3",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q3",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q3",
+   "stem": {
+    "en": "Solve the inequality $7x+8<4x-10$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q4",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q4",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q4",
+   "stem": {
+    "en": "Solve the inequality $\\frac{x-6}{2}\\ge2$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q5",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q5",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q5",
+   "stem": {
+    "en": "Solve the inequality $\\frac{25-4x}{3}\\ge2x+5$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q6",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q6",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q6",
+   "stem": {
+    "en": "Solve the compound inequality $2x+1>13$ and $-3x>6$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q7",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q7",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q7",
+   "stem": {
+    "en": "Solve the compound inequality $5x-14<2x-5$ or $x+3\\le1$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q8",
+   "type": "long",
+   "kind": "short",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 1,
+   "code": "REV1-Q8",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q8",
+   "stem": {
+    "en": "Solve the compound inequality $17-x<3(x-1)$ and $21+8x>5$."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q9",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q9",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q9",
+   "stem": {
+    "en": "Consider the compound inequality $-4(2x+3)>x+6$ or $3x\\le-24$ …… (*)."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Solve (*)."
+    },
+    {
+     "label": "(b)",
+     "en": "Write down the greatest integer satisfying (*)."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q10",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q10",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q10",
+   "stem": {
+    "en": "$-4(x+8)>5x+4$ or $2x\\le-12$ …… (*)."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Solve (*)."
+    },
+    {
+     "label": "(b)",
+     "en": "Write down the greatest integer satisfying (*)."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q11",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q11",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q11",
+   "stem": {
+    "en": "$2x-5>3(x-5)$ or $x\\ge-2$ …… (*)."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Solve (*)."
+    },
+    {
+     "label": "(b)",
+     "en": "Write down the least positive integer satisfying (*)."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q12",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q12",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q12 · Extension — Home practice",
+   "stem": {
+    "en": "Find the following."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Find the range of values of $x$ which satisfy both $\\frac{5(3-x)}{6}-7<2(x+2)$ and $x-2\\le0$."
+    },
+    {
+     "label": "(b)",
+     "en": "How many negative integers satisfy both inequalities in (a)?"
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q13",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q13",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q13 · Extension — Home practice",
+   "stem": {
+    "en": "Consider the compound inequality $3x+4>\\frac{5x-1}{3}$ and $2x-3<5$ …… (*)."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Solve (*)."
+    },
+    {
+     "label": "(b)",
+     "en": "How many negative integers satisfy (*)?"
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en06-q14",
+   "type": "long",
+   "kind": "long",
+   "topic": "en06",
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "difficulty": 2,
+   "code": "REV1-Q14",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q14 · Extension — Home practice",
+   "stem": {
+    "en": "Find the following."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Solve the inequality $\\frac{3x-8}{5}\\le2(x+2)$."
+    },
+    {
+     "label": "(b)",
+     "en": "Find the number of integers satisfying both inequalities $\\frac{3x-8}{5}\\le2(x+2)$ and $4x-8<0$."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q1",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q1",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q1",
+   "stem": {
+    "en": "There are 8 different Chinese books and 6 different English books on a bookshelf. Find the number of ways of selecting"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "a Chinese book and an English book"
+    },
+    {
+     "label": "(b)",
+     "en": "a Chinese book or an English book."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q2",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q2",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q2",
+   "stem": {
+    "en": "A card is chosen from a deck of 52 playing cards. Find the number of ways of choosing"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "a ‘4’, a ‘6’ or a ‘9’"
+    },
+    {
+     "label": "(b)",
+     "en": "a ‘7’ or a heart."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q3",
+   "type": "long",
+   "kind": "short",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q3",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q3",
+   "stem": {
+    "en": "Mr Chu wants to distribute 6 different badges to 6 children, one badge each. Find the number of ways of distributing the badges."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q4",
+   "type": "long",
+   "kind": "short",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q4",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q4",
+   "stem": {
+    "en": "The host prepares 7 different gifts for 5 VIP guests, one gift each. In how many ways can the guests receive the gifts?"
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q5",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q5",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q5",
+   "stem": {
+    "en": "Paul has 10 different projects."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Find the number of ways to select 5 projects."
+    },
+    {
+     "label": "(b)",
+     "en": "Find the number of ways to select 5 projects and arrange them in order."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q6",
+   "type": "long",
+   "kind": "short",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q6",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q6",
+   "stem": {
+    "en": "There are 9 apples and 8 oranges in a carton. Find the number of ways to select 3 apples and 4 oranges."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q7",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q7",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q7",
+   "stem": {
+    "en": "There are 4 men and 5 women sitting in a row. Find the number of permutations if"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "there is no restriction"
+    },
+    {
+     "label": "(b)",
+     "en": "all the men sit on the left."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q8",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 1,
+   "code": "REV2-Q8",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q8",
+   "stem": {
+    "en": "Harry, Ivan, Jerry and 5 friends sit in a row. In how many ways can they be seated if"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Harry, Ivan and Jerry sit together"
+    },
+    {
+     "label": "(b)",
+     "en": "Harry, Ivan and Jerry do not sit next to each other?"
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q9",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q9",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q9",
+   "stem": {
+    "en": "A reading club has 7 boys and 12 girls. A team of 5 members is chosen. Find the number of ways if the team consists of"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "all boys"
+    },
+    {
+     "label": "(b)",
+     "en": "4 boys and 1 girl"
+    },
+    {
+     "label": "(c)",
+     "en": "at most 1 girl."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q10",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q10",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q10",
+   "stem": {
+    "en": "There are 13 Cantonese songs and 9 English songs in a playlist. If 6 songs are selected, find the number of ways if"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "there is no restriction"
+    },
+    {
+     "label": "(b)",
+     "en": "at least 1 English song is selected."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q11",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q11",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q11",
+   "stem": {
+    "en": "A nine-digit password is formed by a permutation of 1, 2, 3, 4, 5, 6, 7, 8 and 9."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "How many different nine-digit passwords can be formed?"
+    },
+    {
+     "label": "(b)",
+     "en": "If the first digit and the last digit are even numbers, how many different passwords can be formed?"
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q12",
+   "type": "long",
+   "kind": "short",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q12",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q12",
+   "stem": {
+    "en": "There are 18 junior students and 12 senior students in a club. If 4 students are selected to form a team consisting of at least 1 senior student, how many different teams can be formed?"
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q13",
+   "type": "long",
+   "kind": "short",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q13",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q13 · Extension — Home practice",
+   "stem": {
+    "en": "There are 15 boys and 14 girls in a group. If 6 students are selected to form a committee consisting of at least 2 boys, how many different committees can be formed?"
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en07-q14",
+   "type": "long",
+   "kind": "long",
+   "topic": "en07",
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "difficulty": 2,
+   "code": "REV2-Q14",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q14 · Extension — Home practice",
+   "stem": {
+    "en": "In a company there are 12 representatives from 4 departments, with 3 representatives from each department. 3 representatives are selected to form a project group. How many different groups can be formed if"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "the 3 representatives are from 3 different departments"
+    },
+    {
+     "label": "(b)",
+     "en": "the 3 representatives are from at most 2 departments?"
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q1",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q1",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q1",
+   "stem": {
+    "en": "A bag contains 3 bottles of soft drink and 5 bottles of tea. 3 bottles are selected at random at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "3 bottles of soft drink are chosen"
+    },
+    {
+     "label": "(b)",
+     "en": "3 bottles of tea are chosen."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q2",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q2",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q2",
+   "stem": {
+    "en": "There are 7 basketballs and 5 footballs in a box. 2 balls are chosen at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "2 basketballs are chosen"
+    },
+    {
+     "label": "(b)",
+     "en": "2 footballs are chosen"
+    },
+    {
+     "label": "(c)",
+     "en": "the 2 balls are of the same kind."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q3",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q3",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q3",
+   "stem": {
+    "en": "There are 6 boys and 8 girls in a room. 4 people are chosen at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "4 boys are chosen"
+    },
+    {
+     "label": "(b)",
+     "en": "the 4 people are of the same gender."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q4",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q4",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q4",
+   "stem": {
+    "en": "A jar contains 6 red jelly beans and 7 green jelly beans. 2 are selected at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "both are of the same colour"
+    },
+    {
+     "label": "(b)",
+     "en": "both are of different colours."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q5",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q5",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q5",
+   "stem": {
+    "en": "A bag contains 3 Chinese books, 5 English books and 6 Mathematics books. 2 books are selected at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "2 Mathematics books are selected"
+    },
+    {
+     "label": "(b)",
+     "en": "no Mathematics book is selected."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q6",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q6",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q6",
+   "stem": {
+    "en": "Michael’s smartphone password consists of 4 different digits from 0 to 9 inclusive."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "How many different passwords are there?"
+    },
+    {
+     "label": "(b)",
+     "en": "If Michael forgets his password, find the probability that he unlocks it at the first trial."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q7",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q7",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q7",
+   "stem": {
+    "en": "Mary and 5 other students take turns to perform."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "How many different performance orders are there?"
+    },
+    {
+     "label": "(b)",
+     "en": "Find the probability that Mary is the last performer."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q8",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 1,
+   "code": "REV3-Q8",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q8",
+   "stem": {
+    "en": "3 boys and 5 girls sit randomly in a row."
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "How many arrangements are there if all boys sit together?"
+    },
+    {
+     "label": "(b)",
+     "en": "Find the probability that all boys sit together."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q9",
+   "type": "long",
+   "kind": "short",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 2,
+   "code": "REV3-Q9",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q9",
+   "stem": {
+    "en": "3 cats and 4 dogs are arranged randomly in a queue. Find the probability that no cats are next to each other."
+   },
+   "parts": [],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q10",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 2,
+   "code": "REV3-Q10",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q10",
+   "stem": {
+    "en": "A bag contains 6 red balls and 12 blue balls. 4 balls are drawn at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "at least 3 red balls are drawn"
+    },
+    {
+     "label": "(b)",
+     "en": "at least 2 blue balls are drawn."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q11",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 2,
+   "code": "REV3-Q11",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q11 · Extension — Home practice",
+   "stem": {
+    "en": "There are 16 boys and 14 girls in a class. 5 students are selected to form a rock band. Find the probability that the band consists of"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "boys only"
+    },
+    {
+     "label": "(b)",
+     "en": "at least 1 boy and 1 girl."
+    }
+   ],
+   "review": null
+  },
+  {
+   "id": "eph-en08-q12",
+   "type": "long",
+   "kind": "long",
+   "topic": "en08",
+   "unit": 0,
+   "subtopic": "probability",
+   "difficulty": 2,
+   "code": "REV3-Q12",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q12 · Extension — Home practice",
+   "stem": {
+    "en": "A bag contains 12 red marbles, 5 yellow marbles and 8 green marbles. 6 marbles are selected at the same time. Find the probability that"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "6 marbles of the same colour are selected"
+    },
+    {
+     "label": "(b)",
+     "en": "at least 2 marbles of different colours are selected."
+    }
+   ],
+   "review": null
   }
  ]
 }

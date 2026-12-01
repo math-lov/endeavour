@@ -811,6 +811,449 @@
     "zh": "四步之中最常漏第 ③ 步（寫關係式）；其次是「change」答成新值。另外 $\\sqrt{x}$、$x^{2}$ 這類字眼一定要在方程裡出現，否則整題方向都錯。",
     "en": "Step (3), writing the relation, is the one most often missed; the next is answering the new value instead of the change. Also make sure $\\sqrt{x}$ or $x^{2}$ appears in your equation when the question says so."
    }
+  },
+  {
+   "id": "en6-c1",
+   "topic": "en06",
+   "title": {
+    "zh": "解一元一次不等式：移項與反號",
+    "en": "Solving linear inequalities"
+   },
+   "body": {
+    "zh": "像解方程一樣，兩邊做相同運算，先移項再除以係數。乘除正數時方向不變；乘除負數時一定反轉不等號。\n{{math:0}}",
+    "en": "Use the same operation on both sides, collect terms and divide by the coefficient. Positive multiplication or division keeps the sign; a negative multiplier or divisor reverses it.\n{{math:0}}"
+   },
+   "math": [
+    "-2x>-14\n\\Rightarrow x<7"
+   ],
+   "vocab": [
+    {
+     "en": "inequality",
+     "zh": "不等式"
+    },
+    {
+     "en": "reverse the sign",
+     "zh": "反轉不等號"
+    }
+   ],
+   "warn": {
+    "zh": "加減負數不會令不等號反轉；只有乘或除負數才反轉。",
+    "en": "Adding or subtracting a negative number does not reverse the sign; multiplying or dividing by a negative does."
+   }
+  },
+  {
+   "id": "en6-c2",
+   "topic": "en06",
+   "title": {
+    "zh": "先清分母，再解不等式",
+    "en": "Clearing positive denominators"
+   },
+   "body": {
+    "zh": "分母是已知正數時，把每一項同乘該正數，不等號方向不變。括號表示整項，展開時要乘齊每一項。\n{{math:0}}",
+    "en": "When a denominator is a known positive number, multiply every term by it without changing the sign. Distribute multiplication across the whole bracket.\n{{math:0}}"
+   },
+   "math": [
+    "\\frac{x-6}{2}\\ge2\n\\Rightarrow x-6\\ge4\n\\Rightarrow x\\ge10"
+   ],
+   "vocab": [
+    {
+     "en": "denominator",
+     "zh": "分母"
+    },
+    {
+     "en": "expand the brackets",
+     "zh": "展開括號"
+    }
+   ],
+   "warn": {
+    "zh": "清分母時兩邊每一項都要乘，包括括號外的常數項。",
+    "en": "When clearing a denominator, multiply every term on both sides, including constants outside brackets."
+   }
+  },
+  {
+   "id": "en6-c3",
+   "topic": "en06",
+   "title": {
+    "zh": "and 取交集，or 取聯集",
+    "en": "Intersection for and; union for or"
+   },
+   "body": {
+    "zh": "先分別解兩條不等式，再看連接詞。and 或 both 要同時符合，取共同部分；or 只要符合任何一條，取全部範圍。\n{{math:0}}\n{{math:1}}",
+    "en": "Solve each inequality separately, then inspect the joining word. \"And\" or \"both\" requires the common part; \"or\" accepts either condition and takes all included ranges.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "x>5\\text{ and }x>-2\n\\Rightarrow x>5",
+    "x<3\\text{ or }x\\le-2\n\\Rightarrow x<3"
+   ],
+   "vocab": [
+    {
+     "en": "both",
+     "zh": "兩者同時符合"
+    },
+    {
+     "en": "intersection",
+     "zh": "交集"
+    },
+    {
+     "en": "union",
+     "zh": "聯集"
+    }
+   ],
+   "warn": {
+    "zh": "and 的兩段若不相交就是無解；or 的兩段可能覆蓋所有實數。",
+    "en": "Disjoint \"and\" ranges give no solution; \"or\" ranges can cover all real numbers."
+   }
+  },
+  {
+   "id": "en6-c4",
+   "topic": "en06",
+   "title": {
+    "zh": "由解集找整數：留意端點與零",
+    "en": "Finding integers in a solution set"
+   },
+   "body": {
+    "zh": "先完成不等式解集，然後才列出符合的整數。嚴格不等號不包括端點；正整數從一開始，負整數不包括零。\n{{math:0}}\n{{math:1}}",
+    "en": "First finish the solution set, then list the integers it contains. Strict signs exclude endpoints. Positive integers start at 1, and negative integers exclude zero.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "x<-2\n\\Rightarrow\\text{greatest integer}=-3",
+    "-3<x\\le2\n\\Rightarrow\\text{negative integers}: -2,-1"
+   ],
+   "vocab": [
+    {
+     "en": "greatest integer",
+     "zh": "最大整數"
+    },
+    {
+     "en": "least positive integer",
+     "zh": "最小正整數"
+    },
+    {
+     "en": "negative integer",
+     "zh": "負整數"
+    }
+   ],
+   "warn": {
+    "zh": "問整數時零可能要計；問負整數或正整數時零一定不計。",
+    "en": "Zero may count when integers are requested, but never when positive or negative integers are requested."
+   }
+  },
+  {
+   "id": "en7-c1",
+   "topic": "en07",
+   "title": {
+    "zh": "加法與乘法原理：先看選擇如何組合",
+    "en": "Addition and multiplication principles"
+   },
+   "body": {
+    "zh": "同時完成兩項選擇，每個第一項都可配每個第二項，便把數目相乘。只選其中一項而兩類互不重疊，便相加；有重疊時要減去重複。\n{{math:0}}\n{{math:1}}",
+    "en": "Multiply when each first choice can be paired with every second choice. Add for disjoint alternatives. If the alternatives overlap, subtract the double-counted choices.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "8\\times6=48,\\qquad8+6=14",
+    "4+13-1=16"
+   ],
+   "vocab": [
+    {
+     "en": "counting principle",
+     "zh": "計數原理"
+    },
+    {
+     "en": "overlap",
+     "zh": "重疊部分"
+    }
+   ],
+   "warn": {
+    "zh": "卡牌「七或紅心」有一張紅心七重疊，不能直接相加。",
+    "en": "\"A seven or a heart\" includes the seven of hearts in both counts, so do not simply add."
+   }
+  },
+  {
+   "id": "en7-c2",
+   "topic": "en07",
+   "title": {
+    "zh": "次序有分別用排列，沒分別用組合",
+    "en": "Permutations or combinations?"
+   },
+   "body": {
+    "zh": "同一批物件交換位置或分給不同的人，若變成另一個結果便用排列。只選出一組而不分職位或次序便用組合。\n{{math:0}}\n{{math:1}}",
+    "en": "Use permutations if reordering the same objects or assigning them to different recipients changes the outcome. Use combinations for an unordered group with no assigned roles.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "P(n,r)=\\frac{n!}{(n-r)!}",
+    "\\binom{n}{r}=\\frac{n!}{r!(n-r)!}"
+   ],
+   "vocab": [
+    {
+     "en": "permutation",
+     "zh": "排列"
+    },
+    {
+     "en": "combination",
+     "zh": "組合"
+    },
+    {
+     "en": "factorial",
+     "zh": "階乘"
+    }
+   ],
+   "warn": {
+    "zh": "分禮物給指定嘉賓有分配次序；選委員會而無職位就不計次序。",
+    "en": "Assigning gifts to named guests is ordered; choosing a committee without roles is unordered."
+   }
+  },
+  {
+   "id": "en7-c3",
+   "topic": "en07",
+   "title": {
+    "zh": "坐在一起：綑綁法；互不相鄰：插空法",
+    "en": "Blocks for together; gaps for separation"
+   },
+   "body": {
+    "zh": "必須坐在一起的一組，先綑成一個單位，再乘組內排列數。指定幾人互不相鄰時，先排其餘人，再把指定的人放入不同空位。\n{{math:0}}\n{{math:1}}",
+    "en": "For people who must sit together, form a block and count its internal orders as well. For pairwise separation, arrange the others first and put the named people in different gaps.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "\\text{3 together among 8}:\\quad6!\\times3!",
+    "\\text{3 separated by 5 others}:\\quad5!\\times P(6,3)"
+   ],
+   "vocab": [
+    {
+     "en": "sit together",
+     "zh": "坐在一起"
+    },
+    {
+     "en": "gap",
+     "zh": "空位"
+    },
+    {
+     "en": "do not sit next to each other",
+     "zh": "互不相鄰"
+    }
+   ],
+   "warn": {
+    "zh": "五個人排好有六個空位，最前和最後都要計；塊內排列也不可漏。",
+    "en": "Five arranged people create six gaps, including both ends; never omit the order within a block."
+   }
+  },
+  {
+   "id": "en7-c4",
+   "topic": "en07",
+   "title": {
+    "zh": "至少、最多：分類或使用補集",
+    "en": "At least and at most: cases or complements"
+   },
+   "body": {
+    "zh": "「最多一」包括零和一，可把兩類相加。「至少一」通常用總數減去零；「至少二」則要扣除零和一。\n{{math:0}}\n{{math:1}}",
+    "en": "\"At most one\" includes zero and one, so add these cases. \"At least one\" is usually total minus none; \"at least two\" subtracts both zero and one.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "N(\\text{at least 1})=N(\\text{total})-N(0)",
+    "N(\\text{at least 2})\n=N(\\text{total})-N(0)-N(1)"
+   ],
+   "vocab": [
+    {
+     "en": "at least",
+     "zh": "至少"
+    },
+    {
+     "en": "at most",
+     "zh": "最多"
+    },
+    {
+     "en": "complement",
+     "zh": "補集"
+    }
+   ],
+   "warn": {
+    "zh": "分類必須互不重疊而且涵蓋全部情況，否則會重複或漏計。",
+    "en": "Cases must be disjoint and cover every intended outcome to avoid double-counting or omissions."
+   }
+  },
+  {
+   "id": "en7-c5",
+   "topic": "en07",
+   "title": {
+    "zh": "有限制的位置先填，再完成其餘排列",
+    "en": "Fill restricted positions first"
+   },
+   "body": {
+    "zh": "密碼首末位有條件時，先安排這些位置，並在每一步扣除已用的數字。其餘位置再任意排列；同一數字不能重用。\n{{math:0}}",
+    "en": "When the first and last digits are restricted, fill those positions first and remove each used digit from later choices. Then freely arrange the remaining digits without repetition.\n{{math:0}}"
+   },
+   "math": [
+    "P(4,2)\\times7!=60480"
+   ],
+   "vocab": [
+    {
+     "en": "first digit",
+     "zh": "首位數字"
+    },
+    {
+     "en": "last digit",
+     "zh": "末位數字"
+    },
+    {
+     "en": "different digits",
+     "zh": "不同數字"
+    }
+   ],
+   "warn": {
+    "zh": "首末位都有四個偶數可選，但首位用了一個後，末位只剩三個。",
+    "en": "There are four even digits initially, but only three remain for the last position after filling the first."
+   }
+  },
+  {
+   "id": "en8-c1",
+   "topic": "en08",
+   "title": {
+    "zh": "機率：有利結果除以全部等可能結果",
+    "en": "Probability from equally likely outcomes"
+   },
+   "body": {
+    "zh": "先選定等可能的基本結果，再把有利結果數除以總結果數。分子和分母必須採用同一種計法，機率介乎零與一之間。\n{{math:0}}",
+    "en": "Choose equally likely elementary outcomes, then divide the favourable count by the total count. Use the same counting convention for numerator and denominator; probabilities lie between zero and one.\n{{math:0}}"
+   },
+   "math": [
+    "P(E)=\\frac{N(E)}{N(S)},\\qquad0\\le P(E)\\le1"
+   ],
+   "vocab": [
+    {
+     "en": "favourable outcomes",
+     "zh": "有利結果"
+    },
+    {
+     "en": "sample space",
+     "zh": "樣本空間"
+    }
+   ],
+   "warn": {
+    "zh": "分母要包括所有可能結果，不能只計題目要求的那一類。",
+    "en": "The denominator includes every possible outcome, not just the type requested in the question."
+   }
+  },
+  {
+   "id": "en8-c2",
+   "topic": "en08",
+   "title": {
+    "zh": "同時抽取、不放回：用組合計數",
+    "en": "Simultaneous draws without replacement"
+   },
+   "body": {
+    "zh": "同時選出一組物件不計次序，用組合計數。指定數量的各類物件先分別選取，再相乘；不同互斥情況則相加。\n{{math:0}}",
+    "en": "A simultaneous selection is unordered, so use combinations. Choose specified numbers of each type separately and multiply; add counts for disjoint alternative cases.\n{{math:0}}"
+   },
+   "math": [
+    "P(\\text{3 red, 1 blue})\n=\\frac{\\binom{6}{3}\\binom{12}{1}}{\\binom{18}{4}}"
+   ],
+   "vocab": [
+    {
+     "en": "at the same time",
+     "zh": "同時抽取"
+    },
+    {
+     "en": "without replacement",
+     "zh": "不放回"
+    },
+    {
+     "en": "with replacement",
+     "zh": "放回"
+    }
+   ],
+   "warn": {
+    "zh": "不放回時物件總數會改變，不能把每次抽取都當成獨立事件。",
+    "en": "Without replacement, available totals change; do not treat successive draws as independent."
+   }
+  },
+  {
+   "id": "en8-c3",
+   "topic": "en08",
+   "title": {
+    "zh": "and、or 與獨立：先檢查事件關係",
+    "en": "And, or and independence"
+   },
+   "body": {
+    "zh": "互斥事件不會同時發生，or 的機率直接相加。有重疊便減去交集；只有獨立事件才可直接把兩個機率相乘求 and。\n{{math:0}}\n{{math:1}}",
+    "en": "For mutually exclusive events, add probabilities for \"or\". Subtract the intersection when events overlap. Multiply probabilities directly for \"and\" only when the events are independent.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)",
+    "P(A\\cap B)=P(A)P(B)\\quad\\text{if independent}"
+   ],
+   "vocab": [
+    {
+     "en": "mutually exclusive",
+     "zh": "互斥"
+    },
+    {
+     "en": "independent events",
+     "zh": "獨立事件"
+    }
+   ],
+   "warn": {
+    "zh": "互斥與獨立不是同一回事；不放回抽取通常會改變下一次的機率。",
+    "en": "Mutual exclusivity and independence are different; a draw without replacement usually changes the next probability."
+   }
+  },
+  {
+   "id": "en8-c4",
+   "topic": "en08",
+   "title": {
+    "zh": "排列的機率：有利次序除以全部次序",
+    "en": "Probabilities based on arrangements"
+   },
+   "body": {
+    "zh": "排隊、座位和密碼通常要計次序。先用綑綁法、插空法或固定位置計有利排列，再除以全部等可能排列。\n{{math:0}}\n{{math:1}}",
+    "en": "Queues, seating and passwords generally depend on order. Count favourable arrangements using blocks, gaps or fixed positions, then divide by all equally likely arrangements.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "P(\\text{3 boys together among 8})\n=\\frac{6!\\times3!}{8!}=\\frac{3}{28}",
+    "P(\\text{Mary last among 6})=\\frac{5!}{6!}=\\frac{1}{6}"
+   ],
+   "vocab": [
+    {
+     "en": "arrangement",
+     "zh": "排列方式"
+    },
+    {
+     "en": "first trial",
+     "zh": "首次嘗試"
+    }
+   ],
+   "warn": {
+    "zh": "密碼允許零開頭；題目說不同數字時，每用一個後選擇就少一個。",
+    "en": "Passwords may start with zero; when digits must be different, each use reduces the remaining choices."
+   }
+  },
+  {
+   "id": "en8-c5",
+   "topic": "en08",
+   "title": {
+    "zh": "補集與顏色檢查：避免漏算整類結果",
+    "en": "Complements and checking every colour"
+   },
+   "body": {
+    "zh": "至少有兩種顏色的補集，是全部同色。先逐種檢查物件數量是否足夠，再把所有可行的同色情況相加。\n{{math:0}}\n{{math:1}}",
+    "en": "The complement of at least two colours is all one colour. Check whether each colour has enough objects, then add every feasible same-colour case.\n{{math:0}}\n{{math:1}}"
+   },
+   "math": [
+    "P(\\text{6 same colour})\n=\\frac{\\binom{12}{6}+\\binom{8}{6}}{\\binom{25}{6}}=\\frac{34}{6325}",
+    "P(\\text{at least 2 colours})\n=1-\\frac{34}{6325}=\\frac{6291}{6325}"
+   ],
+   "vocab": [
+    {
+     "en": "same colour",
+     "zh": "同色"
+    },
+    {
+     "en": "at least two colours",
+     "zh": "至少兩種顏色"
+    }
+   ],
+   "warn": {
+    "zh": "本工作紙最後一題的原答案漏計全綠；有八粒綠珠，當然能選出六粒。",
+    "en": "The supplied key for the last question omits all-green selections; eight green marbles can supply six."
+   }
   }
  ]
 }

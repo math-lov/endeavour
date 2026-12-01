@@ -129,6 +129,75 @@ window.LEARN_INDEX = {
    "lessonIds": [
     "en05-1"
    ]
+  },
+  {
+   "id": "en06",
+   "stage": 1,
+   "unit": 0,
+   "name": {
+    "zh": "溫習 1 · 不等式",
+    "en": "Revision 1 · Inequalities"
+   },
+   "intro": {
+    "zh": "14 題依照原工作紙排序：解一元一次不等式 → and／or 複合不等式 → 整數應用。第 12–14 題是原檔的家課延伸題。先自己嘗試，再逐步揭示題解。",
+    "en": "The 14 questions follow the worksheet order: linear inequalities, compound inequalities with and/or, and integer applications. Questions 12–14 are the original home-practice extension. Try each question before revealing the steps."
+   },
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 — Inequalities",
+   "stats": {
+    "mc": 0,
+    "long": 14,
+    "cards": 4,
+    "pages": 0
+   },
+   "lessonIds": [
+    "en06-1"
+   ]
+  },
+  {
+   "id": "en07",
+   "stage": 1,
+   "unit": 0,
+   "name": {
+    "zh": "溫習 2 · 排列與組合",
+    "en": "Revision 2 · Permutation and combination"
+   },
+   "intro": {
+    "zh": "14 題依照原工作紙排序：計數原理 → 排列、綑綁與插空 → 組合與補集。第 13–14 題是原檔的家課延伸題。原題沒有配分，題解以方法與推理為主。",
+    "en": "The 14 questions follow the worksheet order: counting principles, permutations with blocks and gaps, and combinations with complements. Questions 13–14 are the original home-practice extension. The source gives no marks; solutions focus on method and reasoning."
+   },
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 — Permutation and combination",
+   "stats": {
+    "mc": 0,
+    "long": 14,
+    "cards": 5,
+    "pages": 0
+   },
+   "lessonIds": [
+    "en07-1"
+   ]
+  },
+  {
+   "id": "en08",
+   "stage": 1,
+   "unit": 0,
+   "name": {
+    "zh": "溫習 3 · 概率",
+    "en": "Revision 3 · Probability"
+   },
+   "intro": {
+    "zh": "12 題依照原工作紙排序：組合概率 → 排列概率 → 至少條件與補集。第 11–12 題是原檔的家課延伸題。第 12 題題解已更正原答案漏算全綠的情況，並附說明。",
+    "en": "The 12 questions follow the worksheet order: probabilities using combinations, arrangements, and complements. Questions 11–12 are the original home-practice extension. Q12 corrects the supplied key by including all-green selections and explains the correction."
+   },
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 — Probability",
+   "stats": {
+    "mc": 0,
+    "long": 12,
+    "cards": 5,
+    "pages": 0
+   },
+   "lessonIds": [
+    "en08-1"
+   ]
   }
  ],
  "assessments": [],
@@ -214,13 +283,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-11-10T06:01:55Z",
+ "generatedAt": "2026-12-01T05:48:58Z",
  "counts": {
-  "topics": 5,
+  "topics": 8,
   "held": 0,
   "mc": 30,
-  "long": 39,
-  "cards": 22,
+  "long": 79,
+  "cards": 36,
   "blocked": 0
  }
 };

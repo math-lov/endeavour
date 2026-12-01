@@ -402,6 +402,221 @@
      ]
     }
    ]
+  },
+  {
+   "id": "en06",
+   "stage": 1,
+   "unit": 0,
+   "subtopic": "linear-inequalities",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 — Inequalities",
+   "name": {
+    "zh": "溫習 1 · 不等式",
+    "en": "Revision 1 · Inequalities"
+   },
+   "intro": {
+    "zh": "14 題依照原工作紙排序：解一元一次不等式 → and／or 複合不等式 → 整數應用。第 12–14 題是原檔的家課延伸題。先自己嘗試，再逐步揭示題解。",
+    "en": "The 14 questions follow the worksheet order: linear inequalities, compound inequalities with and/or, and integer applications. Questions 12–14 are the original home-practice extension. Try each question before revealing the steps."
+   },
+   "cmdHints": [
+    {
+     "en": "Solve each of the following inequalities",
+     "zh": "逐條解不等式，乘除負數要反號"
+    },
+    {
+     "en": "and / both",
+     "zh": "取兩條不等式的共同部分"
+    },
+    {
+     "en": "or",
+     "zh": "取符合任何一條的全部範圍"
+    },
+    {
+     "en": "the greatest integer satisfying",
+     "zh": "先求解集，再找符合條件的最大整數"
+    },
+    {
+     "en": "How many negative integers",
+     "zh": "只數小於零的整數，不包括零"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "en06-1",
+     "title": {
+      "zh": "溫習 1（14 題，含家課延伸）",
+      "en": "Revision 1 (14 questions, including home practice)"
+     },
+     "conceptCards": [
+      "en6-c1",
+      "en6-c2",
+      "en6-c3",
+      "en6-c4"
+     ],
+     "longQuestionIds": [
+      "eph-en06-q1",
+      "eph-en06-q2",
+      "eph-en06-q3",
+      "eph-en06-q4",
+      "eph-en06-q5",
+      "eph-en06-q6",
+      "eph-en06-q7",
+      "eph-en06-q8",
+      "eph-en06-q9",
+      "eph-en06-q10",
+      "eph-en06-q11",
+      "eph-en06-q12",
+      "eph-en06-q13",
+      "eph-en06-q14"
+     ],
+     "mcPages": []
+    }
+   ]
+  },
+  {
+   "id": "en07",
+   "stage": 1,
+   "unit": 0,
+   "subtopic": "permutations-combinations",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 — Permutation and combination",
+   "name": {
+    "zh": "溫習 2 · 排列與組合",
+    "en": "Revision 2 · Permutation and combination"
+   },
+   "intro": {
+    "zh": "14 題依照原工作紙排序：計數原理 → 排列、綑綁與插空 → 組合與補集。第 13–14 題是原檔的家課延伸題。原題沒有配分，題解以方法與推理為主。",
+    "en": "The 14 questions follow the worksheet order: counting principles, permutations with blocks and gaps, and combinations with complements. Questions 13–14 are the original home-practice extension. The source gives no marks; solutions focus on method and reasoning."
+   },
+   "cmdHints": [
+    {
+     "en": "select / select and arrange",
+     "zh": "只選用組合；選完排序用排列"
+    },
+    {
+     "en": "sit together",
+     "zh": "綑成一塊，另計塊內排列"
+    },
+    {
+     "en": "do not sit next to each other",
+     "zh": "指定的人互不相鄰，用插空法"
+    },
+    {
+     "en": "at most 1 girl",
+     "zh": "包括零名或一名女生"
+    },
+    {
+     "en": "at least 2 boys",
+     "zh": "總數扣除零名和一名男生"
+    },
+    {
+     "en": "the first digit and the last digit are even",
+     "zh": "先填首末位，再排其餘數字"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "en07-1",
+     "title": {
+      "zh": "溫習 2（14 題，含家課延伸）",
+      "en": "Revision 2 (14 questions, including home practice)"
+     },
+     "conceptCards": [
+      "en7-c1",
+      "en7-c2",
+      "en7-c3",
+      "en7-c4",
+      "en7-c5"
+     ],
+     "longQuestionIds": [
+      "eph-en07-q1",
+      "eph-en07-q2",
+      "eph-en07-q3",
+      "eph-en07-q4",
+      "eph-en07-q5",
+      "eph-en07-q6",
+      "eph-en07-q7",
+      "eph-en07-q8",
+      "eph-en07-q9",
+      "eph-en07-q10",
+      "eph-en07-q11",
+      "eph-en07-q12",
+      "eph-en07-q13",
+      "eph-en07-q14"
+     ],
+     "mcPages": []
+    }
+   ]
+  },
+  {
+   "id": "en08",
+   "stage": 1,
+   "unit": 0,
+   "subtopic": "probability",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 — Probability",
+   "name": {
+    "zh": "溫習 3 · 概率",
+    "en": "Revision 3 · Probability"
+   },
+   "intro": {
+    "zh": "12 題依照原工作紙排序：組合概率 → 排列概率 → 至少條件與補集。第 11–12 題是原檔的家課延伸題。第 12 題題解已更正原答案漏算全綠的情況，並附說明。",
+    "en": "The 12 questions follow the worksheet order: probabilities using combinations, arrangements, and complements. Questions 11–12 are the original home-practice extension. Q12 corrects the supplied key by including all-green selections and explains the correction."
+   },
+   "cmdHints": [
+    {
+     "en": "at the same time",
+     "zh": "同時選取，不計先後次序"
+    },
+    {
+     "en": "of the same kind / same colour",
+     "zh": "逐種列出全部可行的同類情況"
+    },
+    {
+     "en": "no Mathematics book",
+     "zh": "從所有非數學書中選取"
+    },
+    {
+     "en": "at the first trial",
+     "zh": "一次猜中：一個正確結果除以全部可能"
+    },
+    {
+     "en": "at least 1 boy and 1 girl",
+     "zh": "用一扣除全男與全女"
+    },
+    {
+     "en": "at least 2 marbles of different colours",
+     "zh": "至少兩種顏色，與六粒全同色互補"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "en08-1",
+     "title": {
+      "zh": "溫習 3（12 題，含家課延伸）",
+      "en": "Revision 3 (12 questions, including home practice)"
+     },
+     "conceptCards": [
+      "en8-c1",
+      "en8-c2",
+      "en8-c3",
+      "en8-c4",
+      "en8-c5"
+     ],
+     "longQuestionIds": [
+      "eph-en08-q1",
+      "eph-en08-q2",
+      "eph-en08-q3",
+      "eph-en08-q4",
+      "eph-en08-q5",
+      "eph-en08-q6",
+      "eph-en08-q7",
+      "eph-en08-q8",
+      "eph-en08-q9",
+      "eph-en08-q10",
+      "eph-en08-q11",
+      "eph-en08-q12"
+     ],
+     "mcPages": []
+    }
+   ]
   }
  ],
  "assessments": []

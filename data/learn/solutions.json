@@ -5551,6 +5551,2187 @@
      }
     ]
    }
+  },
+  "eph-en06-q1": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q1",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "4x+16\\le0\n\\Rightarrow4x\\le-16",
+      "zh": "兩邊同減十六，先把含未知數的項獨立出來。",
+      "en": "Subtract 16 from both sides to isolate the term containing the unknown."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "x\\le-4",
+      "zh": "兩邊同除以正數四，不等號方向保持不變。",
+      "en": "Divide by positive 4, so the inequality sign stays the same.",
+      "highlight": [
+       "x\\le-4"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "乘除正數時，不等號方向不變。",
+     "en": "Multiplying or dividing by a positive number keeps the inequality sign."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入端點負四，左邊等於零且等號容許；代入負五成立，代入負三不成立。",
+      "en": "At the boundary -4, the left side is 0 and equality is allowed. Substitution of -5 works; -3 does not."
+     }
+    ]
+   }
+  },
+  "eph-en06-q2": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q2",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "-2x+9>-5\n\\Rightarrow-2x>-14",
+      "zh": "兩邊同減九，得到負二乘未知數大於負十四。",
+      "en": "Subtract 9 from both sides to obtain the inequality with coefficient -2."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "x<7",
+      "zh": "兩邊同除以負二，所以必須把大於號反轉成小於號。",
+      "en": "Divide by negative 2 and reverse the inequality sign from greater than to less than.",
+      "highlight": [
+       "x<7"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "每次乘或除負數，都立即反轉不等號。",
+     "en": "Reverse the inequality sign whenever multiplying or dividing by a negative number."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入七，左邊等於負五，嚴格大於不成立；代入六得負三大於負五，成立。",
+      "en": "At 7 the left side equals -5, which fails the strict sign. At 6 it equals -3, greater than -5, so it works."
+     }
+    ]
+   }
+  },
+  "eph-en06-q3": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q3",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "7x+8<4x-10\n\\Rightarrow3x<-18",
+      "zh": "兩邊同減四倍未知數，再同減八，把同類項集中。",
+      "en": "Subtract 4x and then 8 from both sides to collect like terms."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "x<-6",
+      "zh": "兩邊同除以正數三，方向不變，答案不包括負六。",
+      "en": "Divide by positive 3; the strict inequality excludes -6.",
+      "highlight": [
+       "x<-6"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "嚴格小於的端點不能算作答案。",
+     "en": "A strict inequality does not include its boundary value."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入負六，兩邊同為負三十四，嚴格小於不成立；代入負七則左邊小於右邊。",
+      "en": "At -6 both sides equal -34, so the strict sign fails. At -7 the left side is less than the right side."
+     }
+    ]
+   }
+  },
+  "eph-en06-q4": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q4",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\frac{x-6}{2}\\ge2\n\\Rightarrow x-6\\ge4",
+      "zh": "分母是正數二，兩邊同乘二時不等號不變。",
+      "en": "Multiply both sides by the positive denominator 2 without reversing the sign."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "x\\ge10",
+      "zh": "兩邊同加六；大於或等於表示十也符合條件。",
+      "en": "Add 6 to both sides; the equality sign means that 10 is included.",
+      "highlight": [
+       "x\\ge10"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "先用正分母清除分數，再移項求解。",
+     "en": "Clear a positive denominator first, then isolate the unknown."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入十得二大於或等於二，符合；代入九得一點五，不符合。",
+      "en": "Substitution of 10 gives 2, satisfying the inclusive bound. Substitution of 9 gives 1.5, which fails."
+     }
+    ]
+   }
+  },
+  "eph-en06-q5": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q5",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "25-4x\\ge3(2x+5)\n\\Rightarrow25-4x\\ge6x+15",
+      "zh": "兩邊同乘正數三；右邊整個括號的每一項都要乘三。",
+      "en": "Multiply both sides by positive 3 and distribute it to every term on the right."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "-10x\\ge-10\n\\Rightarrow x\\le1",
+      "zh": "集中同類項後同除以負十，因此大於或等於反轉為小於或等於。",
+      "en": "Collect like terms, then divide by negative 10 and reverse the inequality sign.",
+      "highlight": [
+       "x\\le1"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "清分母時要乘整個右邊，除負數時要反號。",
+     "en": "Multiply the whole right-hand side when clearing fractions; reverse the sign when dividing by a negative."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入一，左右同為七而符合等號；代入零成立，代入二則不成立。",
+      "en": "At 1 both sides equal 7, so the boundary is included. At 0 the inequality holds; at 2 it fails."
+     }
+    ]
+   }
+  },
+  "eph-en06-q6": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q6",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "2x+1>13\n\\Rightarrow x>6",
+      "zh": "先獨立解第一條不等式，得到未知數必須大於六。",
+      "en": "Solve the first inequality separately to obtain x greater than 6."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "-3x>6\n\\Rightarrow x<-2",
+      "zh": "第二條除以負三要反號，得到未知數必須小於負二。",
+      "en": "Divide the second inequality by negative 3 and reverse the sign."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "(6,\\infty)\\cap(-\\infty,-2)=\\varnothing",
+      "zh": "題目用「and」，必須同時成立；兩個範圍沒有共同部分，所以無解。",
+      "en": "The word \"and\" requires both conditions. Their ranges do not overlap, so there is no solution.",
+      "highlight": [
+       "\\text{No solution}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「and」取交集，兩個範圍不相交便是無解。",
+     "en": "For \"and\", take the intersection; disjoint ranges give no solution."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第一條要求大於六，第二條要求小於負二。任何大於六的數都不能小於負二，確認無共同解。",
+      "en": "The first condition requires a value above 6 and the second a value below -2. No number can meet both, confirming the empty intersection."
+     }
+    ]
+   }
+  },
+  "eph-en06-q7": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q7",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "5x-14<2x-5\n\\Rightarrow3x<9\n\\Rightarrow x<3",
+      "zh": "第一條先移項集中未知數，再除以正數三。",
+      "en": "Collect the x terms in the first inequality and divide by positive 3."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "x+3\\le1\n\\Rightarrow x\\le-2",
+      "zh": "第二條兩邊同減三，得到小於或等於負二。",
+      "en": "Subtract 3 from both sides of the second inequality."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "(-\\infty,3)\\cup(-\\infty,-2]=(-\\infty,3)",
+      "zh": "題目用「or」，符合任何一條就可以；第二個範圍已包含在第一個範圍內。",
+      "en": "For \"or\", either condition is sufficient. The second range is contained in the first.",
+      "highlight": [
+       "x<3"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「or」取聯集；一個範圍包含另一個時，取較大的範圍。",
+     "en": "For \"or\", use the union; if one range contains the other, keep the larger range."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入二，第一條成立已足夠；代入三則兩條都不成立。負二亦符合第二條，已包含在小於三內。",
+      "en": "At 2 the first condition suffices. At 3 both conditions fail. The second condition includes -2, already within the range below 3."
+     }
+    ]
+   }
+  },
+  "eph-en06-q8": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q8",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "17-x<3x-3\n\\Rightarrow20<4x\n\\Rightarrow x>5",
+      "zh": "展開右邊括號後，把未知數集中到右邊求解。",
+      "en": "Expand the bracket, then collect the x terms on the right."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "21+8x>5\n\\Rightarrow8x>-16\n\\Rightarrow x>-2",
+      "zh": "第二條兩邊同減二十一，再除以正數八。",
+      "en": "Subtract 21 and divide by positive 8 in the second inequality."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "(5,\\infty)\\cap(-2,\\infty)=(5,\\infty)",
+      "zh": "「and」要求同時成立，大於五的數必然也大於負二。",
+      "en": "For \"and\", both conditions must hold. Every number greater than 5 is also greater than -2.",
+      "highlight": [
+       "x>5"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "同方向的「and」條件，取限制較嚴格的一條。",
+     "en": "For two \"and\" conditions pointing the same way, keep the stricter bound."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入六，兩條都成立；代入五時第一條兩邊同為十二，不符合嚴格小於。",
+      "en": "At 6 both inequalities hold. At 5 the first has equal sides of 12 and fails the strict inequality."
+     }
+    ]
+   }
+  },
+  "eph-en06-q9": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q9",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "-8x-12>x+6\n\\Rightarrow-9x>18\n\\Rightarrow x<-2",
+      "zh": "展開負四的括號，集中同類項後除以負九，要反轉不等號。",
+      "en": "Expand the bracket, collect like terms and divide by negative 9, reversing the sign."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "3x\\le-24\n\\Rightarrow x\\le-8",
+      "zh": "另一條不等式除以正數三，方向不變。",
+      "en": "Divide the other inequality by positive 3 without reversing the sign."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "x<-2\\quad\\text{or}\\quad x\\le-8\n\\Rightarrow x<-2",
+      "zh": "兩個範圍取聯集；小於或等於負八已包括在小於負二之內。",
+      "en": "Take the union: every number at most -8 is already less than -2."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "\\text{Greatest integer}=-3",
+      "zh": "負二是嚴格端點，不能選；再向下找一個整數就是負三。",
+      "en": "The strict bound excludes -2; the next smaller integer is -3.",
+      "highlight": [
+       "x<-2",
+       "-3"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "先合併整個解集，最後才找最大整數。",
+     "en": "Combine the full solution set before finding the greatest integer."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入負三，第一條得十二大於三，成立；代入負二兩條都不成立，因此最大整數確為負三。",
+      "en": "At -3 the first condition gives 12 greater than 3. At -2 both conditions fail, confirming -3 as the greatest integer."
+     }
+    ]
+   }
+  },
+  "eph-en06-q10": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q10",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "-4x-32>5x+4\n\\Rightarrow-9x>36\n\\Rightarrow x<-4",
+      "zh": "展開括號並移項，除以負九時要反轉不等號。",
+      "en": "Expand, collect like terms and reverse the sign when dividing by negative 9."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "2x\\le-12\n\\Rightarrow x\\le-6",
+      "zh": "第二條除以正數二，得小於或等於負六。",
+      "en": "Divide the second inequality by positive 2 to obtain x at most -6."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "x<-4\\quad\\text{or}\\quad x\\le-6\n\\Rightarrow x<-4",
+      "zh": "「or」取聯集，第二個範圍完全包含在第一個範圍內。",
+      "en": "For \"or\", take the union; the second range lies entirely inside the first."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "\\text{Greatest integer}=-5",
+      "zh": "負四不能包括，所以符合條件的最大整數是負五。",
+      "en": "Since -4 is excluded, the greatest integer satisfying the inequality is -5.",
+      "highlight": [
+       "x<-4",
+       "-5"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "嚴格端點是整數時，最大整數要再減一。",
+     "en": "If a strict upper bound is an integer, subtract one to get the greatest allowed integer."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入負五，第一條得負十二大於負二十一，成立；負四兩條都不成立，故最大整數是負五。",
+      "en": "At -5 the first condition gives -12 greater than -21. At -4 both fail, confirming -5 as the greatest integer."
+     }
+    ]
+   }
+  },
+  "eph-en06-q11": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q11",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "2x-5>3x-15\n\\Rightarrow10>x\n\\Rightarrow x<10",
+      "zh": "先展開括號，再移項，得到小於十的範圍。",
+      "en": "Expand the bracket and rearrange to obtain x less than 10."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "(-\\infty,10)\\cup[-2,\\infty)=\\mathbb{R}",
+      "zh": "另一條是大於或等於負二；兩個範圍重疊並覆蓋所有實數。",
+      "en": "The other range is x at least -2. The overlapping ranges cover every real number."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "\\text{Least positive integer}=1",
+      "zh": "所有實數都符合條件，而正整數從一開始，零不是正整數。",
+      "en": "All real numbers satisfy the condition. Positive integers start at 1, not 0.",
+      "highlight": [
+       "x\\in\\mathbb{R}",
+       "1"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "聯集覆蓋整條數線時，答案是所有實數。",
+     "en": "If the union covers the entire number line, the solution is all real numbers."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "任何小於十的數符合第一條；其餘大於或等於十的數都符合第二條。零不是正整數，所以最小正整數是一。",
+      "en": "Every value below 10 satisfies the first condition; all values at least 10 satisfy the second. Zero is not positive, so the least positive integer is 1."
+     }
+    ]
+   }
+  },
+  "eph-en06-q12": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q12 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "5(3-x)-42<12(x+2)\n\\Rightarrow15-5x-42<12x+24",
+      "zh": "兩邊同乘正數六，清除分母；每一項包括負七都要乘六。",
+      "en": "Multiply every term by positive 6, including -7, to clear the denominator."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "-17x<51\n\\Rightarrow x>-3",
+      "zh": "集中同類項後除以負十七，要反轉不等號。",
+      "en": "Collect like terms and divide by negative 17, reversing the inequality sign."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "x-2\\le0\n\\Rightarrow x\\le2\n\\Rightarrow-3<x\\le2",
+      "zh": "第二條得小於或等於二；「both」取兩個條件的共同部分。",
+      "en": "The second condition gives x at most 2. \"Both\" means take the common part."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "\\{-2,-1\\}\\quad\\Rightarrow\\quad2\\text{ integers}",
+      "zh": "解集中的負整數只有負二和負一；負三被排除，零也不是負數。",
+      "en": "The only negative integers are -2 and -1; -3 is excluded and 0 is not negative.",
+      "highlight": [
+       "-3<x\\le2",
+       "2"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "計負整數時先列出清單，留意嚴格端點與零。",
+     "en": "List the negative integers explicitly, paying attention to strict bounds and zero."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "負三令第一條兩邊相等，應排除；二符合兩條，應包括。由負三到零之間只有負二和負一兩個整數。",
+      "en": "At -3 the first condition becomes equality and is excluded. At 2 both conditions hold. Between -3 and 0 the only integers are -2 and -1."
+     }
+    ]
+   }
+  },
+  "eph-en06-q13": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q13 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "9x+12>5x-1\n\\Rightarrow4x>-13\n\\Rightarrow x>-\\frac{13}{4}",
+      "zh": "第一條兩邊同乘正數三，再集中同類項；分數的分子整項保留。",
+      "en": "Multiply the first inequality by positive 3, preserving the whole numerator, then collect like terms."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "2x-3<5\n\\Rightarrow x<4\n\\Rightarrow-\\frac{13}{4}<x<4",
+      "zh": "第二條解得小於四；「and」要求未知數同時位於兩個端點之間。",
+      "en": "Solve the second inequality for x less than 4, then intersect the two ranges."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "\\{-3,-2,-1\\}\\quad\\Rightarrow\\quad3\\text{ integers}",
+      "zh": "下界負十三除以四即負三點二五，所以負三、負二、負一都包括在內。",
+      "en": "The lower bound is -3.25, so -3, -2 and -1 are the three allowed negative integers.",
+      "highlight": [
+       "-\\frac{13}{4}<x<4",
+       "3"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "遇到分數端點，可先轉成小數來核對整數清單。",
+     "en": "A decimal form of a fractional bound can help check the integer list."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "下界負十三除以四令第一條兩邊相等，不能包括；上界四令第二條相等，也不能包括。區間內的負整數是負三、負二、負一。",
+      "en": "At -13/4 the first condition is equality and fails; at 4 the second is equality and fails. The negative integers between these bounds are -3, -2 and -1."
+     }
+    ]
+   }
+  },
+  "eph-en06-q14": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en06",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 1 Q14 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "3x-8\\le10(x+2)\n\\Rightarrow3x-8\\le10x+20",
+      "zh": "兩邊同乘正數五，右邊整個括號都要乘十。",
+      "en": "Multiply by positive 5; distribute the resulting factor 10 over the bracket."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "-7x\\le28\n\\Rightarrow x\\ge-4",
+      "zh": "集中同類項後除以負七，小於或等於反轉為大於或等於。",
+      "en": "Collect terms and divide by negative 7, reversing the inequality sign."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "4x-8<0\n\\Rightarrow x<2\n\\Rightarrow-4\\le x<2",
+      "zh": "另一條不等式解得小於二，再和第一問的解集取交集。",
+      "en": "Solve the other inequality for x less than 2 and intersect it with part (a)."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "\\{-4,-3,-2,-1,0,1\\}\n\\Rightarrow6\\text{ integers}",
+      "zh": "由負四到一逐一列出；本題問整數，所以零和負數都要包括。",
+      "en": "List the integers from -4 to 1. The question asks for integers, so include zero and negatives.",
+      "highlight": [
+       "x\\ge-4",
+       "6"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "分清「整數」與「負整數」；本題要把零也數進去。",
+     "en": "Distinguish integers from negative integers; zero must be counted here."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "代入負四，第一條兩邊同為負四，應包括；二令第二條左邊等於零，應排除。整數數目可用一減負四再加一，得六。",
+      "en": "At -4 both sides of the first condition equal -4, so it is included. At 2 the second condition has left side 0 and fails. The integer count is 1-(-4)+1=6."
+     }
+    ]
+   }
+  },
+  "eph-en07-q1": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q1",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "8\\times6=48",
+      "zh": "第一問要同時選一本中文書和一本英文書，每本中文書配六本英文書。",
+      "en": "For part (a), each of the 8 Chinese books can be paired with any of the 6 English books."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "8+6=14",
+      "zh": "第二問只選一本書，中文書和英文書是互不重疊的選擇，直接相加。",
+      "en": "For part (b), choose just one book. Chinese and English choices are disjoint, so add them.",
+      "highlight": [
+       "48",
+       "14"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「and」配對通常相乘；互不重疊的「or」選擇相加。",
+     "en": "Multiply for paired choices; add for disjoint alternative choices."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "列出八行、六欄的配對表共有四十八格；若只取一本，十四本不同書各對應一種選法。",
+      "en": "An eight-by-six pairing table has 48 cells. When selecting just one book, each of the fourteen distinct books gives one choice."
+     }
+    ]
+   }
+  },
+  "eph-en07-q2": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q2",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "4+4+4=12",
+      "zh": "每種點數都有四種花色；四、六、九是不同點數，三組直接相加。",
+      "en": "Each rank has four suits. The ranks 4, 6 and 9 are disjoint, so add their counts."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "4+13-1=16",
+      "zh": "七有四張，紅心有十三張；紅心七同時屬於兩組，要減去重複的一張。",
+      "en": "There are four sevens and thirteen hearts; subtract the seven of hearts counted in both groups.",
+      "highlight": [
+       "12",
+       "16"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "遇到「or」先檢查重疊；紅心七只能計一次。",
+     "en": "Before adding \"or\" counts, check overlap; the seven of hearts must be counted once."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第二問可改計十三張紅心加三張非紅心的七，共十六張，避免重複計紅心七。",
+      "en": "For part (b), count thirteen hearts plus the three non-heart sevens to obtain sixteen without double-counting."
+     }
+    ]
+   }
+  },
+  "eph-en07-q3": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q3",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "6\\times5\\times4\\times3\\times2\\times1",
+      "zh": "按六名小朋友依次分配徽章，第一人有六個選擇，之後每人少一個選擇。",
+      "en": "Assign badges to the six children in sequence: 6 choices for the first, then one fewer each time."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "6!=720",
+      "zh": "六個不同徽章分給六名不同小朋友，每人一個，相當於六件物件的全排列。",
+      "en": "Distributing six distinct badges to six distinct children, one each, is a permutation of all six badges.",
+      "highlight": [
+       "720"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "不同物件全部分給不同的人，每人一件，使用階乘。",
+     "en": "Use a factorial when distributing all distinct objects to distinct people, one each."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "可先選第一個徽章送給哪位小朋友，有六選擇，再逐一安排餘下徽章，仍得六階乘。",
+      "en": "Alternatively assign the first badge to one of six children, then assign the remaining badges in turn; this also gives 6!."
+     }
+    ]
+   }
+  },
+  "eph-en07-q4": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q4",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "P(7,5)=7\\times6\\times5\\times4\\times3",
+      "zh": "五位嘉賓是不同的人，依次各收一份不同禮物，所以分配次序有分別。",
+      "en": "The five guests are distinct recipients; assigning different gifts to them is an ordered selection."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(7,5)=2520",
+      "zh": "只分出五件禮物，剩下兩件不需再排列，因此乘到三便停止。",
+      "en": "Only five gifts are assigned; the two unused gifts are not arranged, so stop after five factors.",
+      "highlight": [
+       "2520"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "分禮物給指定的人是排列，不能只計選了哪些禮物。",
+     "en": "Assigning gifts to named recipients requires permutations, not just selecting the gifts."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "先從七份禮物中選五份，有二十一組，再把選中的五份分給五位嘉賓，有一百二十種，乘積是二千五百二十。",
+      "en": "Choose five gifts from seven in 21 ways, then distribute the five chosen gifts to five guests in 120 ways. Their product is 2520."
+     }
+    ]
+   }
+  },
+  "eph-en07-q5": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q5",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{10}{5}=252",
+      "zh": "第一問只選五個項目，同一組項目換次序仍是同一選擇，所以用組合。",
+      "en": "Part (a) selects a set of five projects; changing their order does not produce a different selection."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(10,5)=\\binom{10}{5}\\times5!\n=30240",
+      "zh": "第二問選完還要排序，每組五個項目有五階乘種次序。",
+      "en": "Part (b) also orders the selected projects, so multiply each selection by the 5! possible orders.",
+      "highlight": [
+       "252",
+       "30240"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "同一批物件換次序是否算新結果，是選排列或組合的關鍵。",
+     "en": "Decide whether changing the order creates a different outcome before choosing permutations or combinations."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第二問的三萬零二百四十種排列，除以每組的五階乘次序，回到第一問的二百五十二組。",
+      "en": "Divide the 30240 arrangements in part (b) by the 5! orders of each selected set to recover the 252 selections in part (a)."
+     }
+    ]
+   }
+  },
+  "eph-en07-q6": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q6",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{9}{3}=84,\\qquad\\binom{8}{4}=70",
+      "zh": "按工作紙的計數慣例，把每個水果視為不同個體，分別選三個蘋果和四個橙。",
+      "en": "Using the worksheet convention that individual fruits are distinct, choose 3 of 9 apples and 4 of 8 oranges."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{9}{3}\\binom{8}{4}=84\\times70=5880",
+      "zh": "每組蘋果都可以配每組橙，兩項選擇要同時完成，所以相乘。",
+      "en": "Every apple selection can be paired with every orange selection, so multiply the two counts.",
+      "highlight": [
+       "5880"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "本題按水果個體分辨選擇；兩類物件分別選取後相乘。",
+     "en": "Count selections of individual fruits; choose each type separately and multiply."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "可改為從九個蘋果中選六個留下、從八個橙中選四個留下；組合的對稱性給出相同乘積。",
+      "en": "Alternatively choose the six apples and four oranges to leave behind. Symmetry of combinations gives the same product."
+     }
+    ]
+   }
+  },
+  "eph-en07-q7": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q7",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "9!=362880",
+      "zh": "沒有任何限制時，九個不同的人在九個位置上任意排列。",
+      "en": "With no restriction, arrange the nine distinct people in all nine positions."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "4!\\times5!=2880",
+      "zh": "所有男士在左邊表示佔最左四個位置；先排四位男士，再排右邊五位女士。",
+      "en": "All men on the left occupy the first four positions; arrange the men and women within their groups.",
+      "highlight": [
+       "362880",
+       "2880"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "位置分區已固定，只需把各區內的人數階乘相乘。",
+     "en": "When groups occupy fixed sections, multiply the factorials of their within-group arrangements."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第二問中，左邊四個位置有四階乘種，右邊五個位置有五階乘種；不能另乘選位置的組合，因為位置已固定。",
+      "en": "In part (b), the first four positions have 4! orders and the last five have 5! orders. No position-selection factor is needed because the sections are fixed."
+     }
+    ]
+   }
+  },
+  "eph-en07-q8": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q8",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "6!\\times3!=4320",
+      "zh": "第一問把三位指定朋友綑成一塊，連同其餘五人共有六個單位；塊內另有六種排列。",
+      "en": "For part (a), treat Harry, Ivan and Jerry as one block. Arrange the six units and the three people inside the block."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "5!=120,\\qquad P(6,3)=120",
+      "zh": "第二問解作三位指定朋友互不相鄰。先排其餘五人，前後連中間共有六個空位。",
+      "en": "For part (b), interpret the condition as no two of the three named friends being adjacent. Arrange the other five people to create six gaps."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "5!\\times P(6,3)=14400",
+      "zh": "把三位不同的朋友放入三個不同空位，空位要分配給指定的人，所以用排列。",
+      "en": "Place the three distinct friends in three different gaps; the assignments to the gaps are ordered.",
+      "highlight": [
+       "4320",
+       "14400"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "互不相鄰用插空法；「不是三人全坐在一起」是另一種條件。",
+     "en": "Use gaps for pairwise non-adjacency; merely excluding one block of three is a different condition."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第二問亦可寫成五階乘乘六選三再乘三階乘，等於一萬四千四百。這裡選空位後還要安排三位朋友。",
+      "en": "Part (b) can also be written as 5! times C(6,3) times 3!, giving 14400. After selecting gaps, assign the three friends to them."
+     }
+    ]
+   }
+  },
+  "eph-en07-q9": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q9",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{7}{5}=21",
+      "zh": "全是男生時，只需從七名男生中選五名，不安排職位或次序。",
+      "en": "For an all-boy team, choose five of the seven boys without ordering them."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{7}{4}\\binom{12}{1}=35\\times12=420",
+      "zh": "四男一女要分別選出兩組，再用乘法原理配成一隊。",
+      "en": "For four boys and one girl, choose each group separately and multiply."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "21+420=441",
+      "zh": "最多一名女生包括零名女生或一名女生，兩種情況互不重疊。",
+      "en": "At most one girl means zero girls or exactly one girl; these cases are disjoint.",
+      "highlight": [
+       "21",
+       "420",
+       "441"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「最多一」包括零，不要只計恰好一個。",
+     "en": "\"At most one\" includes zero as well as exactly one."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "最多一名女生的選法，應等於零女生的二十一組加一女生的四百二十組；兩類不會重複。",
+      "en": "The at-most-one-girl count is the sum of 21 zero-girl teams and 420 one-girl teams, with no overlap."
+     }
+    ]
+   }
+  },
+  "eph-en07-q10": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q10",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{22}{6}=74613",
+      "zh": "共有二十二首不同歌曲；只選六首而不排列播放次序，所以用組合。",
+      "en": "There are 22 distinct songs. Select six without ordering them, so use combinations."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{13}{6}=1716",
+      "zh": "至少一首英文歌的相反情況是一首英文歌也沒有，即六首全是廣東歌。",
+      "en": "The complement of at least one English song is no English songs: all six are Cantonese."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "74613-1716=72897",
+      "zh": "用所有選法減去全廣東歌的選法，即保留至少一首英文歌的組合。",
+      "en": "Subtract the all-Cantonese selections from the total to keep those containing at least one English song.",
+      "highlight": [
+       "74613",
+       "72897"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「至少一個」常用總數減去「一個也沒有」。",
+     "en": "For \"at least one\", subtract the cases with none from the total."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "可另把英文歌數分成一至六首，逐類計九選英文歌數乘十三選餘下廣東歌數，相加仍得七萬二千八百九十七。",
+      "en": "As a separate check, sum C(9,k) times C(13,6-k) for one through six English songs; the result is again 72897."
+     }
+    ]
+   }
+  },
+  "eph-en07-q11": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q11",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "9!=362880",
+      "zh": "九個數字各用一次，沒有重複，所以全體密碼數是九階乘。",
+      "en": "Each of the nine digits is used once, giving 9! unrestricted passwords."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(4,2)=4\\times3=12",
+      "zh": "偶數只有二、四、六、八；首位選定後末位只餘三個偶數可選。",
+      "en": "There are four even digits: 2, 4, 6 and 8. After choosing the first, only three remain for the last."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "12\\times7!=60480",
+      "zh": "首末兩位固定後，其餘七個不同數字任意排列在中間七個位置。",
+      "en": "Once the endpoints are chosen, arrange the remaining seven digits freely in the middle positions.",
+      "highlight": [
+       "362880",
+       "60480"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "先安排受限制的位置，再排列剩餘數字。",
+     "en": "Fill restricted positions first, then arrange the remaining digits."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "所有排列中，首位偶數的比例是九分之四；剩下八個數字中末位偶數的比例是八分之三。兩比例乘九階乘，得六萬零四百八十。",
+      "en": "Among all permutations, the first digit is even in 4/9 of cases and the last is then even in 3/8 of cases. Multiply these by 9! to obtain 60480."
+     }
+    ]
+   }
+  },
+  "eph-en07-q12": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q12",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{30}{4}=27405",
+      "zh": "共有三十名學生，先計不受年級限制的四人隊伍數目。",
+      "en": "First count all four-person teams from the thirty students without restrictions."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{18}{4}=3060",
+      "zh": "沒有高年級學生表示全隊都由十八名低年級學生選出。",
+      "en": "A team with no senior student consists entirely of four of the eighteen juniors."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "27405-3060=24345",
+      "zh": "至少一名高年級學生等於所有隊伍減去全是低年級學生的隊伍。",
+      "en": "Subtract all-junior teams from the total to leave teams with at least one senior.",
+      "highlight": [
+       "24345"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "選隊伍不看次序；「至少一」用補集可省很多分類。",
+     "en": "Teams are unordered; use the complement for \"at least one\" to avoid many cases."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "可分為一、二、三、四名高年級學生，各類用十二選高年級人數乘十八選其餘人數，相加同得二萬四千三百四十五。",
+      "en": "Alternatively sum C(12,k) times C(18,4-k) for one through four seniors; the result is 24345."
+     }
+    ]
+   }
+  },
+  "eph-en07-q13": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q13 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{29}{6}=475020",
+      "zh": "十五名男生加十四名女生共二十九人，先計所有六人委員會。",
+      "en": "There are 29 students altogether. Start with all six-person committees."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{14}{6}=3003",
+      "zh": "不符合至少兩名男生的第一類，是零名男生，即六名全是女生。",
+      "en": "The first unwanted case has zero boys: all six members are girls."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "\\binom{15}{1}\\binom{14}{5}=30030",
+      "zh": "另一類不符合條件的是恰好一男五女，兩組選法要相乘。",
+      "en": "The other unwanted case has exactly one boy and five girls; multiply their selection counts."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "475020-3003-30030=441987",
+      "zh": "把零男生和一男生兩種互不重疊情況扣除，剩下至少兩男生。",
+      "en": "Subtract the two disjoint unwanted cases to leave committees with at least two boys.",
+      "highlight": [
+       "441987"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「至少兩」的補集包含零和一，兩種都要扣除。",
+     "en": "The complement of \"at least two\" contains both zero and one."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "把男生人數分成二至六名，逐類計十五選男生數乘十四選餘下女生數，相加可核對四十四萬一千九百八十七。",
+      "en": "Check by summing C(15,k) times C(14,6-k) for two through six boys; the total is 441987."
+     }
+    ]
+   }
+  },
+  "eph-en07-q14": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en07",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 2 Q14 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{4}{3}\\times3^{3}=108",
+      "zh": "第一問先選三個不同部門，再從每個部門的三名代表中各選一名。",
+      "en": "For part (a), choose three departments, then one of the three representatives from each."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{12}{3}=220",
+      "zh": "第二問先計從十二名代表中任選三人的總數。",
+      "en": "For part (b), first count every three-person group from the twelve representatives."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "220-108=112",
+      "zh": "三人組最多涉及三個部門；總數扣除來自三個不同部門，就剩最多兩個部門。",
+      "en": "A three-person group uses at most three departments. Subtract groups from three departments to leave at most two.",
+      "highlight": [
+       "108",
+       "112"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "最多兩個部門包括同一部門三人，也包括兩個部門的組合。",
+     "en": "At most two departments includes both one-department and two-department groups."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "最多兩部門可直接分為同一部門三人及兩部門的二加一分配：前者四組，後者四乘三乘三乘三等於一百零八組，合共一百一十二。",
+      "en": "Directly count one-department groups in 4 ways, plus two-and-one splits in 4 times 3 times 3 times 3 = 108 ways, for a total of 112."
+     }
+    ]
+   }
+  },
+  "eph-en08-q1": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q1",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{8}{3}=56",
+      "zh": "八瓶飲品同時選三瓶，不計抽取次序，所以樣本總數用組合。",
+      "en": "Choose three of the eight bottles simultaneously; order does not matter, so count combinations."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{3 soft drinks})=\\frac{\\binom{3}{3}}{56}\n=\\frac{1}{56}",
+      "zh": "三瓶全是汽水只有一組選法，再除以五十六組等可能的選擇。",
+      "en": "There is only one way to choose all three soft drinks; divide by the 56 equally likely selections."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{3 tea})=\\frac{\\binom{5}{3}}{56}\n=\\frac{10}{56}=\\frac{5}{28}",
+      "zh": "從五瓶茶中選三瓶有十組，分母仍用全部八瓶中選三瓶。",
+      "en": "Choose three of the five tea bottles in ten ways; the denominator still counts all selections from eight bottles.",
+      "highlight": [
+       "\\frac{1}{56}",
+       "\\frac{5}{28}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "同時選取用組合；分母始終包含所有種類。",
+     "en": "Use combinations for simultaneous selection; include every type in the denominator."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "可用不放回逐次抽取核對：全汽水為八分之三乘七分之二乘六分之一；全茶為八分之五乘七分之四乘六分之三。",
+      "en": "Check sequentially without replacement: all soft drinks is (3/8)(2/7)(1/6); all tea is (5/8)(4/7)(3/6)."
+     }
+    ]
+   }
+  },
+  "eph-en08-q2": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q2",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{12}{2}=66",
+      "zh": "七個籃球和五個足球共十二個球，同時選兩個共有六十六組。",
+      "en": "There are twelve balls altogether and 66 unordered pairs."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{2 basketballs})=\\frac{\\binom{7}{2}}{66}\n=\\frac{21}{66}=\\frac{7}{22}",
+      "zh": "兩個都是籃球，從七個籃球中選兩個作為有利情況。",
+      "en": "For two basketballs, count pairs chosen from the seven basketballs."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{2 footballs})=\\frac{\\binom{5}{2}}{66}\n=\\frac{10}{66}=\\frac{5}{33}",
+      "zh": "兩個都是足球，從五個足球中選兩個，分母保持不變。",
+      "en": "For two footballs, choose a pair from the five footballs with the same denominator."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "P(\\text{same kind})=\\frac{21+10}{66}\n=\\frac{31}{66}",
+      "zh": "同類包括全籃球或全足球，兩種情況不可能同時發生，所以相加。",
+      "en": "Same kind means two basketballs or two footballs; the disjoint cases can be added.",
+      "highlight": [
+       "\\frac{7}{22}",
+       "\\frac{5}{33}",
+       "\\frac{31}{66}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「同類」要列齊每一種類，再把互斥情況相加。",
+     "en": "For \"same kind\", include every possible type and add the disjoint cases."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "逐次抽取時，全籃球為十二分之七乘十一分之六，全足球為十二分之五乘十一分之四，兩者相加核對同類機率。",
+      "en": "Sequentially, two basketballs has probability (7/12)(6/11), and two footballs has probability (5/12)(4/11). Add them to check the same-kind probability."
+     }
+    ]
+   }
+  },
+  "eph-en08-q3": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q3",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{14}{4}=1001",
+      "zh": "六名男生和八名女生共十四人，四人組共有一千零一種。",
+      "en": "There are fourteen people altogether, giving 1001 equally likely groups of four."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{4 boys})=\\frac{\\binom{6}{4}}{1001}\n=\\frac{15}{1001}",
+      "zh": "四名全是男生，從六名男生中選四名作為有利組合。",
+      "en": "For an all-boy group, choose four of the six boys."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{same gender})=\\frac{15+\\binom{8}{4}}{1001}\n=\\frac{85}{1001}",
+      "zh": "同一性別可以全是男生或全是女生，女生的七十組也必須包括。",
+      "en": "Same gender includes all boys or all girls; include the seventy all-girl groups as well.",
+      "highlight": [
+       "\\frac{15}{1001}",
+       "\\frac{85}{1001}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "不要把「同性別」只當成全男生；全女生也算。",
+     "en": "\"Same gender\" includes all girls as well as all boys."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "逐次不放回抽四名，連乘十四分之六、十三分之五、十二分之四、十一分之三可核對全男；全女改用八、七、六、五作分子。",
+      "en": "For all boys, multiply 6/14, 5/13, 4/12 and 3/11. For all girls, use numerators 8, 7, 6 and 5 with the same denominators."
+     }
+    ]
+   }
+  },
+  "eph-en08-q4": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q4",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{13}{2}=78",
+      "zh": "十三粒糖中選兩粒不計次序，全部等可能組合共有七十八組。",
+      "en": "There are 78 unordered selections of two beans from thirteen."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{same colour})=\\frac{\\binom{6}{2}+\\binom{7}{2}}{78}\n=\\frac{36}{78}=\\frac{6}{13}",
+      "zh": "同色可以兩紅或兩綠，分別計組合後相加。",
+      "en": "Same colour means two red or two green; count each disjoint case and add."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{different colours})=\\frac{6\\times7}{78}\n=\\frac{7}{13}",
+      "zh": "不同色就是一紅一綠，選紅和選綠相乘；也可用一減第一問核對。",
+      "en": "Different colours means one red and one green, so multiply their counts; check by complementing part (a).",
+      "highlight": [
+       "\\frac{6}{13}",
+       "\\frac{7}{13}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "只有兩種顏色且選兩粒時，同色與異色互為補集。",
+     "en": "With two colours and two selections, same colour and different colours are complementary."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "異色逐次抽取可分紅綠或綠紅，機率為十三分之六乘十二分之七，加十三分之七乘十二分之六，得十三分之七。",
+      "en": "Different colours can be red then green or green then red: (6/13)(7/12)+(7/13)(6/12)=7/13."
+     }
+    ]
+   }
+  },
+  "eph-en08-q5": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q5",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{14}{2}=91",
+      "zh": "三本中文書、五本英文書和六本數學書共十四本，任選兩本。",
+      "en": "There are fourteen books altogether; the sample space consists of all 91 pairs."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{2 Maths})=\\frac{\\binom{6}{2}}{91}\n=\\frac{15}{91}",
+      "zh": "從六本數學書中選兩本，得到十五組有利選擇。",
+      "en": "Choose two of the six Mathematics books to obtain fifteen favourable pairs."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{no Maths})=\\frac{\\binom{8}{2}}{91}\n=\\frac{28}{91}=\\frac{4}{13}",
+      "zh": "沒有數學書表示兩本都從八本非數學書中選，中文加英文先合在一起。",
+      "en": "No Mathematics book means choose both from the eight non-Mathematics books, combining Chinese and English first.",
+      "highlight": [
+       "\\frac{15}{91}",
+       "\\frac{4}{13}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「沒有數學書」也包括一中一英，不只是兩中或兩英。",
+     "en": "\"No Mathematics book\" includes mixed Chinese-English pairs as well as two of one type."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "沒有數學書的逐次機率為十四分之八乘十三分之七，約簡成十三分之四，與組合方法一致。",
+      "en": "Sequential selection gives probability (8/14)(7/13)=4/13 for no Mathematics book, agreeing with the combination method."
+     }
+    ]
+   }
+  },
+  "eph-en08-q6": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q6",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "P(10,4)=10\\times9\\times8\\times7\n=5040",
+      "zh": "密碼由四個不同數字依次組成，首位可以是零，因此首位有十個選擇。",
+      "en": "The password has four different ordered digits. Leading zero is allowed, so there are ten choices for the first digit."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{correct first trial})=\\frac{1}{5040}",
+      "zh": "假設每個有效密碼等可能被猜中，只有一個正確密碼，所以分子是一。",
+      "en": "Assuming a uniform guess among valid passwords, exactly one of the 5040 passwords is correct.",
+      "highlight": [
+       "5040",
+       "\\frac{1}{5040}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "密碼容許零開頭，和四位整數的首位限制不同。",
+     "en": "A password can begin with zero; it does not have the leading-digit restriction of a four-digit integer."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "四位密碼依次猜中的機率是十分之一乘九分之一乘八分之一乘七分之一，乘積為五千零四十分之一。",
+      "en": "Guessing each successive distinct digit correctly has probability (1/10)(1/9)(1/8)(1/7)=1/5040."
+     }
+    ]
+   }
+  },
+  "eph-en08-q7": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q7",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "6!=720",
+      "zh": "Mary 加其餘五人共六名不同學生，表演次序共有六階乘種。",
+      "en": "Mary and the other five students are six distinct performers, giving 6! orders."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{Mary last})=\\frac{5!}{6!}\n=\\frac{1}{6}",
+      "zh": "固定 Mary 在最後一位，另外五人任意排列，再除以所有表演次序。",
+      "en": "Fix Mary in the last position and arrange the other five students, then divide by all possible orders.",
+      "highlight": [
+       "720",
+       "\\frac{1}{6}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "指定一個人站在固定位置，其餘人仍可任意排列。",
+     "en": "Fix the named person in the required position and freely arrange the others."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "由對稱性，Mary 在六個表演位置的機會相同，最後一位只是其中一個位置，所以機率是六分之一。",
+      "en": "By symmetry, Mary is equally likely to occupy each of the six performance positions, so the last position has probability 1/6."
+     }
+    ]
+   }
+  },
+  "eph-en08-q8": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q8",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "6!\\times3!=4320",
+      "zh": "把三名男生視作一整塊，連五名女生共六個單位；塊內男生也可互換位置。",
+      "en": "Treat the three boys as one block with five girls, giving six units; also arrange the boys within their block."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "8!=40320",
+      "zh": "不加限制時，八名不同學生在一排共有八階乘種等可能排列。",
+      "en": "Without restrictions, the eight distinct students have 8! equally likely arrangements."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{boys together})=\\frac{4320}{40320}\n=\\frac{3}{28}",
+      "zh": "有利排列數除以全部排列數，最後把分數約至最簡。",
+      "en": "Divide the favourable arrangements by all arrangements and simplify the fraction.",
+      "highlight": [
+       "4320",
+       "\\frac{3}{28}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "綑綁法要同時計算「塊的排列」和「塊內排列」。",
+     "en": "The block method must count both the arrangement of units and the order within the block."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "八個位置中選三個作男生位置共有五十六組，三個連續位置可以由第一至第六個位置開始，共六組；六除五十六是二十八分之三。",
+      "en": "Choose the three boy positions in C(8,3)=56 ways. Three consecutive positions have six possible starting positions, giving 6/56=3/28."
+     }
+    ]
+   }
+  },
+  "eph-en08-q9": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q9",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "4!=24",
+      "zh": "把每隻動物視作不同個體，先安排四隻狗，作為分隔貓的骨架。",
+      "en": "Treat individual animals as distinct and arrange the four dogs first to separate the cats."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{5}{3}\\times3!=60",
+      "zh": "四隻狗前後及中間共有五個空位，選三個空位再排三隻貓，每格最多一隻。",
+      "en": "The four dogs create five gaps. Choose three gaps and arrange the three cats, with at most one cat per gap."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{no adjacent cats})=\\frac{4!\\binom{5}{3}3!}{7!}\n=\\frac{1440}{5040}=\\frac{2}{7}",
+      "zh": "有利排列是二十四乘六十，再除以七隻動物所有等可能排列。",
+      "en": "Multiply the dog and cat counts, then divide by all equally likely arrangements of the seven animals.",
+      "highlight": [
+       "\\frac{2}{7}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "插空法的空位數比先排的物件數多一，包括最前和最後。",
+     "en": "The gap method has one more gap than the number of separating objects, including both ends."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "只看貓佔哪些位置，全部是七選三共三十五組；由四隻狗製造的五個空位選三個是十組，所以機率是十除三十五，即七分之二。",
+      "en": "Ignoring internal orders, there are C(7,3)=35 cat-position patterns and C(5,3)=10 separated patterns, giving 10/35=2/7."
+     }
+    ]
+   }
+  },
+  "eph-en08-q10": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q10",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{18}{4}=3060",
+      "zh": "十八個球同時選四個，總樣本數用組合而非排列。",
+      "en": "Choose four balls simultaneously from eighteen; use combinations for the sample space."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{6}{3}\\binom{12}{1}+\\binom{6}{4}=255",
+      "zh": "至少三紅包含三紅一藍或四紅零藍，兩類互不重疊。",
+      "en": "At least three red means three red and one blue, or four red and no blue; the cases are disjoint."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{at least 3 red})=\\frac{255}{3060}\n=\\frac{1}{12}",
+      "zh": "把兩類有利組合合計，再除以全部三千零六十組。",
+      "en": "Divide the combined favourable selections by all 3060 selections."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "P(\\text{at least 2 blue})=1-\\frac{255}{3060}\n=\\frac{11}{12}",
+      "zh": "至少兩藍的補集是零藍或一藍，剛好等同第一問的至少三紅。",
+      "en": "The complement of at least two blue is zero or one blue, exactly the at-least-three-red event in part (a).",
+      "highlight": [
+       "\\frac{1}{12}",
+       "\\frac{11}{12}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "先確認補集的所有情況；本題兩問剛好互為補集。",
+     "en": "Identify every case in the complement; here the two requested events are complementary."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "第二問可直接加二藍二紅、三藍一紅、四藍三類，組合數為九百九十、一千三百二十、四百九十五，合共二千八百零五，除三千零六十得十二分之十一。",
+      "en": "Directly count two blue and two red, three blue and one red, or four blue: 990+1320+495=2805. Dividing by 3060 gives 11/12."
+     }
+    ]
+   }
+  },
+  "eph-en08-q11": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q11 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{30}{5}=142506",
+      "zh": "三十名學生中選五人組樂隊，不指定職位或次序，所以使用組合。",
+      "en": "Select five of the thirty students without assigning roles or order, so use combinations."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "P(\\text{all boys})=\\frac{\\binom{16}{5}}{142506}\n=\\frac{4368}{142506}=\\frac{8}{261}",
+      "zh": "全男生從十六名男生中選五名，分母包括班上所有五人組。",
+      "en": "Choose all five from the sixteen boys; the denominator includes every five-person group in the class."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{both genders})=1-\\frac{\\binom{16}{5}+\\binom{14}{5}}{142506}\n=\\frac{748}{783}",
+      "zh": "至少一男一女的補集是全男生或全女生，兩種情況都要扣除。",
+      "en": "The complement of having both genders is all boys or all girls; subtract both disjoint cases.",
+      "highlight": [
+       "\\frac{8}{261}",
+       "\\frac{748}{783}"
+      ]
+     }
+    ],
+    "traps": [],
+    "tip": {
+     "zh": "「至少一男一女」要排除兩個單一性別的情況。",
+     "en": "For \"at least one boy and one girl\", exclude both single-gender cases."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "全男的四千三百六十八組加全女的二千零二組，共六千三百七十組；從十四萬二千五百零六組扣除，再除總數，約簡為七百八十三分之七百四十八。",
+      "en": "All-boy and all-girl groups number 4368+2002=6370. Subtract from 142506 and divide by 142506 to obtain 748/783."
+     }
+    ]
+   }
+  },
+  "eph-en08-q12": {
+   "answer": null,
+   "verify": "checked",
+   "topic": "en08",
+   "source": "S.5 Mathematics Revision Worksheet · Chapter 3 Q12 · Extension — Home practice",
+   "solution": {
+    "steps": [
+     {
+      "title": {
+       "zh": "第 1 步 · 逐步推算",
+       "en": "Step 1 · Work through the calculation"
+      },
+      "math": "\\binom{25}{6}=177100",
+      "zh": "共有二十五粒珠，同時選六粒，所以總樣本數是二十五選六。",
+      "en": "There are twenty-five marbles altogether; the sample space is all six-marble combinations."
+     },
+     {
+      "title": {
+       "zh": "第 2 步 · 逐步推算",
+       "en": "Step 2 · Work through the calculation"
+      },
+      "math": "\\binom{12}{6}+\\binom{8}{6}=924+28=952",
+      "zh": "六粒同色可以全紅或全綠。黃色只有五粒不能選六粒，但綠色有八粒，必須計算。",
+      "en": "Six of one colour can be all red or all green. Five yellow marbles are insufficient, but eight green marbles can supply six."
+     },
+     {
+      "title": {
+       "zh": "第 3 步 · 逐步推算",
+       "en": "Step 3 · Work through the calculation"
+      },
+      "math": "P(\\text{same colour})=\\frac{952}{177100}\n=\\frac{34}{6325}",
+      "zh": "原答案漏算全綠的二十八組；把紅色和綠色的有利組合相加後才除以總數。",
+      "en": "The supplied key omitted the twenty-eight all-green selections. Include both red and green before dividing by the total."
+     },
+     {
+      "title": {
+       "zh": "第 4 步 · 逐步推算",
+       "en": "Step 4 · Work through the calculation"
+      },
+      "math": "P(\\text{at least 2 colours})=1-\\frac{34}{6325}\n=\\frac{6291}{6325}",
+      "zh": "至少有兩種顏色是六粒全同色的補集，因此用一減去更正後的第一問機率。",
+      "en": "Having at least two colours is the complement of all six being the same colour; subtract the corrected result in part (a).",
+      "highlight": [
+       "\\frac{34}{6325}",
+       "\\frac{6291}{6325}"
+      ]
+     }
+    ],
+    "traps": [
+     {
+      "label": "原答案更正：漏算全綠",
+      "labelEn": "Correction to the supplied answer key",
+      "zh": "原答案只計全紅，但八粒綠珠也能選出六粒。第一問應為 $\\frac{34}{6325}$，第二問應為 $\\frac{6291}{6325}$。",
+      "en": "The supplied key counts only all-red selections, although eight green marbles also allow six to be chosen. The corrected answers are $\\frac{34}{6325}$ and $\\frac{6291}{6325}$."
+     }
+    ],
+    "tip": {
+     "zh": "每種顏色都要檢查是否足夠選六粒；紅色與綠色都足夠。",
+     "en": "Check every colour for at least six available marbles; both red and green qualify."
+    },
+    "alt": [
+     {
+      "name": {
+       "zh": "驗算：用另一個角度核對",
+       "en": "Check from another viewpoint"
+      },
+      "zh": "全紅的九百二十四組與全綠的二十八組互斥，合共九百五十二組。不同色共有十七萬七千一百減九百五十二等於十七萬六千一百四十八組，除總數得六千三百二十五分之六千二百九十一。",
+      "en": "All-red and all-green selections are disjoint: 924+28=952. Mixed-colour selections number 177100-952=176148, giving 176148/177100=6291/6325."
+     }
+    ]
+   }
   }
  }
 }
