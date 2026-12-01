@@ -54,6 +54,8 @@ function boot(page, search, storage) {
   const topicFiles = fs.readdirSync(path.join(learn, "data")).filter((f) => /^topic-.*\.js$/.test(f));
   topicFiles.forEach((f) => vm.runInContext(fs.readFileSync(path.join(learn, "data", f), "utf8"), ctx, { filename: f }));
   vm.runInContext(i18nJs, ctx, { filename: "i18n.js" });   // 語言層（頁面用 <script defer>）
+  ["inequalities.js", "revision.js"].forEach((f) =>
+    vm.runInContext(fs.readFileSync(path.join(learn, "assets", f), "utf8"), ctx, {filename:f}));
   vm.runInContext(appJs, ctx, { filename: "app.js" });
   if (typeof ctx.window.__LEARN_START === "function") ctx.window.__LEARN_START();
   const doc = dom.window.document;
@@ -378,12 +380,51 @@ for (const [tid, count] of [["en06", 14], ["en07", 14], ["en08", 12]]) {
     const stems = view.$$(".card[data-qid] > .q-stem");
     ok(stems.length === 1 + q.parts.length && stems.every((s) => s.textContent.trim()),
        q.code + " renders its question and every subpart");
-    view.$(".demo-try .btn").click();
-    view.$$(".card .row .btn").find((b) => /全部顯示/.test(b.textContent)).click();
+    ok(view.$(".revision-answers").classList.contains("hidden") &&
+       view.$$(".steps .step").length === 0, q.code + " starts with answers and steps hidden");
+    view.$("[data-peek]").click();
+    ok(!view.$(".revision-answers").classList.contains("hidden") &&
+       view.$$(".steps .step").length === 0, q.code + " reveals answers independently of worked steps");
+    view.$("[data-peek]").click();
+    view.$("[data-revision-next]").click();
+    view.$("[data-revision-back]").click();
+    ok(view.$$(".steps .step").length === 0, q.code + " can return to the unsolved state");
+    view.$("[data-all-steps]").click();
     ok(view.$$(".steps .step").length === SOLS[q.id].solution.steps.length &&
        view.$$(".step .why").every((s) => s.querySelector(".l-zh") && s.querySelector(".l-en")) &&
        !!view.$(".done-banner") && view.$$(".katex-error").length === 0,
        q.code + " reveals every bilingual step and finishes without formula errors");
+    ok(!!view.store().long[q.id], q.code + " saves completion in Endeavour's existing progress store");
+    view.$("[data-sol-toggle]").click();
+    ok(view.$$(".steps .step").length === 0 &&
+       view.$(".revision-answers").classList.contains("hidden"), q.code + " hides the solution and answer together");
+    const revision = view.ctx.window["LEARN_TOPIC_" + tid.toUpperCase()].lessons[0].long[i].revision;
+    const inputs = view.$$(".revision-input");
+    const numericAnswers = revision.answers.filter((a) => a.input);
+    if (inputs.length) {
+      const form = view.$("form.revision-inputs");
+      inputs.forEach((inp) => { inp.value = "-999999"; inp.dispatchEvent(new view.ctx.window.Event("input")); });
+      form.dispatchEvent(new view.ctx.window.Event("submit", {cancelable:true}));
+      ok(view.$$(".revision-answer-row.bad").length === inputs.length,
+         q.code + " rejects incorrect numeric answers without revealing the solution");
+      inputs.forEach((inp, n) => { inp.value = numericAnswers[n].input; inp.dispatchEvent(new view.ctx.window.Event("input")); });
+      form.dispatchEvent(new view.ctx.window.Event("submit", {cancelable:true}));
+      ok(view.$$(".revision-answer-row.ok").length === inputs.length && !view.$("[data-ans-submit]").disabled,
+         q.code + " accepts all correct numeric answers and permits resubmission");
+    }
+    if (tid === "en06") {
+      const anim = view.ctx.window.LEARN_TOPIC_EN06.lessons[0].long[i].revision.inequalityAnim;
+      ok(!!view.$(".iq-player") && view.$(".iq-player").dataset.step === "0", q.code + " has the sister site's inequality player");
+      anim.steps.forEach(() => view.$(".cg-next").click());
+      const endpointCount = anim.steps.at(-1).view.lanes.reduce((n,l) => n+l.intervals.reduce((n,v) => n+(v.lo != null)+(v.hi != null),0),0);
+      ok(view.$(".iq-player").dataset.step === String(anim.steps.length) &&
+         view.$$(".iq-endpoint").length === endpointCount && view.$$(".katex-error").length === 0,
+         q.code + " renders its complete number-line solution and exact endpoint types");
+      view.$(".cg-back").click();
+      ok(view.$(".iq-player").dataset.step === String(anim.steps.length-1), q.code + " diagram can move backwards");
+      view.$(".cg-restart").click();
+      ok(view.$$(".iq-endpoint").length === 0 && view.$(".iq-player").dataset.step === "0", q.code + " restart removes solved ranges");
+    }
     view.dom.window.close();
   }
 }
@@ -392,6 +433,57 @@ ok(marbleSteps.some((s) => s.math.includes("\\binom{8}{6}")) &&
    JSON.stringify(marbleSteps.at(-1).highlight) ===
    JSON.stringify(["\\frac{34}{6325}", "\\frac{6291}{6325}"]),
    "revision probability Q12 includes all-green selections and both corrected fractions");
+
+/* Check the plotted ranges against the original questions, including boundaries.
+   These predicates are independent of the authored diagram interval data. */
+const originalInequalities = [
+  x => 4*x+16 <= 0, x => -2*x+9 > -5, x => 7*x+8 < 4*x-10,
+  x => (x-6)/2 >= 2, x => (25-4*x)/3 >= 2*x+5,
+  x => 2*x+1 > 13 && -3*x > 6, x => 5*x-14 < 2*x-5 || x+3 <= 1,
+  x => 17-x < 3*(x-1) && 21+8*x > 5, x => -4*(2*x+3) > x+6 || 3*x <= -24,
+  x => -4*(x+8) > 5*x+4 || 2*x <= -12, x => 2*x-5 > 3*(x-5) || x >= -2,
+  x => 5*(3-x)/6-7 < 2*(x+2) && x-2 <= 0,
+  x => 3*x+4 > (5*x-1)/3 && 2*x-3 < 5,
+  x => (3*x-8)/5 <= 2*(x+2) && 4*x-8 < 0
+];
+const revisionSource = JSON.parse(fs.readFileSync(path.join(root,"data/learn/revision.json"),"utf8")).questions;
+originalInequalities.forEach((predicate, i) => {
+  const spec = revisionSource["eph-en06-q"+(i+1)].inequalityAnim;
+  const intervals = spec.steps.at(-1).view.lanes.at(-1).intervals;
+  const samples = Array.from({length:801},(_,n) => (n-400)/8);
+  intervals.forEach(v => [v.lo,v.hi].filter(x => x != null).forEach(x => samples.push(x-.0001,x,x+.0001)));
+  const contains = x => intervals.some(v =>
+    (v.lo == null || x > v.lo || v.loClosed && x === v.lo) &&
+    (v.hi == null || x < v.hi || v.hiClosed && x === v.hi));
+  ok(samples.every(x => contains(x) === predicate(x)), "REV1-Q"+(i+1)+" number line agrees with the original inequality, including endpoints");
+});
+const revisionState = boot("topic.html", "?t=en06&p=13");
+revisionState.$(".cg-next").click();revisionState.$(".cg-next").click();revisionState.$(".cg-next").click();
+revisionState.$("[data-revision-next]").click();
+revisionState.$(".revision-input").value = "3";
+revisionState.$(".revision-input").dispatchEvent(new revisionState.ctx.window.Event("input"));
+revisionState.ctx.window.LEARN_I18N.set("en");
+ok(revisionState.$(".iq-player").dataset.step === "3" && revisionState.$$(".steps .step").length === 1 &&
+   revisionState.$(".revision-input").value === "3", "switching language keeps diagram, written-step and draft-answer progress");
+revisionState.$("[data-peek]").click();
+const revisionReload = boot("topic.html", "?t=en06&p=13", JSON.stringify(revisionState.store()));
+ok(revisionReload.$(".revision-answers").classList.contains("hidden") && revisionReload.$$(".steps .step").length === 1,
+   "reload restores worked steps but does not reveal the answer summary");
+const matchAnswer = revisionState.ctx.window.ENDEAVOUR_REVISION.matches;
+ok(matchAnswer({input:"1/4"}, "2/8") && matchAnswer({input:"1/4"}, "0.25") && matchAnswer({input:"1/3"}, "0.333"),
+   "numeric checking accepts equivalent fractions, decimals and 3 significant figures");
+ok(!matchAnswer({input:"1/3"}, "0.33") && !matchAnswer({input:"120"}, "119.9") &&
+   !matchAnswer({input:"0.14"}, "-0.14") && !matchAnswer({input:"0.14"}, "0.14%"),
+   "numeric checking rejects insufficient precision, rounded counts, wrong signs and units");
+const activeTimers = new Set();
+revisionState.ctx.window.setInterval = fn => { activeTimers.add(fn); return fn; };
+revisionState.ctx.window.clearInterval = id => activeTimers.delete(id);
+revisionState.$(".cg-auto").click();
+ok(activeTimers.size === 1, "inequality auto play starts one timer");
+revisionState.ctx.window.LEARN_I18N.set("both");
+ok(activeTimers.size === 0 && revisionState.$(".cg-auto").getAttribute("aria-pressed") === "false",
+   "language rerender stops the previous inequality player's timer");
+revisionState.dom.window.close();revisionReload.dom.window.close();
 
 /* ── 8. 二次不等式探索器（獨立頁）────────────────────────────────────── */
 console.log("\n— 二次不等式探索器（獨立頁）—");

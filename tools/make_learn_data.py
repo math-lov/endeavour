@@ -49,6 +49,8 @@ STAMP_LINKS = (
 STAMP_HTML = ("index.html", "topic.html", "wrong.html", "start.html",
               "quadratic-inequalities.html")
 STAMP_ASSETS = ("assets/app.js", "assets/i18n.js", "assets/style.css",
+                "assets/revision.js", "assets/inequalities.js",
+                "data/learn/revision.json",
                 "data/learn/bank.json", "data/learn/lessons.json",
                 "data/learn/solutions.json", "data/learn/concepts.json",
                 "data/learn/prompt-templates.json", "package.json")
@@ -236,6 +238,13 @@ def main(argv: list[str] | None = None) -> int:
     bank_by_id = {q["id"]: q for q in questions}
     cards_by_id = {c["id"]: c for c in concepts.get("cards", [])}
 
+    # Revision interactions are authored separately from the original worksheet.
+    revisions = _load("revision.json", {"questions": {}}).get("questions", {})
+    for qid, revision in revisions.items():
+        if qid not in bank_by_id:
+            raise SystemExit("Revision references an unknown question: " + qid)
+        bank_by_id[qid]["revision"] = revision
+
     # 未覆核（review 非 null）→ 不出站（除非 --include-review）
     blocked: set[str] = set()
     if not args.include_review:
@@ -250,6 +259,23 @@ def main(argv: list[str] | None = None) -> int:
             q["answer"] = s.get("answer")
             q["verify"] = s.get("verify")
             merged += 1
+        if q.get("revision"):
+            revision = q["revision"]
+            steps = q.get("solution", {}).get("steps", [])
+            answers = revision.get("answers", [])
+            if not steps or [a.get("math") for a in answers] != steps[-1].get("highlight"):
+                raise SystemExit("Revision answer summary differs from the solution: " + qid)
+            if len(answers) != (len(q.get("parts", [])) or 1):
+                raise SystemExit("Revision answers must cover every part: " + qid)
+            frames = revision.get("inequalityAnim", {}).get("steps")
+            if frames is not None:
+                if len(frames) != len(steps):
+                    raise SystemExit("Revision diagram and worked steps differ in length: " + qid)
+                # Keep the written solution as the single source of explanations
+                # and formulas; the diagram source only authors views and cues.
+                for frame, step in zip(frames, steps):
+                    frame.update(zh=step["zh"], en=step["en"],
+                                 mathLines=step.get("math", "").splitlines() + step.get("highlight", []))
 
     removed = strip_teacher_only(bank, sols_doc)
 

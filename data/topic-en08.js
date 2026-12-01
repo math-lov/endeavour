@@ -225,6 +225,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{1}{56}",
+        "input": "1/56"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{5}{28}",
+        "input": "5/28"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -333,6 +347,25 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{7}{22}",
+        "input": "7/22"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{5}{33}",
+        "input": "5/33"
+       },
+       {
+        "part": "(c)",
+        "math": "\\frac{31}{66}",
+        "input": "31/66"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -447,6 +480,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{15}{1001}",
+        "input": "15/1001"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{85}{1001}",
+        "input": "85/1001"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -551,6 +598,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{6}{13}",
+        "input": "6/13"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{7}{13}",
+        "input": "7/13"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -664,6 +725,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{15}{91}",
+        "input": "15/91"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{4}{13}",
+        "input": "4/13"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -768,6 +843,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "5040",
+        "input": "5040"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{1}{5040}",
+        "input": "1/5040"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -863,6 +952,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "720",
+        "input": "720"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{1}{6}",
+        "input": "1/6"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -949,6 +1052,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "4320",
+        "input": "4320"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{3}{28}",
+        "input": "3/28"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1044,6 +1161,15 @@ window.LEARN_TOPIC_EN08 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "\\frac{2}{7}",
+        "input": "2/7"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1156,6 +1282,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{1}{12}",
+        "input": "1/12"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{11}{12}",
+        "input": "11/12"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1278,6 +1418,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{8}{261}",
+        "input": "8/261"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{748}{783}",
+        "input": "748/783"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1391,6 +1545,20 @@ window.LEARN_TOPIC_EN08 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "\\frac{34}{6325}",
+        "input": "34/6325"
+       },
+       {
+        "part": "(b)",
+        "math": "\\frac{6291}{6325}",
+        "input": "6291/6325"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {

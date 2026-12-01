@@ -1,0 +1,2347 @@
+{
+ "questions": {
+  "eph-en06-q1": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x\\le-4"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -6,
+     2
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the inequality 4x+16\\le0."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q2": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x<7"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -2,
+     9
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the inequality -2x+9>-5."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 7,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "7"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 7,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "7"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q3": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x<-6"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -8,
+     2
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the inequality 7x+8<4x-10."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -6,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-6"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -6,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-6"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q4": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x\\ge10"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -2.2,
+     12.2
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the inequality \\frac{x-6}{2}\\ge2."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": 10,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "10",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": 10,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "10",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q5": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x\\le1"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -2,
+     3
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the inequality \\frac{25-4x}{3}\\ge2x+5."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 1,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "1"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "x",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 1,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "1"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q6": {
+   "answers": [
+    {
+     "part": "",
+     "math": "\\text{No solution}"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -4,
+     8
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the compound inequality 2x+1>13 and -3x>6."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 6,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "6",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 6,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "6",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 6,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "6",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q7": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x<3"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -4,
+     5
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the compound inequality 5x-14<2x-5 or x+3\\le1."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 3,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "3"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 3,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "3"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 3,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "3"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 3,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "3"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q8": {
+   "answers": [
+    {
+     "part": "",
+     "math": "x>5"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -4,
+     7
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Solve the compound inequality 17-x<3(x-1) and 21+8x>5."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 5,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "5",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 5,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "5",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 5,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "5",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": -2,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-2",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      }
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": 5,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "5",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": -2,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-2",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": 5,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "5",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q9": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "x<-2"
+    },
+    {
+     "part": "(b)",
+     "math": "-3",
+     "input": "-3"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -10,
+     2
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Consider the compound inequality -4(2x+3)>x+6 or 3x\\le-24 …… (*)."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true,
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -8,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-8"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -8,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-8"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -8,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-8"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q10": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "x<-4"
+    },
+    {
+     "part": "(b)",
+     "math": "-5",
+     "input": "-5"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -8,
+     2
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "-4(x+8)>5x+4 or 2x\\le-12 …… (*)."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true,
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -6,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-6"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -6,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-6"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -6,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "-6"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": -4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "-4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q11": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "x\\in\\mathbb{R}"
+    },
+    {
+     "part": "(b)",
+     "math": "1",
+     "input": "1"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -4.640000000000001,
+     12.64
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "2x-5>3(x-5) or x\\ge-2 …… (*)."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 10,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "10"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true,
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 10,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "10"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": -2,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-2",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 10,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "10"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": -2,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-2",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 10,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "10"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": -2,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-2",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∪",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q12": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "-3<x\\le2"
+    },
+    {
+     "part": "(b)",
+     "math": "2",
+     "input": "2"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -5,
+     4
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Find the following."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-3",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true,
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-3",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": "-3",
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-3",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": "-3",
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "-3",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -3,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": true,
+           "loLabel": "-3",
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q13": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "-\\frac{13}{4}<x<4"
+    },
+    {
+     "part": "(b)",
+     "math": "3",
+     "input": "3"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -5.25,
+     6
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Consider the compound inequality 3x+4>\\frac{5x-1}{3} and 2x-3<5 …… (*)."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "4"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": 4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": "4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "1",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": null,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "4"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -3.25,
+           "hi": 4,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": "−13/4",
+           "hiLabel": "4"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en06-q14": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "x\\ge-4"
+    },
+    {
+     "part": "(b)",
+     "math": "6",
+     "input": "6"
+    }
+   ],
+   "inequalityAnim": {
+    "variable": "x",
+    "domain": [
+     -6,
+     4
+    ],
+    "layout": "side-by-side",
+    "label": {
+     "en": "Find the following."
+    },
+    "intro": {
+     "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+     "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+    },
+    "steps": [
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": []
+      },
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "(a)",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "flip": true,
+      "part": "(a)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "(a)",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "(a)",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": 2,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)"
+     },
+     {
+      "view": {
+       "lanes": [
+        {
+         "label": "(a)",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": null,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": null
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "2",
+         "intervals": [
+          {
+           "lo": null,
+           "hi": 2,
+           "loClosed": false,
+           "hiClosed": false,
+           "loLabel": null,
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "given"
+        },
+        {
+         "label": "∩",
+         "intervals": [
+          {
+           "lo": -4,
+           "hi": 2,
+           "loClosed": true,
+           "hiClosed": false,
+           "loLabel": "-4",
+           "hiLabel": "2"
+          }
+         ],
+         "colour": "claim"
+        }
+       ]
+      },
+      "part": "(b)",
+      "final": true
+     }
+    ]
+   }
+  },
+  "eph-en07-q1": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "48",
+     "input": "48"
+    },
+    {
+     "part": "(b)",
+     "math": "14",
+     "input": "14"
+    }
+   ]
+  },
+  "eph-en07-q2": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "12",
+     "input": "12"
+    },
+    {
+     "part": "(b)",
+     "math": "16",
+     "input": "16"
+    }
+   ]
+  },
+  "eph-en07-q3": {
+   "answers": [
+    {
+     "part": "",
+     "math": "720",
+     "input": "720"
+    }
+   ]
+  },
+  "eph-en07-q4": {
+   "answers": [
+    {
+     "part": "",
+     "math": "2520",
+     "input": "2520"
+    }
+   ]
+  },
+  "eph-en07-q5": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "252",
+     "input": "252"
+    },
+    {
+     "part": "(b)",
+     "math": "30240",
+     "input": "30240"
+    }
+   ]
+  },
+  "eph-en07-q6": {
+   "answers": [
+    {
+     "part": "",
+     "math": "5880",
+     "input": "5880"
+    }
+   ]
+  },
+  "eph-en07-q7": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "362880",
+     "input": "362880"
+    },
+    {
+     "part": "(b)",
+     "math": "2880",
+     "input": "2880"
+    }
+   ]
+  },
+  "eph-en07-q8": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "4320",
+     "input": "4320"
+    },
+    {
+     "part": "(b)",
+     "math": "14400",
+     "input": "14400"
+    }
+   ]
+  },
+  "eph-en07-q9": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "21",
+     "input": "21"
+    },
+    {
+     "part": "(b)",
+     "math": "420",
+     "input": "420"
+    },
+    {
+     "part": "(c)",
+     "math": "441",
+     "input": "441"
+    }
+   ]
+  },
+  "eph-en07-q10": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "74613",
+     "input": "74613"
+    },
+    {
+     "part": "(b)",
+     "math": "72897",
+     "input": "72897"
+    }
+   ]
+  },
+  "eph-en07-q11": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "362880",
+     "input": "362880"
+    },
+    {
+     "part": "(b)",
+     "math": "60480",
+     "input": "60480"
+    }
+   ]
+  },
+  "eph-en07-q12": {
+   "answers": [
+    {
+     "part": "",
+     "math": "24345",
+     "input": "24345"
+    }
+   ]
+  },
+  "eph-en07-q13": {
+   "answers": [
+    {
+     "part": "",
+     "math": "441987",
+     "input": "441987"
+    }
+   ]
+  },
+  "eph-en07-q14": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "108",
+     "input": "108"
+    },
+    {
+     "part": "(b)",
+     "math": "112",
+     "input": "112"
+    }
+   ]
+  },
+  "eph-en08-q1": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{1}{56}",
+     "input": "1/56"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{5}{28}",
+     "input": "5/28"
+    }
+   ]
+  },
+  "eph-en08-q2": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{7}{22}",
+     "input": "7/22"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{5}{33}",
+     "input": "5/33"
+    },
+    {
+     "part": "(c)",
+     "math": "\\frac{31}{66}",
+     "input": "31/66"
+    }
+   ]
+  },
+  "eph-en08-q3": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{15}{1001}",
+     "input": "15/1001"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{85}{1001}",
+     "input": "85/1001"
+    }
+   ]
+  },
+  "eph-en08-q4": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{6}{13}",
+     "input": "6/13"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{7}{13}",
+     "input": "7/13"
+    }
+   ]
+  },
+  "eph-en08-q5": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{15}{91}",
+     "input": "15/91"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{4}{13}",
+     "input": "4/13"
+    }
+   ]
+  },
+  "eph-en08-q6": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "5040",
+     "input": "5040"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{1}{5040}",
+     "input": "1/5040"
+    }
+   ]
+  },
+  "eph-en08-q7": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "720",
+     "input": "720"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{1}{6}",
+     "input": "1/6"
+    }
+   ]
+  },
+  "eph-en08-q8": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "4320",
+     "input": "4320"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{3}{28}",
+     "input": "3/28"
+    }
+   ]
+  },
+  "eph-en08-q9": {
+   "answers": [
+    {
+     "part": "",
+     "math": "\\frac{2}{7}",
+     "input": "2/7"
+    }
+   ]
+  },
+  "eph-en08-q10": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{1}{12}",
+     "input": "1/12"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{11}{12}",
+     "input": "11/12"
+    }
+   ]
+  },
+  "eph-en08-q11": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{8}{261}",
+     "input": "8/261"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{748}{783}",
+     "input": "748/783"
+    }
+   ]
+  },
+  "eph-en08-q12": {
+   "answers": [
+    {
+     "part": "(a)",
+     "math": "\\frac{34}{6325}",
+     "input": "34/6325"
+    },
+    {
+     "part": "(b)",
+     "math": "\\frac{6291}{6325}",
+     "input": "6291/6325"
+    }
+   ]
+  }
+ }
+}

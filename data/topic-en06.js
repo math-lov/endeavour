@@ -186,6 +186,104 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x\\le-4"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -6,
+        2
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the inequality 4x+16\\le0."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "目標是把含未知數的項單獨留下。兩邊同減十六，仍然是同一個不等式條件。",
+         "en": "We want the term containing x on its own. Subtract 16 from both sides to preserve the condition.",
+         "mathLines": [
+          "4x+16-16\\le0-16"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "左邊的加十六和減十六互相抵銷，右邊零減十六得負十六。",
+         "en": "On the left, +16 and -16 cancel. On the right, 0-16 is -16.",
+         "mathLines": [
+          "4x\\le-16"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "未知數乘四，所以兩邊同除以正數四。不等號方向不變。",
+         "en": "Since x is multiplied by 4, divide both sides by positive 4. The inequality sign does not reverse.",
+         "mathLines": [
+          "\\frac{4x}{4}\\le\\frac{-16}{4}",
+          "\\Rightarrow x\\le-4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "答案包括負四，因為原題容許等號；所有小於負四的數也符合條件。",
+         "en": "The answer includes -4 because equality is allowed. Every value below -4 also satisfies the inequality.",
+         "mathLines": [
+          "4(-4)+16=0",
+          "x\\le-4"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -262,6 +360,105 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x<7"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -2,
+        9
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the inequality -2x+9>-5."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "要把負二倍未知數獨立出來，兩邊同減九；加減運算不會改變不等號方向。",
+         "en": "Subtract 9 from both sides to isolate -2x. Addition or subtraction does not reverse the inequality sign.",
+         "mathLines": [
+          "-2x+9-9>-5-9"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "右邊負五再減九等於負十四，左邊只剩負二倍未知數。",
+         "en": "The right side is -5-9=-14, leaving -2x alone on the left.",
+         "mathLines": [
+          "-2x>-14"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 7,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "7"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "zh": "兩邊同除以負數時，數值大小的次序反轉，因此大於號必須改為小於號。",
+         "en": "Dividing by a negative reverses the order of the numbers, so change the greater-than sign to a less-than sign.",
+         "mathLines": [
+          "\\frac{-2x}{-2}<\\frac{-14}{-2}",
+          "\\Rightarrow x<7"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 7,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "7"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "代入七時剛好等於負五，但題目要求嚴格大於負五，所以七不包括在答案內。",
+         "en": "At x=7 the left side equals -5. The question requires strictly greater than -5, so 7 is excluded.",
+         "mathLines": [
+          "-2(7)+9=-5",
+          "x<7"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -338,6 +535,105 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x<-6"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -8,
+        2
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the inequality 7x+8<4x-10."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "兩邊同減四倍未知數，右邊不再有未知數項；左邊七倍減四倍得三倍。",
+         "en": "Subtract 4x from both sides. This removes the x term on the right and leaves 3x on the left.",
+         "mathLines": [
+          "7x-4x+8<-10",
+          "\\Rightarrow3x+8<-10"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "兩邊同減八，把未知數項獨立出來。右邊負十減八是負十八。",
+         "en": "Subtract 8 from both sides to isolate 3x. The right side becomes -18.",
+         "mathLines": [
+          "3x+8-8<-10-8",
+          "\\Rightarrow3x<-18"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -6,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-6"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "兩邊同除以正數三，不等號方向保持不變。嚴格小於表示負六不包括在內。",
+         "en": "Divide by positive 3 without reversing the sign. The strict inequality excludes -6.",
+         "mathLines": [
+          "x<-6"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -6,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-6"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "代入負六時兩邊相等，確認端點不包括；這也可檢查移項運算有沒有出錯。",
+         "en": "Both sides equal -34 at x=-6, confirming that the endpoint is excluded and checking the rearrangement.",
+         "mathLines": [
+          "7(-6)+8=4(-6)-10=-34",
+          "x<-6"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -414,6 +710,105 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x\\ge10"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -2.2,
+        12.2
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the inequality \\frac{x-6}{2}\\ge2."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "分子是整項未知數減六。要清除分母二，可以把兩邊同乘正數二。",
+         "en": "The numerator is the whole expression x-6. Clear the denominator by multiplying both sides by positive 2.",
+         "mathLines": [
+          "\\frac{x-6}{2}\\ge2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "左邊的二相約後留下整個分子，右邊二乘二得四；乘正數不用反號。",
+         "en": "Cancel the factor 2 on the left, leaving the whole numerator. The right side becomes 4; a positive multiplier keeps the sign.",
+         "mathLines": [
+          "2\\times\\frac{x-6}{2}\\ge2\\times2",
+          "\\Rightarrow x-6\\ge4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": 10,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "10",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "兩邊同加六便把未知數獨立出來；四加六得十。",
+         "en": "Add 6 to both sides to isolate x. Since 4+6=10, the bound is 10.",
+         "mathLines": [
+          "x-6+6\\ge4+6",
+          "\\Rightarrow x\\ge10"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": 10,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "10",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "代入十剛好等於二，而原題是大於或等於，所以十必須包括在解集內。",
+         "en": "Substituting 10 gives exactly 2. Because the original sign allows equality, include 10 in the solution.",
+         "mathLines": [
+          "\\frac{10-6}{2}=2",
+          "x\\ge10"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -490,6 +885,116 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x\\le1"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -2,
+        3
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the inequality \\frac{25-4x}{3}\\ge2x+5."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "分母三是正數，所以可以清分母而不反號。右邊整項都要乘三，用括號保留。",
+         "en": "The denominator 3 is positive, so clear it without reversing the sign. Multiply the entire right-hand side by 3.",
+         "mathLines": [
+          "25-4x\\ge3(2x+5)"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "三要乘括號內的兩項，因此得到六倍未知數加十五，不能只乘第一項。",
+         "en": "Multiply both terms inside the bracket by 3, giving 6x+15, not just 6x+5.",
+         "mathLines": [
+          "25-4x\\ge6x+15"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "兩邊同減六倍未知數，再同減二十五；把未知數留左邊，常數留右邊。",
+         "en": "Subtract 6x and 25 from both sides, keeping the variable terms on the left and constants on the right.",
+         "mathLines": [
+          "-4x-6x\\ge15-25",
+          "\\Rightarrow-10x\\ge-10"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 1,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "1"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "zh": "係數是負十，兩邊同除以負十要把大於或等於反轉為小於或等於。",
+         "en": "The coefficient is negative 10, so division reverses the greater-than-or-equal sign to less-than-or-equal.",
+         "mathLines": [
+          "x\\le1"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "x",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 1,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "1"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "代入一時左右都等於七，因此一符合原題的等號條件。",
+         "en": "At x=1 both sides equal 7, confirming that the endpoint satisfies the equality condition.",
+         "mathLines": [
+          "\\frac{25-4(1)}{3}=7",
+          "2(1)+5=7",
+          "x\\le1"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -575,6 +1080,153 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "\\text{No solution}"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -4,
+        8
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the compound inequality 2x+1>13 and -3x>6."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "先把兩條分開處理。第一條兩邊同減一，留下二倍未知數大於十二。",
+         "en": "Solve the two conditions separately. In the first, subtract 1 from both sides to obtain 2x>12.",
+         "mathLines": [
+          "2x>12"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 6,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "6",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "兩邊同除以正數二，方向不變；第一條要求未知數大於六。",
+         "en": "Divide by positive 2 without reversing the sign. The first condition requires x>6.",
+         "mathLines": [
+          "x>6"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 6,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "6",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "zh": "第二條兩邊同除以負三，必須反號，得到未知數小於負二。",
+         "en": "In the second condition divide by negative 3 and reverse the sign, giving x<-2.",
+         "mathLines": [
+          "-3x>6",
+          "\\Rightarrow x<-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 6,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "6",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "同一個數不可能既大於六又小於負二，兩個範圍沒有共同部分，所以無解。",
+         "en": "No number can be both greater than 6 and less than -2. The ranges have no common part, so there is no solution.",
+         "mathLines": [
+          "(6,\\infty)\\cap(-\\infty,-2)=\\varnothing",
+          "\\text{No solution}"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -651,6 +1303,162 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x<3"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -4,
+        5
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the compound inequality 5x-14<2x-5 or x+3\\le1."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "把兩邊同減二倍未知數，再同加十四，得到三倍未知數小於九。",
+         "en": "Subtract 2x and add 14 to both sides to obtain 3x<9.",
+         "mathLines": [
+          "5x-2x<-5+14",
+          "\\Rightarrow3x<9"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 3,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "3"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "除以正數三不用反號，第一個範圍是不包括三的左邊所有數。",
+         "en": "Divide by positive 3 without reversing the sign. The first range is everything below 3.",
+         "mathLines": [
+          "x<3"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 3,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "3"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "第二條兩邊同減三，得到小於或等於負二的範圍。",
+         "en": "Subtract 3 from both sides of the second condition to obtain x at most -2.",
+         "mathLines": [
+          "x+3\\le1",
+          "\\Rightarrow x\\le-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 3,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "3"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 3,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "3"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "小於或等於負二的數本身都小於三，所以第二個範圍已包含在第一個範圍之中。聯集保留較大的範圍。",
+         "en": "Every value at most -2 is already less than 3. The second range is contained in the first, so their union is x<3.",
+         "mathLines": [
+          "(-\\infty,3)\\cup(-\\infty,-2]=(-\\infty,3)",
+          "x<3"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -727,6 +1535,188 @@ window.LEARN_TOPIC_EN06 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "x>5"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -4,
+        7
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Solve the compound inequality 17-x<3(x-1) and 21+8x>5."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "zh": "右邊三乘未知數得三倍未知數，三乘負一得負三，留意展開後的負號。",
+         "en": "Distribute 3 across x-1 to obtain 3x-3, keeping the minus sign.",
+         "mathLines": [
+          "17-x<3x-3"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 5,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "5",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "兩邊同加未知數和三，再除以正數四。把答案寫成未知數在左邊時，大於五。",
+         "en": "Add x and 3 to both sides, then divide by positive 4. Writing x on the left gives x>5.",
+         "mathLines": [
+          "17+3<3x+x",
+          "\\Rightarrow20<4x",
+          "\\Rightarrow x>5"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 5,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "5",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "第二條兩邊同減二十一，先把八倍未知數獨立出來。",
+         "en": "Subtract 21 from both sides of the second condition to isolate 8x.",
+         "mathLines": [
+          "8x>5-21",
+          "\\Rightarrow8x>-16"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 5,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "5",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": -2,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-2",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "zh": "兩邊除以正數八，方向不變，得到大於負二的範圍。",
+         "en": "Divide by positive 8 without reversing the sign, obtaining x>-2.",
+         "mathLines": [
+          "x>-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": 5,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "5",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": -2,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-2",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": 5,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "5",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "final": true,
+         "zh": "必須同時大於五和大於負二；大於五的限制較嚴格，而且已保證大於負二。",
+         "en": "The value must exceed both 5 and -2. The stricter condition x>5 already guarantees x>-2.",
+         "mathLines": [
+          "(5,\\infty)\\cap(-2,\\infty)=(5,\\infty)",
+          "x>5"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -821,6 +1811,240 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "x<-2"
+       },
+       {
+        "part": "(b)",
+        "math": "-3",
+        "input": "-3"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -10,
+        2
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Consider the compound inequality -4(2x+3)>x+6 or 3x\\le-24 …… (*)."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "負四要乘括號內每一項，分別得到負八倍未知數和負十二。",
+         "en": "Multiply each term in 2x+3 by -4, obtaining -8x-12.",
+         "mathLines": [
+          "-8x-12>x+6"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "兩邊同減未知數，再同加十二，把同類項集中在同一邊。",
+         "en": "Subtract x and add 12 on both sides to collect the variable terms and constants.",
+         "mathLines": [
+          "-8x-x>6+12",
+          "\\Rightarrow-9x>18"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "part": "(a)",
+         "zh": "兩邊同除以負九，必須反轉大於號，得到小於負二。",
+         "en": "Divide by negative 9 and reverse the sign to get x<-2.",
+         "mathLines": [
+          "x<-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -8,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-8"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "第二條兩邊同除以正數三，不反號，端點負八包括在內。",
+         "en": "Divide the second condition by positive 3 without reversing the sign. Its endpoint -8 is included.",
+         "mathLines": [
+          "3x\\le-24",
+          "\\Rightarrow x\\le-8"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -8,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-8"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "符合其中一條就可以。小於或等於負八的數全部小於負二，所以聯集就是小於負二。",
+         "en": "Either condition suffices. All values at most -8 are already below -2, so the union is x<-2.",
+         "mathLines": [
+          "x<-2\\quad\\text{or}\\quad x\\le-8",
+          "\\Rightarrow x<-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -8,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-8"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "負二是嚴格上界，不能選。緊接負二以下的整數是負三，所有更大的整數都不符合。",
+         "en": "The strict upper bound excludes -2. The next smaller integer is -3, and every larger integer fails.",
+         "mathLines": [
+          "-3<-2",
+          "\\text{Greatest integer}=-3",
+          "x<-2",
+          "-3"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -925,6 +2149,239 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "x<-4"
+       },
+       {
+        "part": "(b)",
+        "math": "-5",
+        "input": "-5"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -8,
+        2
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "-4(x+8)>5x+4 or 2x\\le-12 …… (*)."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "負四乘未知數和八，分別得到負四倍未知數和負三十二。",
+         "en": "Distribute -4 across both x and 8 to obtain -4x-32.",
+         "mathLines": [
+          "-4x-32>5x+4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "兩邊同減五倍未知數，再同加三十二，得到負九倍未知數大於三十六。",
+         "en": "Subtract 5x and add 32 on both sides to obtain -9x>36.",
+         "mathLines": [
+          "-4x-5x>4+32",
+          "\\Rightarrow-9x>36"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "part": "(a)",
+         "zh": "兩邊同除以負九，大於號反轉為小於號，端點負四不包括。",
+         "en": "Divide by negative 9 and reverse the sign, giving a strict upper bound of -4.",
+         "mathLines": [
+          "x<-4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -6,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-6"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "第二條兩邊除以正數二，方向不變，得到小於或等於負六。",
+         "en": "Divide the second condition by positive 2 without changing the sign, giving x at most -6.",
+         "mathLines": [
+          "2x\\le-12",
+          "\\Rightarrow x\\le-6"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -6,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-6"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "小於或等於負六的數全部已經小於負四，取聯集時不需要額外增加任何範圍。",
+         "en": "Every value at most -6 is already below -4, so the second condition adds no new values to the union.",
+         "mathLines": [
+          "x<-4\\quad\\text{or}\\quad x\\le-6",
+          "\\Rightarrow x<-4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -6,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "-6"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": -4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "-4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "負四不包括，向下一個整數是負五，因此最大整數是負五，不是負四。",
+         "en": "The endpoint -4 is excluded. The next integer below it is -5, so -5 is the greatest allowed integer.",
+         "mathLines": [
+          "\\text{Greatest integer}=-5",
+          "x<-4",
+          "-5"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -1029,6 +2486,228 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "x\\in\\mathbb{R}"
+       },
+       {
+        "part": "(b)",
+        "math": "1",
+        "input": "1"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -4.640000000000001,
+        12.64
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "2x-5>3(x-5) or x\\ge-2 …… (*)."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "先把三乘進括號每一項，尤其要保留三乘負五所得的負十五。",
+         "en": "Distribute 3 across the bracket, including 3 times -5, to obtain 3x-15.",
+         "mathLines": [
+          "2x-5>3x-15"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 10,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "10"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "part": "(a)",
+         "zh": "移項後得到負未知數大於負十；除以負一時反號，所以是小於十。",
+         "en": "Collect terms to get -x>-10, then divide by negative 1 and reverse the sign to obtain x<10.",
+         "mathLines": [
+          "2x-3x>-15+5",
+          "\\Rightarrow-x>-10",
+          "\\Rightarrow x<10"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 10,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "10"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": -2,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-2",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "第二條已經是大於或等於負二。小於十的數符合第一條，十或以上的數符合第二條。",
+         "en": "The second condition is already x at least -2. Values below 10 satisfy the first; values at least 10 satisfy the second.",
+         "mathLines": [
+          "x<10\\quad\\text{or}\\quad x\\ge-2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 10,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "10"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": -2,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-2",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "兩段中間沒有缺口，而且重疊，所以任何實數都至少符合一條，解集是所有實數。",
+         "en": "The ranges overlap with no gap. Every real number satisfies at least one condition, so the solution is all real numbers.",
+         "mathLines": [
+          "(-\\infty,10)\\cup[-2,\\infty)=\\mathbb{R}"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 10,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "10"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": -2,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-2",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∪",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "解集是所有實數，但題目特別要正整數。正整數從一開始，零不屬於正整數。",
+         "en": "Although all real values are allowed, the question asks for a positive integer. Positive integers begin at 1; zero is not positive.",
+         "mathLines": [
+          "1,2,3,\\ldots",
+          "\\text{Least positive integer}=1",
+          "x\\in\\mathbb{R}",
+          "1"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -1124,6 +2803,264 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "-3<x\\le2"
+       },
+       {
+        "part": "(b)",
+        "math": "2",
+        "input": "2"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -5,
+        4
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Find the following."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "分母六是正數，可清分母而不反號。負七也要乘六，所以變成負四十二。",
+         "en": "Clear the positive denominator 6 without reversing the sign. Multiply -7 by 6 as well, giving -42.",
+         "mathLines": [
+          "5(3-x)-42<12(x+2)"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "五要乘三和負未知數，十二要乘未知數和二，兩邊都要分配到每一項。",
+         "en": "Distribute 5 across 3-x and 12 across x+2, multiplying every term.",
+         "mathLines": [
+          "15-5x-42<12x+24"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "把含未知數項集中左邊，把常數集中右邊；右邊二十四減十五加四十二得五十一。",
+         "en": "Collect x terms on the left and constants on the right; 24-15+42=51.",
+         "mathLines": [
+          "-5x-12x<24-15+42",
+          "\\Rightarrow-17x<51"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-3",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "part": "(a)",
+         "zh": "兩邊同除以負十七，不等號反轉，負三是嚴格下界而不包括。",
+         "en": "Divide by negative 17 and reverse the sign. The lower bound -3 is strict and excluded.",
+         "mathLines": [
+          "x>-3"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-3",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": "-3",
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "第二條兩邊同加二。題目用 both，要同時大於負三和小於或等於二。",
+         "en": "Add 2 to both sides of the second condition. \"Both\" requires x above -3 and at most 2 simultaneously.",
+         "mathLines": [
+          "x-2\\le0",
+          "\\Rightarrow x\\le2",
+          "\\Rightarrow-3<x\\le2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-3",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": "-3",
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "zh": "負三因嚴格下界被排除，負二和負一符合；零和正數都不是負整數。",
+         "en": "The strict bound excludes -3. Only -2 and -1 are negative integers in the range; zero and positive values do not count.",
+         "mathLines": [
+          "\\{-2,-1\\}"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "-3",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -3,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": true,
+              "loLabel": "-3",
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "清單只有兩個不同的整數，所以答案是二；不要把整個區間內的所有整數都數入。",
+         "en": "The list has exactly two distinct integers. Do not count every integer in the interval when only negative integers are requested.",
+         "mathLines": [
+          "\\text{Number of negative integers}=2",
+          "-3<x\\le2",
+          "2"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -1237,6 +3174,238 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "-\\frac{13}{4}<x<4"
+       },
+       {
+        "part": "(b)",
+        "math": "3",
+        "input": "3"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -5.25,
+        6
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Consider the compound inequality 3x+4>\\frac{5x-1}{3} and 2x-3<5 …… (*)."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "兩邊同乘正數三，不用反號。左邊的三倍未知數和四都要乘三。",
+         "en": "Multiply both sides by positive 3 without reversing the sign. Multiply both 3x and 4 on the left by 3.",
+         "mathLines": [
+          "9x+12>5x-1"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "兩邊同減五倍未知數和十二，得到四倍未知數大於負十三。",
+         "en": "Subtract 5x and 12 from both sides, giving 4x>-13.",
+         "mathLines": [
+          "9x-5x>-1-12",
+          "\\Rightarrow4x>-13"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "除以正數四不用反號。保留負十三除以四作準確下界，不要過早取整數。",
+         "en": "Divide by positive 4 without reversing the sign. Keep -13/4 as the exact lower bound rather than rounding to an integer.",
+         "mathLines": [
+          "x>-\\frac{13}{4}"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "第二條先兩邊同加三，再同除以正數二，得到嚴格上界四。",
+         "en": "For the second condition, add 3 and divide by positive 2 to obtain the strict upper bound 4.",
+         "mathLines": [
+          "2x<8",
+          "\\Rightarrow x<4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "4"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": 4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": "4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(a)",
+         "zh": "兩條必須同時成立，答案是位於兩個端點之間，兩端都不包括。",
+         "en": "Both conditions must hold, so take the values between the two bounds, excluding both endpoints.",
+         "mathLines": [
+          "-\\frac{13}{4}<x<4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "1",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": null,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "4"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -3.25,
+              "hi": 4,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": "−13/4",
+              "hiLabel": "4"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "負三大於負三點二五，因此包括在內。負三、負二、負一共三個，零不是負數。",
+         "en": "Since -3 is greater than -3.25, it is included. The negative integers are -3, -2 and -1: three in total; zero is not negative.",
+         "mathLines": [
+          "-\\frac{13}{4}=-3.25",
+          "\\{-3,-2,-1\\}\\Rightarrow3\\text{ integers}",
+          "-\\frac{13}{4}<x<4",
+          "3"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {
@@ -1341,6 +3510,241 @@ window.LEARN_TOPIC_EN06 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "x\\ge-4"
+       },
+       {
+        "part": "(b)",
+        "math": "6",
+        "input": "6"
+       }
+      ],
+      "inequalityAnim": {
+       "variable": "x",
+       "domain": [
+        -6,
+        4
+       ],
+       "layout": "side-by-side",
+       "label": {
+        "en": "Find the following."
+       },
+       "intro": {
+        "zh": "先讀清楚不等號與「及／或」，按下一步追蹤計算與數線上的解集。",
+        "en": "Read the inequality signs and AND/OR, then advance to follow the algebra and solution ranges."
+       },
+       "steps": [
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "兩邊同乘正數五，不等號不變；右邊二乘五變成十，再乘整個括號。",
+         "en": "Multiply by positive 5 without changing the sign. On the right, 5 times 2 becomes 10 multiplying the whole bracket.",
+         "mathLines": [
+          "3x-8\\le10(x+2)"
+         ]
+        },
+        {
+         "view": {
+          "lanes": []
+         },
+         "part": "(a)",
+         "zh": "先展開右邊括號，再把未知數留左邊，常數留右邊。",
+         "en": "Expand the right-hand bracket, then collect variable terms on the left and constants on the right.",
+         "mathLines": [
+          "3x-8\\le10x+20",
+          "\\Rightarrow3x-10x\\le20+8",
+          "\\Rightarrow-7x\\le28"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "(a)",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "flip": true,
+         "part": "(a)",
+         "zh": "係數是負七，所以除法使小於或等於反轉為大於或等於；端點負四包括。",
+         "en": "Dividing by negative 7 reverses less-than-or-equal to greater-than-or-equal. Include the endpoint -4.",
+         "mathLines": [
+          "x\\ge-4"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "(a)",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "zh": "第二問另外要求四倍未知數減八小於零，先加八再除以正數四。",
+         "en": "Part (b) also requires 4x-8<0. Add 8, then divide by positive 4.",
+         "mathLines": [
+          "4x-8<0",
+          "\\Rightarrow4x<8",
+          "\\Rightarrow x<2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "(a)",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": 2,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "zh": "同時符合第一問及新增條件，要取交集：下界負四包括，上界二不包括。",
+         "en": "Intersect the answer to part (a) with the new condition: include the lower bound -4 and exclude the upper bound 2.",
+         "mathLines": [
+          "-4\\le x<2"
+         ]
+        },
+        {
+         "view": {
+          "lanes": [
+           {
+            "label": "(a)",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": null,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": null
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "2",
+            "intervals": [
+             {
+              "lo": null,
+              "hi": 2,
+              "loClosed": false,
+              "hiClosed": false,
+              "loLabel": null,
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "given"
+           },
+           {
+            "label": "∩",
+            "intervals": [
+             {
+              "lo": -4,
+              "hi": 2,
+              "loClosed": true,
+              "hiClosed": false,
+              "loLabel": "-4",
+              "hiLabel": "2"
+             }
+            ],
+            "colour": "claim"
+           }
+          ]
+         },
+         "part": "(b)",
+         "final": true,
+         "zh": "本題問整數，沒有加「負」或「正」，所以零和所有符合條件的正負整數都要計。",
+         "en": "The question asks for integers without restricting their sign, so include zero and every allowed positive or negative integer.",
+         "mathLines": [
+          "\\{-4,-3,-2,-1,0,1\\}",
+          "\\Rightarrow6\\text{ integers}",
+          "x\\ge-4",
+          "6"
+         ]
+        }
+       ]
+      }
+     },
      "solution": {
       "steps": [
        {

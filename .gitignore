@@ -8,6 +8,8 @@ paper2025.json
 
 # 依賴與快取
 node_modules/
+.playwright-cli/
+output/playwright/
 __pycache__/
 *.pyc
 

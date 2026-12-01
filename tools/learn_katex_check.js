@@ -110,6 +110,17 @@ Object.keys(solutions).forEach((qid) => {
   }
 });
 
+// Answer summaries and the synchronised diagram captions are also source data.
+const revisions = JSON.parse(fs.readFileSync(path.join(dataDir, "revision.json"), "utf8")).questions;
+for (const [qid, revision] of Object.entries(revisions)) {
+  revision.answers.forEach((a) => check(a.math, qid + " revision answer"));
+  for (const st of (revision.inequalityAnim || {}).steps || []) {
+    (st.mathLines || []).forEach((math) => check(math, qid + " diagram math"));
+    checkField(st.zh, qid + " diagram zh");
+    checkField(st.en, qid + " diagram en");
+  }
+}
+
 console.log(`checked ${checked} LaTeX fragment(s) across ${bank.questions.length} questions, ` +
             `${(concepts.cards || []).length} concept cards and ${Object.keys(solutions).length} solutions`);
 console.log(errors ? `${errors} LaTeX problem(s)` : "all LaTeX renders cleanly");

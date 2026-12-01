@@ -27,9 +27,10 @@
       s.long = s.long || {};    // { qid: true }（已讀完示範）
       s.cards = s.cards || {};  // { lessonId: true }（已看完概念卡）
       s.weak = s.weak || {};    // { qid: {ts} }（自己按「加入弱點升級庫」的長／短答題）
+      s.revision = s.revision || {}; // draft answers and revealed steps, by question
       return s;
     } catch (e) {
-      return { mc: {}, long: {}, cards: {}, weak: {} };
+      return { mc: {}, long: {}, cards: {}, weak: {}, revision: {} };
     }
   }
   function save() {
@@ -314,7 +315,7 @@
         zh: "要清除這個網站的學習進度嗎？",
         en: "Clear the progress of this site?"
       }))) return;
-      store = { mc: {}, long: {}, cards: {} };
+      store = { mc: {}, long: {}, cards: {}, weak: {}, revision: {} };
       save();
       location.reload();
     };
@@ -454,7 +455,7 @@
       if (nameEl) setPair(nameEl, topic.name || { zh: topic.id });
       var enEl = qs("#topic-en");        /* 英文名已在 #topic-name 內，這裡不再重複 */
       if (enEl) enEl.textContent = "";
-      document.title = T(topic.name || { zh: topic.id }) + " · 自學追上站 / Catch-up Maths";
+      document.title = T(topic.name || { zh: topic.id }) + " · Endeavour";
 
       // 頁數導覽列（多節課題插入「第 N 節」分隔 —— 否則兩個「學習」分不清是哪一節）
       var nav = qs("#pagenav");
@@ -662,6 +663,7 @@
 
   function renderPage(pages, cur, tid, focusQid) {
     var body = qs("#topic-body");
+    if (window.ENDEAVOUR_REVISION) window.ENDEAVOUR_REVISION.dispose();
     body.innerHTML = "";
     var p = pages[cur];
     if (!p) { body.appendChild(el("div", "empty", "這一頁沒有內容")); return; }
@@ -950,6 +952,10 @@
      { header: "示範 2 / 5", nextLabel: "下一條示範 →", onNext: fn, prev: fn|null } */
   function renderLong(body, page, pages, cur, tid, opt) {
     var q = page.q;
+    if (q.revision && window.ENDEAVOUR_REVISION) {
+      renderRevision(body, page, pages, cur, tid);
+      return;
+    }
     var sol = q.solution || {};
     var steps = sol.steps || [];
     var shown = 0;
@@ -1140,6 +1146,35 @@
       }
     }
     body.appendChild(card);
+  }
+
+  function renderRevision(body, page, pages, cur, tid) {
+    var q = page.q;
+    store.revision = store.revision || {};
+    var state = store.revision[q.id] || (store.revision[q.id] = {});
+    window.ENDEAVOUR_REVISION.mount(body, q, {
+      el: el, biNode: biNode, btnPair: btnPair, formulaBlock: formulaBlock,
+      ai: aiOn() ? function () { openPrompt({ q: q, item: q }); } : null,
+      aiStep: aiOn() ? function (st, i) { return aiStepBtn(q, st, i); } : null,
+      weak: weakBtn(q), extras: appendStepExtras,
+      traps: appendLongTraps, alt: appendAlt,
+      state: state, save: save,
+      complete: function () {
+        store.long[q.id] = true;
+        save();
+        var nb = navPageBtn(cur);
+        if (nb) nb.classList.add("done");
+        var progress = qs("#topic-progress");
+        if (progress) setPair(progress, {
+          zh: "已完成 " + topicPercent(TOPIC) + "%",
+          en: topicPercent(TOPIC) + "% complete"
+        });
+      },
+      previous: cur > 0 ? function () { gotoPage(tid, cur - 1); } : null,
+      previousIsQuestion: cur > 1 && pages[cur - 1].kind === "long",
+      next: cur + 1 < pages.length ? function () { gotoPage(tid, cur + 1); } : null,
+      home: function () { go("index.html"); }
+    });
   }
 
   /* ── 同一頁看多條示範（像學習頁那樣用「下一條」切換）──────────────────── */

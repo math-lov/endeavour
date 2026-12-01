@@ -238,6 +238,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "48",
+        "input": "48"
+       },
+       {
+        "part": "(b)",
+        "math": "14",
+        "input": "14"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -324,6 +338,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "12",
+        "input": "12"
+       },
+       {
+        "part": "(b)",
+        "math": "16",
+        "input": "16"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -401,6 +429,15 @@ window.LEARN_TOPIC_EN07 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "720",
+        "input": "720"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -477,6 +514,15 @@ window.LEARN_TOPIC_EN07 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "2520",
+        "input": "2520"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -562,6 +608,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "252",
+        "input": "252"
+       },
+       {
+        "part": "(b)",
+        "math": "30240",
+        "input": "30240"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -639,6 +699,15 @@ window.LEARN_TOPIC_EN07 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "5880",
+        "input": "5880"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -724,6 +793,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "362880",
+        "input": "362880"
+       },
+       {
+        "part": "(b)",
+        "math": "2880",
+        "input": "2880"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -810,6 +893,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "4320",
+        "input": "4320"
+       },
+       {
+        "part": "(b)",
+        "math": "14400",
+        "input": "14400"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -927,6 +1024,25 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "21",
+        "input": "21"
+       },
+       {
+        "part": "(b)",
+        "math": "420",
+        "input": "420"
+       },
+       {
+        "part": "(c)",
+        "math": "441",
+        "input": "441"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1023,6 +1139,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "74613",
+        "input": "74613"
+       },
+       {
+        "part": "(b)",
+        "math": "72897",
+        "input": "72897"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1109,6 +1239,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "362880",
+        "input": "362880"
+       },
+       {
+        "part": "(b)",
+        "math": "60480",
+        "input": "60480"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1186,6 +1330,15 @@ window.LEARN_TOPIC_EN07 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "24345",
+        "input": "24345"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1262,6 +1415,15 @@ window.LEARN_TOPIC_EN07 = {
      },
      "parts": [],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "",
+        "math": "441987",
+        "input": "441987"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
@@ -1365,6 +1527,20 @@ window.LEARN_TOPIC_EN07 = {
       }
      ],
      "review": null,
+     "revision": {
+      "answers": [
+       {
+        "part": "(a)",
+        "math": "108",
+        "input": "108"
+       },
+       {
+        "part": "(b)",
+        "math": "112",
+        "input": "112"
+       }
+      ]
+     },
      "solution": {
       "steps": [
        {
