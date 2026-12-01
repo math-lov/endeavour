@@ -229,30 +229,57 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先決定怎樣計一次選擇",
+         "en": "Step 1 · Decide what counts as one outcome"
         },
-        "math": "\\binom{8}{3}=56",
-        "zh": "八瓶飲品同時選三瓶，不計抽取次序，所以樣本總數用組合。",
-        "en": "Choose three of the eight bottles simultaneously; order does not matter, so count combinations."
+        "math": "3+5=8\\text{ bottles}",
+        "zh": "八瓶飲品中同時選三瓶，換抽取次序仍是同一組，因此分子分母都用組合，不用排列。",
+        "en": "Three bottles are selected simultaneously from eight. Reordering the same bottles changes nothing, so use combinations in both counts."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 計算全部等可能的選擇",
+         "en": "Step 2 · Count all equally likely selections"
         },
-        "math": "P(\\text{3 soft drinks})=\\frac{\\binom{3}{3}}{56}\n=\\frac{1}{56}",
-        "zh": "三瓶全是汽水只有一組選法，再除以五十六組等可能的選擇。",
-        "en": "There is only one way to choose all three soft drinks; divide by the 56 equally likely selections."
+        "math": "\\binom{8}{3}=\\frac{8!}{3!5!}\n=56",
+        "zh": "總數必須包括汽水和茶所有混合情況，所以從全部八瓶中選三瓶。",
+        "en": "The total must include every mixture of soft drinks and tea, so choose three from all eight bottles."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算全汽水的選法",
+         "en": "Step 3 · (a) Count all-soft-drink selections"
         },
-        "math": "P(\\text{3 tea})=\\frac{\\binom{5}{3}}{56}\n=\\frac{10}{56}=\\frac{5}{28}",
-        "zh": "從五瓶茶中選三瓶有十組，分母仍用全部八瓶中選三瓶。",
-        "en": "Choose three of the five tea bottles in ten ways; the denominator still counts all selections from eight bottles.",
+        "math": "\\binom{3}{3}=1",
+        "zh": "汽水剛好只有三瓶，要全選汽水就必須把這三瓶全部選出，只有一種組合。",
+        "en": "There are exactly three soft drinks. Selecting three of them means taking all three, giving only one combination."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 有利數除以總數",
+         "en": "Step 4 · (a) Divide the favourable count by the total"
+        },
+        "math": "\\frac{1}{56}",
+        "zh": "一種有利組合除以五十六種等可能組合，就是三瓶全汽水的機率。",
+        "en": "Divide the one favourable selection by the 56 equally likely selections to obtain the probability of all soft drinks."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 計算全茶的選法",
+         "en": "Step 5 · (b) Count all-tea selections"
+        },
+        "math": "\\binom{5}{3}=\\frac{5!}{3!2!}\n=10",
+        "zh": "三瓶全是茶，就從五瓶茶中選三瓶。這裡分子只計符合要求的選擇。",
+        "en": "For three tea bottles, choose three from the five teas. The numerator counts only selections meeting this requirement."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 分母保持相同再約分",
+         "en": "Step 6 · (b) Keep the same denominator and simplify"
+        },
+        "math": "\\frac{10}{56}\n=\\frac{5}{28}",
+        "zh": "抽取方法沒有改變，所以總數仍是五十六，只有分子改為十。分子分母同除以 $2$，約至最簡。",
+        "en": "The draw has not changed, so the total remains 56; only the favourable count changes to 10. Divide numerator and denominator by 2 to simplify.",
         "highlight": [
          "\\frac{1}{56}",
          "\\frac{5}{28}"
@@ -310,39 +337,66 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計全部兩球組合",
+         "en": "Step 1 · Count all pairs of balls"
         },
-        "math": "\\binom{12}{2}=66",
-        "zh": "七個籃球和五個足球共十二個球，同時選兩個共有六十六組。",
-        "en": "There are twelve balls altogether and 66 unordered pairs."
+        "math": "\\binom{12}{2}=\\frac{12!}{2!10!}\n=66",
+        "zh": "七個籃球加五個足球共十二個球，同時選兩個不分次序，所以總樣本數是十二選二。",
+        "en": "There are 7+5=12 balls. Selecting two simultaneously is unordered, so the sample-space size is C(12,2)."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 計算兩個籃球的選法",
+         "en": "Step 2 · (a) Count pairs of basketballs"
         },
-        "math": "P(\\text{2 basketballs})=\\frac{\\binom{7}{2}}{66}\n=\\frac{21}{66}=\\frac{7}{22}",
-        "zh": "兩個都是籃球，從七個籃球中選兩個作為有利情況。",
-        "en": "For two basketballs, count pairs chosen from the seven basketballs."
+        "math": "\\binom{7}{2}=\\frac{7!}{2!5!}\n=21",
+        "zh": "兩球全是籃球，分子只能從七個籃球中選兩個，不能包括足球。",
+        "en": "For two basketballs, choose both from the seven basketballs; footballs cannot appear in the favourable count."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算兩籃球機率",
+         "en": "Step 3 · (a) Calculate the two-basketball probability"
         },
-        "math": "P(\\text{2 footballs})=\\frac{\\binom{5}{2}}{66}\n=\\frac{10}{66}=\\frac{5}{33}",
-        "zh": "兩個都是足球，從五個足球中選兩個，分母保持不變。",
-        "en": "For two footballs, choose a pair from the five footballs with the same denominator."
+        "math": "\\frac{21}{66}\n=\\frac{7}{22}",
+        "zh": "把二十一種籃球組合除以全部六十六種兩球組合。分子分母同除以 $3$，約至最簡。",
+        "en": "Divide the 21 basketball pairs by all 66 equally likely pairs. Divide numerator and denominator by 3 to simplify."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 4 步 · (b) 計算兩個足球的選法",
+         "en": "Step 4 · (b) Count pairs of footballs"
         },
-        "math": "P(\\text{same kind})=\\frac{21+10}{66}\n=\\frac{31}{66}",
-        "zh": "同類包括全籃球或全足球，兩種情況不可能同時發生，所以相加。",
-        "en": "Same kind means two basketballs or two footballs; the disjoint cases can be added.",
+        "math": "\\binom{5}{2}=\\frac{5!}{2!3!}\n=10",
+        "zh": "兩球全是足球，從五個足球中選兩個，得到十種有利組合。",
+        "en": "For two footballs, choose two from the five footballs to obtain ten favourable pairs."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 計算兩足球機率",
+         "en": "Step 5 · (b) Calculate the two-football probability"
+        },
+        "math": "\\frac{10}{66}\n=\\frac{5}{33}",
+        "zh": "分母仍是全部十二個球的兩球組合，不能改成只計足球。分子分母同除以 $2$，約至最簡。",
+        "en": "The denominator still counts pairs from all twelve balls, not just footballs. Divide numerator and denominator by 2 to simplify."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (c) 同類包含兩種互斥情況",
+         "en": "Step 6 · (c) Same kind has two disjoint cases"
+        },
+        "math": "21+10=31",
+        "zh": "同類可以兩籃球或兩足球，兩類不可能同時發生，所以有利組合數相加。",
+        "en": "Same kind means two basketballs or two footballs. The two cases cannot occur together, so add their counts."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (c) 把合計有利數除以總數",
+         "en": "Step 7 · (c) Divide the combined count by the total"
+        },
+        "math": "\\frac{31}{66}",
+        "zh": "同類共有三十一種有利組合，除以全部六十六組，這個分數已是最簡。",
+        "en": "There are 31 same-kind pairs out of 66 possible pairs. This fraction is already in lowest terms.",
         "highlight": [
          "\\frac{7}{22}",
          "\\frac{5}{33}",
@@ -397,30 +451,57 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計全部四人組",
+         "en": "Step 1 · Count all four-person groups"
         },
-        "math": "\\binom{14}{4}=1001",
-        "zh": "六名男生和八名女生共十四人，四人組共有一千零一種。",
-        "en": "There are fourteen people altogether, giving 1001 equally likely groups of four."
+        "math": "\\binom{14}{4}=\\frac{14!}{4!10!}\n=1001",
+        "zh": "六男八女共十四人，同時選四人不分次序，所以全部等可能結果用十四選四。",
+        "en": "There are fourteen people. Choose four simultaneously without ordering them, giving C(14,4) equally likely groups."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 計算全男生的組合",
+         "en": "Step 2 · (a) Count all-boy groups"
         },
-        "math": "P(\\text{4 boys})=\\frac{\\binom{6}{4}}{1001}\n=\\frac{15}{1001}",
-        "zh": "四名全是男生，從六名男生中選四名作為有利組合。",
-        "en": "For an all-boy group, choose four of the six boys."
+        "math": "\\binom{6}{4}=\\frac{6!}{4!2!}\n=15",
+        "zh": "四名全是男生，必須全部從六名男生中選，不能再乘排列數。",
+        "en": "All four must come from the six boys. Do not multiply by an ordering factor for an unordered group."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算全男生機率",
+         "en": "Step 3 · (a) Calculate the all-boy probability"
         },
-        "math": "P(\\text{same gender})=\\frac{15+\\binom{8}{4}}{1001}\n=\\frac{85}{1001}",
-        "zh": "同一性別可以全是男生或全是女生，女生的七十組也必須包括。",
-        "en": "Same gender includes all boys or all girls; include the seventy all-girl groups as well.",
+        "math": "\\frac{15}{1001}",
+        "zh": "十五個全男組合除以全部一千零一組，分子分母沒有共同因數。",
+        "en": "Divide the fifteen all-boy groups by all 1001 groups; the fraction is already in lowest terms."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 另外計算全女生的組合",
+         "en": "Step 4 · (b) Also count all-girl groups"
+        },
+        "math": "\\binom{8}{4}=\\frac{8!}{4!4!}\n=70",
+        "zh": "同一性別不只包括男生，也包括四名全是女生，所以要計八名女生中選四名。",
+        "en": "Same gender includes four girls as well as four boys, so also choose four of the eight girls."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 把兩類同一性別相加",
+         "en": "Step 5 · (b) Add the two same-gender cases"
+        },
+        "math": "15+70=85",
+        "zh": "全男和全女互不重疊，把十五組和七十組相加，合共八十五組。",
+        "en": "All-boy and all-girl groups are disjoint. Add fifteen and seventy to obtain 85 favourable groups."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 計算同一性別機率",
+         "en": "Step 6 · (b) Calculate the same-gender probability"
+        },
+        "math": "\\frac{85}{1001}",
+        "zh": "總樣本沒有改變，仍除以一千零一，不能只除以男生或女生的組合數。",
+        "en": "The sample space is unchanged: divide by 1001, not by only the boy or girl combinations.",
         "highlight": [
          "\\frac{15}{1001}",
          "\\frac{85}{1001}"
@@ -474,30 +555,66 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計所有兩粒糖的組合",
+         "en": "Step 1 · Count every pair of beans"
         },
-        "math": "\\binom{13}{2}=78",
-        "zh": "十三粒糖中選兩粒不計次序，全部等可能組合共有七十八組。",
-        "en": "There are 78 unordered selections of two beans from thirteen."
+        "math": "\\binom{13}{2}=\\frac{13!}{2!11!}\n=78",
+        "zh": "六紅七綠共十三粒，同時選兩粒不計先後，所以全部有七十八組等可能結果。",
+        "en": "There are thirteen beans altogether. Selecting two without order gives 78 equally likely pairs."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 計算兩紅的選法",
+         "en": "Step 2 · (a) Count two-red selections"
         },
-        "math": "P(\\text{same colour})=\\frac{\\binom{6}{2}+\\binom{7}{2}}{78}\n=\\frac{36}{78}=\\frac{6}{13}",
-        "zh": "同色可以兩紅或兩綠，分別計組合後相加。",
-        "en": "Same colour means two red or two green; count each disjoint case and add."
+        "math": "\\binom{6}{2}=\\frac{6!}{2!4!}\n=15",
+        "zh": "兩粒同色的第一類是全紅，從六粒紅糖中選兩粒。",
+        "en": "The first same-colour case is two red beans, chosen from the six red beans."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算兩綠的選法",
+         "en": "Step 3 · (a) Count two-green selections"
         },
-        "math": "P(\\text{different colours})=\\frac{6\\times7}{78}\n=\\frac{7}{13}",
-        "zh": "不同色就是一紅一綠，選紅和選綠相乘；也可用一減第一問核對。",
-        "en": "Different colours means one red and one green, so multiply their counts; check by complementing part (a).",
+        "math": "\\binom{7}{2}=\\frac{7!}{2!5!}\n=21",
+        "zh": "另一類是全綠，從七粒綠糖中選兩粒；不要漏掉這一種顏色。",
+        "en": "The other case is two green beans, chosen from seven. Include this colour as well."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 把兩類有利組合相加",
+         "en": "Step 4 · (a) Add the favourable cases"
+        },
+        "math": "15+21=36",
+        "zh": "兩紅和兩綠不會重複，因此同色共有十五加二十一，即三十六組。",
+        "en": "A pair cannot be both all red and all green, so add the disjoint counts to obtain 36."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (a) 計算同色機率",
+         "en": "Step 5 · (a) Calculate the same-colour probability"
+        },
+        "math": "\\frac{36}{78}\n=\\frac{6}{13}",
+        "zh": "同色有利組合三十六，除以全部七十八組。分子分母同除以 $6$，約至最簡。",
+        "en": "Divide the 36 same-colour pairs by all 78 pairs. Divide numerator and denominator by 6 to simplify."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 不同色是一紅一綠",
+         "en": "Step 6 · (b) Different colours means one of each"
+        },
+        "math": "\\binom{6}{1}\\binom{7}{1}=6\\times7=42",
+        "zh": "從六粒紅糖中選一粒，再從七粒綠糖中選一粒，兩個選擇同時完成所以相乘。",
+        "en": "Choose one of six red beans and one of seven green beans. Both choices are required, so multiply."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 計算不同色機率",
+         "en": "Step 7 · (b) Calculate the different-colour probability"
+        },
+        "math": "\\frac{42}{78}\n=\\frac{7}{13}",
+        "zh": "四十二組有利選擇除以七十八組；兩問的機率相加應等於一，可用作檢查。分子分母同除以 $6$，約至最簡。",
+        "en": "Divide the 42 favourable pairs by 78. The two answers should sum to one, providing a check. Divide numerator and denominator by 6 to simplify.",
         "highlight": [
          "\\frac{6}{13}",
          "\\frac{7}{13}"
@@ -551,30 +668,57 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先把三類書全部計入總數",
+         "en": "Step 1 · Include all three book types in the total"
         },
-        "math": "\\binom{14}{2}=91",
-        "zh": "三本中文書、五本英文書和六本數學書共十四本，任選兩本。",
-        "en": "There are fourteen books altogether; the sample space consists of all 91 pairs."
+        "math": "\\binom{14}{2}=\\frac{14!}{2!12!}\n=91",
+        "zh": "三本中文、五本英文、六本數學共十四本。全部兩書組合是分母，沒有種類限制。",
+        "en": "There are 3+5+6=14 books. The denominator counts all pairs without any subject restriction."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 兩本全是數學書",
+         "en": "Step 2 · (a) Choose two Mathematics books"
         },
-        "math": "P(\\text{2 Maths})=\\frac{\\binom{6}{2}}{91}\n=\\frac{15}{91}",
-        "zh": "從六本數學書中選兩本，得到十五組有利選擇。",
-        "en": "Choose two of the six Mathematics books to obtain fifteen favourable pairs."
+        "math": "\\binom{6}{2}=\\frac{6!}{2!4!}\n=15",
+        "zh": "有利情況只能從六本數學書中選兩本，得到十五組。",
+        "en": "Favourable pairs choose both books from the six Mathematics books, giving fifteen pairs."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 有利組合除以總組合",
+         "en": "Step 3 · (a) Divide favourable pairs by all pairs"
         },
-        "math": "P(\\text{no Maths})=\\frac{\\binom{8}{2}}{91}\n=\\frac{28}{91}=\\frac{4}{13}",
-        "zh": "沒有數學書表示兩本都從八本非數學書中選，中文加英文先合在一起。",
-        "en": "No Mathematics book means choose both from the eight non-Mathematics books, combining Chinese and English first.",
+        "math": "\\frac{15}{91}",
+        "zh": "用十五除以九十一，這個分數已不能再約簡。",
+        "en": "Divide fifteen by 91; the fraction is already in lowest terms."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 先合併所有非數學書",
+         "en": "Step 4 · (b) Pool all non-Mathematics books"
+        },
+        "math": "3+5=8",
+        "zh": "沒有數學書表示兩本可來自中文或英文，包括一中一英，所以先把這八本合成一組。",
+        "en": "No Mathematics book allows Chinese, English or a mixed pair. Pool the eight non-Mathematics books before choosing."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 從八本非數學書中選兩本",
+         "en": "Step 5 · (b) Choose two of the eight other books"
+        },
+        "math": "\\binom{8}{2}=\\frac{8!}{2!6!}\n=28",
+        "zh": "從八本中選兩本，會自動包括兩中、兩英和一中一英，不會漏計。",
+        "en": "Choosing any two from these eight automatically includes two Chinese, two English and mixed pairs."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 分母仍計所有書",
+         "en": "Step 6 · (b) Keep all books in the denominator"
+        },
+        "math": "\\frac{28}{91}\n=\\frac{4}{13}",
+        "zh": "分子二十八只計沒有數學書的組合，分母九十一仍包括所有可能兩書組合。分子分母同除以 $7$，約至最簡。",
+        "en": "The numerator 28 counts pairs without Mathematics, while the denominator 91 still includes all possible pairs. Divide numerator and denominator by 7 to simplify.",
         "highlight": [
          "\\frac{15}{91}",
          "\\frac{4}{13}"
@@ -628,21 +772,48 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 首位零也可以使用",
+         "en": "Step 1 · (a) Zero is allowed in the first position"
         },
-        "math": "P(10,4)=10\\times9\\times8\\times7\n=5040",
-        "zh": "密碼由四個不同數字依次組成，首位可以是零，因此首位有十個選擇。",
-        "en": "The password has four different ordered digits. Leading zero is allowed, so there are ten choices for the first digit."
+        "math": "10\\text{ choices for the first digit}",
+        "zh": "題目說密碼而不是四位整數，零可以開頭。零至九共十個數字，首位有十種選擇。",
+        "en": "This is a password, not a four-digit integer, so a leading zero is valid. Digits 0 through 9 give ten choices for the first position."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 數字不同，逐位扣除已用數字",
+         "en": "Step 2 · (a) Remove used digits at each position"
         },
-        "math": "P(\\text{correct first trial})=\\frac{1}{5040}",
-        "zh": "假設每個有效密碼等可能被猜中，只有一個正確密碼，所以分子是一。",
-        "en": "Assuming a uniform guess among valid passwords, exactly one of the 5040 passwords is correct.",
+        "math": "10\\times9\\times8\\times7",
+        "zh": "每用一個數字便不能再用，後三位分別只剩九、八、七個選擇；位置不同，要相乘。",
+        "en": "Digits cannot repeat, leaving nine, eight and seven choices for the later positions. Positions matter, so multiply."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (a) 計算有效密碼總數",
+         "en": "Step 3 · (a) Calculate the number of valid passwords"
+        },
+        "math": "P(10,4)=5040",
+        "zh": "四位數字的有次序選擇共有五千零四十種，這也是下一問等可能猜測的總數。",
+        "en": "There are 5040 ordered choices of four distinct digits. This is the total number of equally likely guesses used in part (b)."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 只有一個密碼正確",
+         "en": "Step 4 · (b) Only one password is correct"
+        },
+        "math": "N(\\text{correct})=1",
+        "zh": "假設在所有有效密碼中隨機猜一次，真正的密碼只有一個，因此有利結果數是一。",
+        "en": "Assuming a uniform random guess among valid passwords, exactly one password is correct, so there is one favourable outcome."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 計算首次猜中的機率",
+         "en": "Step 5 · (b) Calculate the first-guess probability"
+        },
+        "math": "\\frac{1}{5040}",
+        "zh": "一個正確結果除以五千零四十個等可能猜測，得到首次成功的機率。",
+        "en": "Divide the one correct outcome by the 5040 equally likely guesses to obtain the first-trial success probability.",
         "highlight": [
          "5040",
          "\\frac{1}{5040}"
@@ -696,21 +867,39 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 確認總共有六名學生",
+         "en": "Step 1 · (a) Identify all six performers"
         },
-        "math": "6!=720",
-        "zh": "Mary 加其餘五人共六名不同學生，表演次序共有六階乘種。",
-        "en": "Mary and the other five students are six distinct performers, giving 6! orders."
+        "math": "1+5=6",
+        "zh": "Mary 加另外五名學生，總共六人。每人不同，交換表演位置便產生不同次序。",
+        "en": "Mary and five others make six distinct performers. Swapping performance positions creates a different order."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 排列六名學生",
+         "en": "Step 2 · (a) Arrange the six students"
         },
-        "math": "P(\\text{Mary last})=\\frac{5!}{6!}\n=\\frac{1}{6}",
-        "zh": "固定 Mary 在最後一位，另外五人任意排列，再除以所有表演次序。",
-        "en": "Fix Mary in the last position and arrange the other five students, then divide by all possible orders.",
+        "math": "6!=6\\times5\\times4\\times3\\times2\\times1\n=720",
+        "zh": "六人每人表演一次，所有表演次序就是六個不同物件的全排列。",
+        "en": "Each student performs once, so all performance orders are permutations of six distinct people."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (b) 固定 Mary 最後再排其餘人",
+         "en": "Step 3 · (b) Fix Mary last and arrange the others"
+        },
+        "math": "5!=5\\times4\\times3\\times2\\times1\n=120",
+        "zh": "把最後一位留給 Mary，其餘五人可任意排在前五位，因此有五階乘種有利次序。",
+        "en": "Reserve the last position for Mary. The other five students can fill the first five positions in 5! favourable orders."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 有利次序除以全部次序",
+         "en": "Step 4 · (b) Divide favourable orders by all orders"
+        },
+        "math": "\\frac{120}{720}\n=\\frac{1}{6}",
+        "zh": "Mary 最後有一百二十種次序，全部共有七百二十種。分子分母同除以 $120$，約至最簡。",
+        "en": "There are 120 orders with Mary last out of 720 orders in total. Divide numerator and denominator by 120 to simplify.",
         "highlight": [
          "720",
          "\\frac{1}{6}"
@@ -764,30 +953,57 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 三名男生綑成一個單位",
+         "en": "Step 1 · (a) Make the boys one block"
         },
-        "math": "6!\\times3!=4320",
-        "zh": "把三名男生視作一整塊，連五名女生共六個單位；塊內男生也可互換位置。",
-        "en": "Treat the three boys as one block with five girls, giving six units; also arrange the boys within their block."
+        "math": "1+5=6\\text{ units}",
+        "zh": "要求所有男生坐在一起，把三名男生暫作一塊，加五名女生共六個單位。",
+        "en": "All boys must sit together. Treat the three boys as one block alongside five girls, giving six units."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 排列塊與五名女生",
+         "en": "Step 2 · (a) Arrange the block and five girls"
         },
-        "math": "8!=40320",
-        "zh": "不加限制時，八名不同學生在一排共有八階乘種等可能排列。",
-        "en": "Without restrictions, the eight distinct students have 8! equally likely arrangements."
+        "math": "6!=6\\times5\\times4\\times3\\times2\\times1\n=720",
+        "zh": "六個單位可任意排列，男生塊在排中的哪個位置也包括在六階乘內。",
+        "en": "Arrange the six units freely. The block position among the girls is included in the 6! orders."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 再計男生塊內次序",
+         "en": "Step 3 · (a) Count the order inside the boys block"
         },
-        "math": "P(\\text{boys together})=\\frac{4320}{40320}\n=\\frac{3}{28}",
-        "zh": "有利排列數除以全部排列數，最後把分數約至最簡。",
-        "en": "Divide the favourable arrangements by all arrangements and simplify the fraction.",
+        "math": "3!=3\\times2\\times1\n=6",
+        "zh": "三名男生不同，塊內也有三階乘種次序，不能把他們當成一個不可改變的物件。",
+        "en": "The boys are distinct, so their block has 3! internal orders. Do not treat its internal order as fixed."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 把兩層排列相乘",
+         "en": "Step 4 · (a) Multiply the two levels of ordering"
+        },
+        "math": "720\\times6=4320",
+        "zh": "每種六單位次序都可以配六種男生內部次序，所以有利排列共有四千三百二十種。",
+        "en": "Each six-unit order pairs with six internal boy orders, giving 4320 favourable arrangements."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 計算不受限制的總排列",
+         "en": "Step 5 · (b) Count unrestricted arrangements"
+        },
+        "math": "8!=8\\times7\\times6\\times5\\times4\\times3\\times2\\times1\n=40320",
+        "zh": "求機率時分母必須是沒有坐一起限制的八人全排列，而不是第一問的有利排列。",
+        "en": "For probability, the denominator must count all eight-person arrangements without the together restriction."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 有利排列除以總排列",
+         "en": "Step 6 · (b) Divide favourable arrangements by all arrangements"
+        },
+        "math": "\\frac{4320}{40320}\n=\\frac{3}{28}",
+        "zh": "把第一問四千三百二十種除以全部四萬零三百二十種。分子分母同除以 $1440$，約至最簡。",
+        "en": "Divide the 4320 arrangements from part (a) by all 40320 possible arrangements. Divide numerator and denominator by 1440 to simplify.",
         "highlight": [
          "4320",
          "\\frac{3}{28}"
@@ -832,30 +1048,66 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先排列四隻狗作分隔",
+         "en": "Step 1 · Arrange the four dogs as separators"
         },
-        "math": "4!=24",
-        "zh": "把每隻動物視作不同個體，先安排四隻狗，作為分隔貓的骨架。",
-        "en": "Treat individual animals as distinct and arrange the four dogs first to separate the cats."
+        "math": "4!=4\\times3\\times2\\times1\n=24",
+        "zh": "每隻動物視為不同個體。先排四隻狗，之後把貓插入空位來避免貓相鄰。",
+        "en": "Treat individual animals as distinct. Arrange the four dogs first, then insert cats into gaps to prevent adjacent cats."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 四隻狗前後共有五個空位",
+         "en": "Step 2 · Identify all five gaps"
         },
-        "math": "\\binom{5}{3}\\times3!=60",
-        "zh": "四隻狗前後及中間共有五個空位，選三個空位再排三隻貓，每格最多一隻。",
-        "en": "The four dogs create five gaps. Choose three gaps and arrange the three cats, with at most one cat per gap."
+        "math": "4+1=5\\text{ gaps}",
+        "zh": "三個中間空位加最前和最後兩個，共五格。要貓互不相鄰，每個空位最多放一隻貓。",
+        "en": "The three interior gaps and two end gaps make five. To keep cats apart, place at most one cat in each gap."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · 選出三個放貓的空位",
+         "en": "Step 3 · Choose three gaps for the cats"
         },
-        "math": "P(\\text{no adjacent cats})=\\frac{4!\\binom{5}{3}3!}{7!}\n=\\frac{1440}{5040}=\\frac{2}{7}",
-        "zh": "有利排列是二十四乘六十，再除以七隻動物所有等可能排列。",
-        "en": "Multiply the dog and cat counts, then divide by all equally likely arrangements of the seven animals.",
+        "math": "\\binom{5}{3}=\\frac{5!}{3!2!}\n=10",
+        "zh": "從五格選三格不分選取次序，用五選三；這一步尚未決定每隻貓放哪一格。",
+        "en": "Choose three of the five gaps without ordering them. This does not yet assign individual cats to gaps."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 把三隻不同的貓分配到空位",
+         "en": "Step 4 · Assign the three distinct cats to the gaps"
+        },
+        "math": "3!=3\\times2\\times1\n=6",
+        "zh": "三隻貓可在已選的三個空位互換，共三階乘種分配，不能漏掉。",
+        "en": "The three distinct cats can be assigned to the chosen gaps in 3! ways; this factor must be included."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · 合計沒有貓相鄰的排列",
+         "en": "Step 5 · Count all separated-cat arrangements"
+        },
+        "math": "24\\times10\\times6=1440",
+        "zh": "狗的排列、空位選擇和貓的分配是三個連續選擇，把數目相乘。",
+        "en": "Dog order, gap selection and cat assignment are three successive choices, so multiply their counts."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · 計算所有七隻動物的排列",
+         "en": "Step 6 · Count all seven-animal arrangements"
+        },
+        "math": "7!=7\\times6\\times5\\times4\\times3\\times2\\times1\n=5040",
+        "zh": "沒有任何限制時，七隻不同動物有七階乘種等可能排列，這是機率的分母。",
+        "en": "Without restrictions the seven distinct animals have 7! equally likely arrangements, giving the probability denominator."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · 用有利排列除以全部排列",
+         "en": "Step 7 · Divide favourable arrangements by all arrangements"
+        },
+        "math": "\\frac{1440}{5040}\n=\\frac{2}{7}",
+        "zh": "一千四百四十種沒有貓相鄰的排列，除以全部五千零四十種。分子分母同除以 $720$，約至最簡。",
+        "en": "Divide the 1440 arrangements with separated cats by all 5040 arrangements. Divide numerator and denominator by 720 to simplify.",
         "highlight": [
          "\\frac{2}{7}"
         ]
@@ -908,39 +1160,75 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計全部四球組合",
+         "en": "Step 1 · Count all four-ball selections"
         },
-        "math": "\\binom{18}{4}=3060",
-        "zh": "十八個球同時選四個，總樣本數用組合而非排列。",
-        "en": "Choose four balls simultaneously from eighteen; use combinations for the sample space."
+        "math": "\\binom{18}{4}=\\frac{18!}{4!14!}\n=3060",
+        "zh": "六紅十二藍共十八球，同時選四球不計次序，因此用十八選四作總數。",
+        "en": "There are eighteen balls. Choose four simultaneously without order, so use C(18,4) for the total."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 至少三紅分成兩類",
+         "en": "Step 2 · (a) Split at least three red into cases"
         },
-        "math": "\\binom{6}{3}\\binom{12}{1}+\\binom{6}{4}=255",
-        "zh": "至少三紅包含三紅一藍或四紅零藍，兩類互不重疊。",
-        "en": "At least three red means three red and one blue, or four red and no blue; the cases are disjoint."
+        "math": "(3\\text{ red},1\\text{ blue})\n\\text{or }(4\\text{ red},0\\text{ blue})",
+        "zh": "共只抽四球，所以至少三紅只可能三紅一藍或四紅零藍，沒有其他情況。",
+        "en": "Only four balls are drawn, so at least three red means either three red and one blue or four red and no blue."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算三紅一藍",
+         "en": "Step 3 · (a) Count three red and one blue"
         },
-        "math": "P(\\text{at least 3 red})=\\frac{255}{3060}\n=\\frac{1}{12}",
-        "zh": "把兩類有利組合合計，再除以全部三千零六十組。",
-        "en": "Divide the combined favourable selections by all 3060 selections."
+        "math": "\\binom{6}{3}=20,\\quad\\binom{12}{1}=12\n20\\times12=240",
+        "zh": "先從六紅選三球，再從十二藍選一球；每組紅球可配任何一個藍球，所以相乘。",
+        "en": "Choose three of six red balls and one of twelve blue balls. Each red selection can pair with any blue ball, so multiply."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 4 步 · (a) 計算四紅零藍",
+         "en": "Step 4 · (a) Count four red and no blue"
         },
-        "math": "P(\\text{at least 2 blue})=1-\\frac{255}{3060}\n=\\frac{11}{12}",
-        "zh": "至少兩藍的補集是零藍或一藍，剛好等同第一問的至少三紅。",
-        "en": "The complement of at least two blue is zero or one blue, exactly the at-least-three-red event in part (a).",
+        "math": "\\binom{6}{4}=\\frac{6!}{4!2!}\n=15",
+        "zh": "四球全紅，只需從六紅中選四球，不另外選藍球。",
+        "en": "For four red and no blue, simply choose four of the six red balls."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (a) 把互斥情況相加",
+         "en": "Step 5 · (a) Add the disjoint cases"
+        },
+        "math": "240+15=255",
+        "zh": "三紅一藍和四紅互不重疊，因此把兩個有利組合數相加，得二百五十五組。",
+        "en": "The three-red and four-red cases are disjoint, so add their counts to obtain 255 favourable selections."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (a) 計算至少三紅的機率",
+         "en": "Step 6 · (a) Calculate the at-least-three-red probability"
+        },
+        "math": "\\frac{255}{3060}\n=\\frac{1}{12}",
+        "zh": "用二百五十五種有利組合除以全部三千零六十組。分子分母同除以 $255$，約至最簡。",
+        "en": "Divide the 255 favourable selections by all 3060 selections. Divide numerator and denominator by 255 to simplify."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 找出至少兩藍的補集",
+         "en": "Step 7 · (b) Identify the complement of at least two blue"
+        },
+        "math": "0\\text{ or }1\\text{ blue}\n\\Leftrightarrow4\\text{ or }3\\text{ red}",
+        "zh": "至少兩藍的相反條件是零藍或一藍，即四紅或三紅，正好是第一問已算的事件。",
+        "en": "The complement of at least two blue is zero or one blue, meaning four or three red: exactly the event in part (a)."
+       },
+       {
+        "title": {
+         "zh": "第 8 步 · (b) 用一減去第一問機率",
+         "en": "Step 8 · (b) Subtract part (a) from one"
+        },
+        "math": "1-\\frac{1}{12}\n=\\frac{12}{12}-\\frac{1}{12}\n=\\frac{11}{12}",
+        "zh": "全部可能性機率是一，減去不符合至少兩藍的事件後，就得到所求機率。",
+        "en": "The probability of all outcomes is one. Subtract the event failing the at-least-two-blue condition to obtain the required probability.",
         "highlight": [
          "\\frac{1}{12}",
          "\\frac{11}{12}"
@@ -994,30 +1282,66 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計全班所有五人組",
+         "en": "Step 1 · Count all five-person groups in the class"
         },
-        "math": "\\binom{30}{5}=142506",
-        "zh": "三十名學生中選五人組樂隊，不指定職位或次序，所以使用組合。",
-        "en": "Select five of the thirty students without assigning roles or order, so use combinations."
+        "math": "\\binom{30}{5}=\\frac{30!}{5!25!}\n=142506",
+        "zh": "十六男十四女共三十人，選五人組樂隊不指定職位或次序，所以用組合。",
+        "en": "There are thirty students. Choose a five-person band without assigned roles or order, so use combinations."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 計算全男生的樂隊",
+         "en": "Step 2 · (a) Count all-boy bands"
         },
-        "math": "P(\\text{all boys})=\\frac{\\binom{16}{5}}{142506}\n=\\frac{4368}{142506}=\\frac{8}{261}",
-        "zh": "全男生從十六名男生中選五名，分母包括班上所有五人組。",
-        "en": "Choose all five from the sixteen boys; the denominator includes every five-person group in the class."
+        "math": "\\binom{16}{5}=\\frac{16!}{5!11!}\n=4368",
+        "zh": "五名全是男生，就從十六名男生中選五名；這是有利結果而不是全部結果。",
+        "en": "For an all-boy band, choose five from the sixteen boys. This counts favourable groups, not the whole sample space."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算全男生的機率",
+         "en": "Step 3 · (a) Calculate the all-boy probability"
         },
-        "math": "P(\\text{both genders})=1-\\frac{\\binom{16}{5}+\\binom{14}{5}}{142506}\n=\\frac{748}{783}",
-        "zh": "至少一男一女的補集是全男生或全女生，兩種情況都要扣除。",
-        "en": "The complement of having both genders is all boys or all girls; subtract both disjoint cases.",
+        "math": "\\frac{4368}{142506}\n=\\frac{8}{261}",
+        "zh": "四千三百六十八組全男生樂隊除以全班所有十四萬二千五百零六組。分子分母同除以 $546$，約至最簡。",
+        "en": "Divide the 4368 all-boy bands by all 142506 five-person bands in the class. Divide numerator and denominator by 546 to simplify."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 同時有男女的相反情況",
+         "en": "Step 4 · (b) Identify the cases with only one gender"
+        },
+        "math": "\\text{not both genders}\n\\Leftrightarrow\\text{all boys or all girls}",
+        "zh": "至少一男一女的相反情況是全男或全女，兩類都要扣除；不是只扣全男。",
+        "en": "The complement of at least one boy and one girl is all boys or all girls. Both cases must be removed."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 計算全女生的樂隊",
+         "en": "Step 5 · (b) Count all-girl bands"
+        },
+        "math": "\\binom{14}{5}=\\frac{14!}{5!9!}\n=2002",
+        "zh": "全女生樂隊從十四名女生中選五名，這類和全男生樂隊互不重疊。",
+        "en": "Choose five of the fourteen girls for an all-girl band. This case is disjoint from an all-boy band."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 扣除兩類不符合的組合",
+         "en": "Step 6 · (b) Remove both unwanted group types"
+        },
+        "math": "142506-4368-2002=136136",
+        "zh": "從全部五人組扣除全男和全女，餘下十三萬六千一百三十六組都同時有男有女。",
+        "en": "Subtract all-boy and all-girl bands from all groups, leaving 136136 bands containing both genders."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 計算混合性別的機率",
+         "en": "Step 7 · (b) Calculate the mixed-gender probability"
+        },
+        "math": "\\frac{136136}{142506}\n=\\frac{748}{783}",
+        "zh": "把有男有女的組合數除以原來的總樣本數，分母不會因扣除補集而改變。分子分母同除以 $182$，約至最簡。",
+        "en": "Divide the mixed-gender count by the original sample-space size. Removing unwanted cases does not change the denominator. Divide numerator and denominator by 182 to simplify.",
         "highlight": [
          "\\frac{8}{261}",
          "\\frac{748}{783}"
@@ -1071,39 +1395,75 @@ window.LEARN_TOPIC_EN08 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先計所有六粒珠的選法",
+         "en": "Step 1 · Count all six-marble selections"
         },
-        "math": "\\binom{25}{6}=177100",
-        "zh": "共有二十五粒珠，同時選六粒，所以總樣本數是二十五選六。",
-        "en": "There are twenty-five marbles altogether; the sample space is all six-marble combinations."
+        "math": "\\binom{25}{6}=\\frac{25!}{6!19!}\n=177100",
+        "zh": "十二紅、五黃、八綠共二十五粒。同時選六粒不分次序，所以全部等可能組合用二十五選六。",
+        "en": "There are 12+5+8=25 marbles. Simultaneous selection is unordered, so C(25,6) counts all equally likely outcomes."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 逐種檢查能否選六粒",
+         "en": "Step 2 · (a) Check every colour for six available marbles"
         },
-        "math": "\\binom{12}{6}+\\binom{8}{6}=924+28=952",
-        "zh": "六粒同色可以全紅或全綠。黃色只有五粒不能選六粒，但綠色有八粒，必須計算。",
-        "en": "Six of one colour can be all red or all green. Five yellow marbles are insufficient, but eight green marbles can supply six."
+        "math": "12\\ge6,\\quad5<6,\\quad8\\ge6",
+        "zh": "紅色和綠色都足夠選六粒，黃色只有五粒不夠。原答案漏算全綠，這裡必須包括。",
+        "en": "Red and green both have at least six marbles, while yellow has only five. The supplied key omitted the possible all-green case."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 計算六粒全紅",
+         "en": "Step 3 · (a) Count all-red selections"
         },
-        "math": "P(\\text{same colour})=\\frac{952}{177100}\n=\\frac{34}{6325}",
-        "zh": "原答案漏算全綠的二十八組；把紅色和綠色的有利組合相加後才除以總數。",
-        "en": "The supplied key omitted the twenty-eight all-green selections. Include both red and green before dividing by the total."
+        "math": "\\binom{12}{6}=\\frac{12!}{6!6!}\n=924",
+        "zh": "六粒全紅，從十二粒紅珠中選六粒，得到九百二十四組。",
+        "en": "For all red, choose six of the twelve red marbles, giving 924 selections."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 4 步 · (a) 計算六粒全綠",
+         "en": "Step 4 · (a) Count all-green selections"
         },
-        "math": "P(\\text{at least 2 colours})=1-\\frac{34}{6325}\n=\\frac{6291}{6325}",
-        "zh": "至少有兩種顏色是六粒全同色的補集，因此用一減去更正後的第一問機率。",
-        "en": "Having at least two colours is the complement of all six being the same colour; subtract the corrected result in part (a).",
+        "math": "\\binom{8}{6}=\\frac{8!}{6!2!}\n=28",
+        "zh": "六粒全綠，從八粒綠珠中選六粒，得到二十八組；不能因為不是紅色就略過。",
+        "en": "For all green, choose six of the eight green marbles, giving 28 selections. This valid same-colour case must be counted."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (a) 把所有可行同色情況相加",
+         "en": "Step 5 · (a) Add every feasible same-colour case"
+        },
+        "math": "924+28=952",
+        "zh": "全紅和全綠互不重疊，黃色不可能，所以同色有利組合合共九百五十二組。",
+        "en": "All-red and all-green selections are disjoint and all-yellow is impossible, giving 952 favourable selections altogether."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (a) 計算並約簡同色機率",
+         "en": "Step 6 · (a) Calculate and simplify the same-colour probability"
+        },
+        "math": "\\frac{952}{177100}\n=\\frac{34}{6325}",
+        "zh": "分子要用更正後的九百五十二，分母仍是全部十七萬七千一百組。分子分母同除以 $28$，約至最簡。",
+        "en": "Use the corrected numerator 952 and keep the denominator 177100 for all possible selections. Divide numerator and denominator by 28 to simplify."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 把題目翻成至少兩種顏色",
+         "en": "Step 7 · (b) Interpret the wording as at least two colours"
+        },
+        "math": "\\text{at least 2 colours}\n\\Leftrightarrow\\text{not all one colour}",
+        "zh": "至少兩粒顏色不同表示六粒之中有至少兩種顏色，包含兩色或三色；相反條件只有全部同色。",
+        "en": "At least two differently coloured marbles means the six include at least two colours, allowing two or three colours. The complement is all one colour."
+       },
+       {
+        "title": {
+         "zh": "第 8 步 · (b) 用補集計算",
+         "en": "Step 8 · (b) Use the complement"
+        },
+        "math": "1-\\frac{34}{6325}\n=\\frac{6325}{6325}-\\frac{34}{6325}\n=\\frac{6291}{6325}",
+        "zh": "用一減去更正後的第一問機率，先把一寫成相同分母，再相減分子。",
+        "en": "Subtract the corrected probability in part (a) from one. Write one with denominator 6325, then subtract the numerators.",
         "highlight": [
          "\\frac{34}{6325}",
          "\\frac{6291}{6325}"

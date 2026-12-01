@@ -46,11 +46,12 @@ STAMP_LINKS = (
     (re.compile(r'src="assets/i18n\.js(?:\?v=[0-9a-f]*)?"'),
      'src="assets/i18n.js?v=%s"'),
 )
-STAMP_HTML = ("index.html", "topic.html", "wrong.html", "start.html")
+STAMP_HTML = ("index.html", "topic.html", "wrong.html", "start.html",
+              "quadratic-inequalities.html")
 STAMP_ASSETS = ("assets/app.js", "assets/i18n.js", "assets/style.css",
                 "data/learn/bank.json", "data/learn/lessons.json",
                 "data/learn/solutions.json", "data/learn/concepts.json",
-                "data/learn/prompt-templates.json")
+                "data/learn/prompt-templates.json", "package.json")
 
 # 生成檔內有 "generatedAt" 時間戳：算內容 hash 時要剔走它，否則 ?v= 每次生成都會變
 # （變相退回「時間戳」），只有內容真的改了才應該變。
@@ -78,6 +79,14 @@ def content_stamp(out: str) -> str:
 
 def write_stamp(stamp: str) -> list:
     changed = []
+    with open(os.path.join(BASE, "package.json"), encoding="utf-8") as f:
+        version = json.load(f)["version"]
+    footer = (
+        '<footer class="site-footer">Endeavour · '
+        '<span class="l-zh">版本 </span><span class="l-en">Version </span>'
+        '<span data-site-version>%s</span> · <code data-build-version>%s</code></footer>'
+        % (version, stamp)
+    )
     for name in STAMP_HTML:
         path = os.path.join(BASE, name)
         if not os.path.exists(path):
@@ -87,6 +96,10 @@ def write_stamp(stamp: str) -> list:
         new = STAMP_RE.sub('window.__V = "%s";' % stamp, src, count=1)
         for pat, tpl in STAMP_LINKS:                 # style.css／i18n.js 一樣要版本戳
             new = pat.sub(tpl % stamp, new)
+        if '<footer class="site-footer">' in new:
+            new = re.sub(r'<footer class="site-footer">.*?</footer>', footer, new)
+        else:
+            new = new.replace("</body>", footer + "\n</body>")
         if new != src:
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(new)

@@ -12,6 +12,8 @@ S.5 課後研習的專屬溫習站：**概念卡 → 逐步示範 → MC／短�
 
 ## S.5 溫習工作紙（2026-12-01）
 
+版本 **1.1.0**：分頁列下方常駐跳頁滑桿，拖動預覽、放開跳頁，亦支援方向鍵及 Home／End；不受「…」收起題目影響。40 題溫習題已擴充為 **210 個中英解說步驟**，分開列出方法選擇、計算、範圍合併及答案核對。五個頁面的頁尾均顯示版本號及內容版本戳，版本號以 [package.json](package.json) 為準，由生成器同步更新。
+
 新增三個溫習課題，沿用「概念卡 → 自己嘗試 → 逐步揭示題解」的流程。題目保留英文，解說及概念卡中英對照。
 
 | 課題 | 來源 | 題目 | 概念卡 | 網址 |
@@ -38,7 +40,7 @@ S.5 課後研習的專屬溫習站：**概念卡 → 逐步示範 → MC／短�
 |---|---|
 | `index.html` | 首頁（課題卡、統計、其他網站跳轉列） |
 | `topic.html?t=en01&p=N` | 課題頁：概念卡（**一頁全部顯示**，頁尾「看完了，開始練習 →」；2026-09-29 前是逐張按「下一張」）→ 示範頁 → MC 練習頁 |
-| `assets/app.js` | 前端；分頁列的滑動條 `.nav-slider` 由 `syncNavSlider()` 畫（2026-11-03：Windows 11 的系統捲軸會自動隱藏，所以不用系統捲軸） |
+| `assets/app.js` | 前端；`renderPageSlider()` 產生常駐跳頁滑桿，支援完整課題頁序、預覽、拖動及鍵盤操作 |
 | `wrong.html` | 弱點升級庫（答錯的 MC ＋ 學生自己加入的長／短答） |
 | `start.html` | 開始之前（使用指南） |
 | `data/learn/*.json` | ✅ **手改**：`bank`／`concepts`／`solutions`／`lessons`／`prompt-templates` |
@@ -57,7 +59,7 @@ S.5 課後研習的專屬溫習站：**概念卡 → 逐步示範 → MC／短�
 ```powershell
 cd "C:\Code Buddy\Endeavour"
 
-python -X utf8 tools/make_learn_data.py     # 生成（會更新四個 HTML 的版本戳；style.css／i18n.js 亦會加 ?v=）
+python -X utf8 tools/make_learn_data.py     # 生成（同步五個 HTML 的版本頁尾；style.css／i18n.js 亦會加 ?v=）
 python -X utf8 tools/learn_check.py         # 0 錯 0 警
 $env:NODE_PATH = "C:\Code Buddy\DSEPass\node_modules"
 node tools\learn_katex_check.js             # all LaTeX renders cleanly

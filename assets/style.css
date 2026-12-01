@@ -81,8 +81,9 @@ body {
 }
 .topbar .inner {
   max-width: 720px; margin: 0 auto; padding: 10px 16px;
-  display: flex; align-items: center; gap: 10px;
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
 }
+.topbar .inner > .btn, .topbar .inner > [data-lang-slot] { flex-shrink: 0; }
 .brand { font-weight: 800; font-size: 18px; letter-spacing: -.01em; color: var(--text); line-height: 1.3; }
 .brand small { display: block; font-weight: 500; font-size: 12.5px; color: var(--muted); letter-spacing: 0; }
 .brand a { text-decoration: none; color: inherit; }
@@ -165,36 +166,35 @@ body {
 .ring.full::after { content: "✓"; color: var(--ok-ink); font-size: 16px; }
 
 /* ── 分頁列（學習／示範／練習頁）──────────────────────────────────────── */
-/* 分頁列可以橫向捲動；老師要求「一定要見到滑動條」（否則學生不知道右邊還有頁）。
-   2026-11-03 修正兩件事：
-   ① 分頁列本身是 flex 項（.subbar 是 display:flex），以前基底闊度是 max-content、
-      min-width:auto，視窗一窄就整個分頁列撐爆 .subbar、被視窗切走，分頁列自己
-      永遠不會出現捲軸（scrollWidth === clientWidth）→ 改成 flex:1 1 100% + min-width:0。
-   ② 就算可以捲，Windows 11 的系統捲軸是 overlay、會自動隱藏，學生仍然「見唔到」→
-      關掉系統捲軸，改用 app.js 畫的自訂滑動條 .nav-slider（永遠可見、可拖、可點）。 */
+/* Buttons can scroll on narrow screens. The visible slider below always maps
+   to every logical page, including questions collapsed into an ellipsis. */
 .pagenav {
   display: flex; gap: 8px; overflow-x: auto; padding: 8px 2px 6px;
   flex: 1 1 100%; min-width: 0; max-width: 100%;
-  /* 系統捲軸在 Windows 11 預設會自動隱藏（overlay），學生完全看不到「右邊還有頁」，
-     所以關掉系統捲軸，改用下面自訂、永遠可見的滑動條 .nav-slider。 */
+  /* The page slider provides the persistent navigation affordance. */
   scrollbar-width: none; -ms-overflow-style: none;
 }
 .pagenav::-webkit-scrollbar { display: none; }
 
-/* 分頁列的自訂滑動條：長度＝可見比例、位置＝捲動位置；可拖動、可點軌道跳頁 */
+/* Complete page navigation stays visible even when the button row fits. */
 .nav-slider {
-  flex: 1 1 100%; height: 10px; margin: -4px 2px 6px; position: relative;
-  display: none; border-radius: 999px; background: #e7eef6; border: 1px solid #dde7f1;
-  touch-action: none; cursor: pointer;
+  flex: 1 1 100%; min-width: 0; display: grid;
+  grid-template-columns: auto minmax(0, 1fr); align-items: center;
+  gap: 0 12px; padding: 0 2px 4px;
 }
-.nav-slider.on { display: block; }
-.nav-slider .thumb {
-  position: absolute; top: 1px; bottom: 1px; left: 0; width: 40px; min-width: 36px;
-  border-radius: 999px; background: #b7c8da; cursor: grab;
-  transition: background .15s ease;
+.nav-slider-label, .nav-slider-value { font-size: 12px; color: var(--muted); }
+.nav-slider-value { text-align: right; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.page-slider {
+  grid-column: 1 / -1; width: 100%; min-width: 0; height: 28px; margin: 0;
+  accent-color: var(--primary); cursor: pointer;
 }
-.nav-slider .thumb:hover { background: #a2b7cd; }
-.nav-slider .thumb:active { background: #8fa8c2; cursor: grabbing; }
+.page-slider:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: 4px; }
+.site-footer {
+  max-width: 720px; margin: 24px auto 0; padding: 20px 16px 28px;
+  border-top: 1px solid var(--line); text-align: center; color: var(--muted);
+  font-size: 12px; overflow-wrap: anywhere;
+}
+.site-footer code { font-size: 11px; }
 .pagenav .pg {
   flex: none; min-width: 46px; height: 44px; padding: 0 12px;
   border-radius: var(--btn-radius); border: 1.5px solid var(--line); background: var(--card);
@@ -612,6 +612,7 @@ body[data-lang="both"] .ccard-head .l-en {
   .topic-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 620px) {
+  .topbar { position: static; }
   .hero h1 { font-size: 25px; }
   .pre-hero h1 { font-size: 23px; }
   .q-stem { font-size: 18px; }

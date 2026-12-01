@@ -242,21 +242,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 一個選擇包含兩本書",
+         "en": "Step 1 · (a) Identify a paired choice"
         },
-        "math": "8\\times6=48",
-        "zh": "第一問要同時選一本中文書和一本英文書，每本中文書配六本英文書。",
-        "en": "For part (a), each of the 8 Chinese books can be paired with any of the 6 English books."
+        "math": "8\\text{ choices},\\quad6\\text{ choices}",
+        "zh": "每一種結果要有一本中文書加一本英文書。先選中文書有八種，再選英文書有六種。",
+        "en": "Each outcome contains one Chinese book and one English book. There are eight choices for the first book and six for the second."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 使用乘法原理",
+         "en": "Step 2 · (a) Apply the multiplication principle"
+        },
+        "math": "8\\times6=48",
+        "zh": "每本中文書都可以配任何一本英文書，所以是八組六種，合共四十八種。",
+        "en": "Each Chinese book can be paired with every English book: eight groups of six possibilities give 48."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (b) 這次只選一本書",
+         "en": "Step 3 · (b) This time choose only one book"
+        },
+        "math": "8+6",
+        "zh": "or 表示選中文書或英文書其中一本；兩類書不重疊，這次不需配對。",
+        "en": "Here \"or\" means choose a single Chinese or English book. The categories are disjoint and there is no pairing."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 使用加法原理",
+         "en": "Step 4 · (b) Apply the addition principle"
         },
         "math": "8+6=14",
-        "zh": "第二問只選一本書，中文書和英文書是互不重疊的選擇，直接相加。",
-        "en": "For part (b), choose just one book. Chinese and English choices are disjoint, so add them.",
+        "zh": "把八本中文書和六本英文書的單本選法相加，合共十四種。",
+        "en": "Add the eight single-Chinese-book choices and six single-English-book choices to obtain fourteen.",
         "highlight": [
          "48",
          "14"
@@ -310,21 +328,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 每個點數有四張",
+         "en": "Step 1 · (a) Four cards for each rank"
         },
-        "math": "4+4+4=12",
-        "zh": "每種點數都有四種花色；四、六、九是不同點數，三組直接相加。",
-        "en": "Each rank has four suits. The ranks 4, 6 and 9 are disjoint, so add their counts."
+        "math": "N(4)=4,\\quad N(6)=4,\\quad N(9)=4",
+        "zh": "一副五十二張牌中，每個點數都有四種花色，所以每個指定點數各有四張。",
+        "en": "A standard 52-card deck has four suits for each rank, so each specified rank contributes four cards."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 三個點數互不重疊",
+         "en": "Step 2 · (a) Add the three disjoint ranks"
+        },
+        "math": "4+4+4=12",
+        "zh": "一張牌不會同時是四、六或九，三組沒有重複，直接相加。",
+        "en": "A card cannot have two of these ranks at once, so the three disjoint counts add to twelve."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (b) 分別數七與紅心",
+         "en": "Step 3 · (b) Count sevens and hearts"
+        },
+        "math": "N(7)=4,\\qquad N(\\text{hearts})=13",
+        "zh": "七有四種花色，紅心有十三個點數。若直接相加，紅心七會在兩組各出現一次。",
+        "en": "There are four sevens and thirteen hearts. Adding directly would count the seven of hearts in both groups."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 扣除重複計的紅心七",
+         "en": "Step 4 · (b) Subtract the overlapping card"
         },
         "math": "4+13-1=16",
-        "zh": "七有四張，紅心有十三張；紅心七同時屬於兩組，要減去重複的一張。",
-        "en": "There are four sevens and thirteen hearts; subtract the seven of hearts counted in both groups.",
+        "zh": "紅心七只是一張牌，應只計一次，所以減去重複的一次，答案是十六種。",
+        "en": "The seven of hearts is only one card and must be counted once. Subtract its duplicate count to obtain sixteen.",
         "highlight": [
          "12",
          "16"
@@ -369,21 +405,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 確認接收者和物件都不同",
+         "en": "Step 1 · Identify distinct recipients and objects"
         },
-        "math": "6\\times5\\times4\\times3\\times2\\times1",
-        "zh": "按六名小朋友依次分配徽章，第一人有六個選擇，之後每人少一個選擇。",
-        "en": "Assign badges to the six children in sequence: 6 choices for the first, then one fewer each time."
+        "math": "6\\text{ badges}\\longrightarrow6\\text{ children}",
+        "zh": "每個徽章和每名小朋友都不同。交換兩名小朋友收到的徽章，會形成另一個分配結果。",
+        "en": "The badges and children are distinct. Swapping which child receives a badge creates a different distribution."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 依次安排每名小朋友",
+         "en": "Step 2 · Assign badges in sequence"
+        },
+        "math": "6\\times5\\times4\\times3\\times2\\times1",
+        "zh": "第一名小朋友可選六個徽章；每送出一個，下一名便少一個選擇，直到最後只剩一個。",
+        "en": "The first child has six choices. Each assigned badge removes one choice for the next child, until only one remains."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 認出是全排列",
+         "en": "Step 3 · Recognise a full permutation"
+        },
+        "math": "6!=6\\times5\\times4\\times3\\times2\\times1",
+        "zh": "六個不同物件全部分配，每人一個，正是六件物件的全排列，用六階乘表示。",
+        "en": "All six distinct objects are assigned one per recipient, which is a permutation of all six objects, written 6!."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 計算分配數目",
+         "en": "Step 4 · Calculate the distribution count"
         },
         "math": "6!=720",
-        "zh": "六個不同徽章分給六名不同小朋友，每人一個，相當於六件物件的全排列。",
-        "en": "Distributing six distinct badges to six distinct children, one each, is a permutation of all six badges.",
+        "zh": "把六個因數相乘，得到七百二十種；不用再除以階乘，因為接收者有分別。",
+        "en": "Multiplying the factors gives 720. Do not divide by another factorial because the recipients are distinct.",
         "highlight": [
          "720"
         ]
@@ -427,21 +481,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先安排五位不同嘉賓",
+         "en": "Step 1 · Identify the five distinct recipients"
         },
-        "math": "P(7,5)=7\\times6\\times5\\times4\\times3",
-        "zh": "五位嘉賓是不同的人，依次各收一份不同禮物，所以分配次序有分別。",
-        "en": "The five guests are distinct recipients; assigning different gifts to them is an ordered selection."
+        "math": "7\\text{ gifts},\\quad5\\text{ guests}",
+        "zh": "每位嘉賓收一份禮物，分給不同嘉賓的結果有分別，所以要計有次序的分配。",
+        "en": "Each guest receives one gift. Assignments to different guests are different outcomes, so an ordered count is required."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 每送一份，選擇少一個",
+         "en": "Step 2 · Reduce the choices after each assignment"
+        },
+        "math": "7\\times6\\times5\\times4\\times3",
+        "zh": "第一位有七份禮物可選，之後依次有六、五、四、三份。只送五份，所以只乘五個因數。",
+        "en": "The five guests have 7, 6, 5, 4 and 3 choices in sequence. Only five gifts are assigned, so use five factors."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 用排列公式表示",
+         "en": "Step 3 · Express the count as a permutation"
+        },
+        "math": "P(7,5)=\\frac{7!}{2!}",
+        "zh": "七階乘包含剩下兩件禮物的排列，但它們並未送出，不應分辨次序，因此除以二階乘。",
+        "en": "The factor 7! would also order the two unused gifts. They are not assigned, so divide by 2! to remove that extra ordering."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 計算答案",
+         "en": "Step 4 · Calculate the answer"
         },
         "math": "P(7,5)=2520",
-        "zh": "只分出五件禮物，剩下兩件不需再排列，因此乘到三便停止。",
-        "en": "Only five gifts are assigned; the two unused gifts are not arranged, so stop after five factors.",
+        "zh": "把五個選擇數相乘，得到二千五百二十種不同分配。",
+        "en": "Multiply the five choice counts to obtain 2520 different gift assignments.",
         "highlight": [
          "2520"
         ]
@@ -494,21 +566,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 選項目不計次序",
+         "en": "Step 1 · (a) Selection does not depend on order"
         },
-        "math": "\\binom{10}{5}=252",
-        "zh": "第一問只選五個項目，同一組項目換次序仍是同一選擇，所以用組合。",
-        "en": "Part (a) selects a set of five projects; changing their order does not produce a different selection."
+        "math": "\\text{unordered selection}\\Rightarrow\\binom{10}{5}",
+        "zh": "第一問只問選哪五個項目，同一組換次序不算另一種，所以使用組合。",
+        "en": "Part (a) asks only which five projects are selected. Reordering the same set changes nothing, so use combinations."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 計算五個項目的選法",
+         "en": "Step 2 · (a) Count the selections"
         },
-        "math": "P(10,5)=\\binom{10}{5}\\times5!\n=30240",
-        "zh": "第二問選完還要排序，每組五個項目有五階乘種次序。",
-        "en": "Part (b) also orders the selected projects, so multiply each selection by the 5! possible orders.",
+        "math": "\\binom{10}{5}=\\frac{10!}{5!5!}\n=252",
+        "zh": "十個項目選五個，組合公式把每組五個項目的重複次序除去。",
+        "en": "Choose five of ten projects. The combination formula removes the repeated orders within each selected set."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (b) 每組再排列五個項目",
+         "en": "Step 3 · (b) Order each selected set"
+        },
+        "math": "5!=5\\times4\\times3\\times2\\times1\n=120",
+        "zh": "第二問還要求排列次序。每組五個不同項目，可以再排成五階乘種次序。",
+        "en": "Part (b) also requires an order. Each selected set of five distinct projects has 5! possible orders."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 選法乘排列數",
+         "en": "Step 4 · (b) Multiply selections by orders"
+        },
+        "math": "252\\times120=30240",
+        "zh": "先選哪五個，再決定這五個的次序，是連續兩項選擇，所以把兩個數目相乘。",
+        "en": "First choose the five projects, then order them. These are successive choices, so multiply their counts.",
         "highlight": [
          "252",
          "30240"
@@ -553,21 +643,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 選出三個蘋果",
+         "en": "Step 1 · Choose three apples"
         },
-        "math": "\\binom{9}{3}=84,\\qquad\\binom{8}{4}=70",
-        "zh": "按工作紙的計數慣例，把每個水果視為不同個體，分別選三個蘋果和四個橙。",
-        "en": "Using the worksheet convention that individual fruits are distinct, choose 3 of 9 apples and 4 of 8 oranges."
+        "math": "\\binom{9}{3}=\\frac{9!}{3!6!}\n=84",
+        "zh": "按原工作紙慣例，把每個水果視為不同個體。從九個蘋果中只選三個，不計取出次序，用組合。",
+        "en": "Treat individual fruits as distinct, following the worksheet convention. Choose three of nine apples without ordering them."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 選出四個橙",
+         "en": "Step 2 · Choose four oranges"
         },
-        "math": "\\binom{9}{3}\\binom{8}{4}=84\\times70=5880",
-        "zh": "每組蘋果都可以配每組橙，兩項選擇要同時完成，所以相乘。",
-        "en": "Every apple selection can be paired with every orange selection, so multiply the two counts.",
+        "math": "\\binom{8}{4}=\\frac{8!}{4!4!}\n=70",
+        "zh": "從八個橙中選四個，也不分次序，所以用八選四，得到七十組。",
+        "en": "Choose four of eight oranges without ordering them, giving seventy selections."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 把兩類選法配對",
+         "en": "Step 3 · Pair the two selections"
+        },
+        "math": "84\\times70",
+        "zh": "每一組蘋果可以配任何一組橙，而且題目要兩類同時選，所以使用乘法。",
+        "en": "Every apple selection can be paired with any orange selection, and both types are required, so multiply."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 寫出總選法",
+         "en": "Step 4 · State the total number of selections"
+        },
+        "math": "84\\times70=5880",
+        "zh": "答案是不同水果個體的選法數目，而不是只記錄選了幾個蘋果和橙。",
+        "en": "The answer counts selections of individual fruits, rather than merely recording how many of each type are chosen.",
         "highlight": [
          "5880"
         ]
@@ -620,21 +728,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 九人不受限制地排列",
+         "en": "Step 1 · (a) Arrange all nine without restrictions"
         },
-        "math": "9!=362880",
-        "zh": "沒有任何限制時，九個不同的人在九個位置上任意排列。",
-        "en": "With no restriction, arrange the nine distinct people in all nine positions."
+        "math": "9!=9\\times8\\times7\\times6\\times5\\times4\\times3\\times2\\times1\n=362880",
+        "zh": "共有四男五女，即九個不同的人，九個座位沒有額外限制，所以用九階乘。",
+        "en": "There are nine distinct people and no seating restrictions, so all 9! permutations are possible."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (b) 排列左邊四名男士",
+         "en": "Step 2 · (b) Order the four men on the left"
         },
-        "math": "4!\\times5!=2880",
-        "zh": "所有男士在左邊表示佔最左四個位置；先排四位男士，再排右邊五位女士。",
-        "en": "All men on the left occupy the first four positions; arrange the men and women within their groups.",
+        "math": "4!=4\\times3\\times2\\times1\n=24",
+        "zh": "所有男士在左邊，表示他們佔最左四個位置。這四個位置只需排列四名男士。",
+        "en": "All men on the left means they occupy the first four positions. Arrange the four men within those positions."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (b) 排列右邊五名女士",
+         "en": "Step 3 · (b) Order the five women on the right"
+        },
+        "math": "5!=5\\times4\\times3\\times2\\times1\n=120",
+        "zh": "其餘最右五個位置由五名女士佔據，女士之間仍然可以自由交換次序。",
+        "en": "The five women occupy the remaining five positions and can be ordered freely within them."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 相乘而不另選位置",
+         "en": "Step 4 · (b) Multiply without choosing new positions"
+        },
+        "math": "24\\times120=2880",
+        "zh": "男女位置分區已固定，不用另選位置。左邊每種排列都能配右邊每種排列，所以相乘。",
+        "en": "The sections are fixed, so do not choose positions again. Each male order pairs with every female order, giving the product.",
         "highlight": [
          "362880",
          "2880"
@@ -688,30 +814,66 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 把三人綑成一塊",
+         "en": "Step 1 · (a) Treat the three people as one block"
         },
-        "math": "6!\\times3!=4320",
-        "zh": "第一問把三位指定朋友綑成一塊，連同其餘五人共有六個單位；塊內另有六種排列。",
-        "en": "For part (a), treat Harry, Ivan and Jerry as one block. Arrange the six units and the three people inside the block."
+        "math": "1+5=6\\text{ units}",
+        "zh": "Harry、Ivan、Jerry 必須相鄰，先當成一整塊，連同其餘五人共有六個排列單位。",
+        "en": "Treat Harry, Ivan and Jerry as one block because they must sit together. With five others, there are six units."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 排列這六個單位",
+         "en": "Step 2 · (a) Arrange the six units"
         },
-        "math": "5!=120,\\qquad P(6,3)=120",
-        "zh": "第二問解作三位指定朋友互不相鄰。先排其餘五人，前後連中間共有六個空位。",
-        "en": "For part (b), interpret the condition as no two of the three named friends being adjacent. Arrange the other five people to create six gaps."
+        "math": "6!=6\\times5\\times4\\times3\\times2\\times1\n=720",
+        "zh": "三人塊可以在任何位置，和五位朋友一起共有六階乘種單位排列。",
+        "en": "The block can occupy any position among the five friends, giving 6! orders of the six units."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 別漏掉塊內次序",
+         "en": "Step 3 · (a) Include the order within the block"
         },
-        "math": "5!\\times P(6,3)=14400",
-        "zh": "把三位不同的朋友放入三個不同空位，空位要分配給指定的人，所以用排列。",
-        "en": "Place the three distinct friends in three different gaps; the assignments to the gaps are ordered.",
+        "math": "3!=6\n6!\\times3!=4320",
+        "zh": "三位指定朋友在塊內可以互換位置，有三階乘種，所以六階乘還要乘三階乘。",
+        "en": "The three named friends can change order within their block in 3! ways. Multiply the six-unit count by this internal count."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 先排另外五位朋友",
+         "en": "Step 4 · (b) Arrange the other five friends first"
+        },
+        "math": "5!=5\\times4\\times3\\times2\\times1\n=120",
+        "zh": "第二問按原答案解作指定三人互不相鄰。先把其他五人排好，用他們作分隔。",
+        "en": "Following the supplied key, part (b) means no two of the named three are adjacent. First arrange the other five people as separators."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 數出六個空位",
+         "en": "Step 5 · (b) Identify the six gaps"
+        },
+        "math": "5+1=6\\text{ gaps}",
+        "zh": "五人之間有四個空位，最前和最後再各一個，共六個；每格最多放一名指定朋友。",
+        "en": "There are four gaps between the five people, plus one at each end: six in total. Use at most one named friend in each gap."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 把三人放入不同空位",
+         "en": "Step 6 · (b) Assign the three people to different gaps"
+        },
+        "math": "P(6,3)=6\\times5\\times4=120",
+        "zh": "先給 Harry 選空位有六種，Ivan 剩五種，Jerry 剩四種。人有分別，不能只用六選三。",
+        "en": "Harry has six gap choices, Ivan five and Jerry four. Since the people are distinct, merely choosing three gaps is insufficient."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 相乘求互不相鄰的排列",
+         "en": "Step 7 · (b) Multiply to obtain separated arrangements"
+        },
+        "math": "120\\times120=14400",
+        "zh": "每種其餘五人的排列都可配一百二十種插空分配，合共一萬四千四百種。",
+        "en": "Each arrangement of the other five people pairs with 120 assignments to gaps, giving 14400 separated arrangements.",
         "highlight": [
          "4320",
          "14400"
@@ -769,30 +931,48 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 五名全是男生",
+         "en": "Step 1 · (a) Choose an all-boy team"
         },
-        "math": "\\binom{7}{5}=21",
-        "zh": "全是男生時，只需從七名男生中選五名，不安排職位或次序。",
-        "en": "For an all-boy team, choose five of the seven boys without ordering them."
+        "math": "\\binom{7}{5}=\\frac{7!}{5!2!}\n=21",
+        "zh": "全男生表示五人都從七名男生中選，女生完全不選；隊伍不分次序。",
+        "en": "An all-boy team chooses all five members from the seven boys and no girls. Team order does not matter."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (b) 先選四名男生",
+         "en": "Step 2 · (b) Choose the four boys"
         },
-        "math": "\\binom{7}{4}\\binom{12}{1}=35\\times12=420",
-        "zh": "四男一女要分別選出兩組，再用乘法原理配成一隊。",
-        "en": "For four boys and one girl, choose each group separately and multiply."
+        "math": "\\binom{7}{4}=\\frac{7!}{4!3!}\n=35",
+        "zh": "四男一女的隊伍先從七名男生中選四名，得到三十五組男生選擇。",
+        "en": "For four boys and one girl, first choose four of the seven boys, giving 35 boy selections."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (b) 再選一名女生並相乘",
+         "en": "Step 3 · (b) Choose one girl and multiply"
+        },
+        "math": "\\binom{12}{1}=12\n35\\times12=420",
+        "zh": "每組四名男生可以配十二名女生中的任何一人，所以乘十二，得四百二十組。",
+        "en": "Each four-boy selection pairs with any one of the twelve girls, so multiply by twelve to obtain 420 teams."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (c) 解讀最多一名女生",
+         "en": "Step 4 · (c) Interpret at most one girl"
+        },
+        "math": "0\\text{ girls}\\quad\\text{or}\\quad1\\text{ girl}",
+        "zh": "最多一名包括零名和恰好一名，正是第一問和第二問的兩類情況，而且互不重疊。",
+        "en": "At most one includes zero or exactly one girl: the disjoint cases already counted in parts (a) and (b)."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (c) 把兩類相加",
+         "en": "Step 5 · (c) Add the two cases"
         },
         "math": "21+420=441",
-        "zh": "最多一名女生包括零名女生或一名女生，兩種情況互不重疊。",
-        "en": "At most one girl means zero girls or exactly one girl; these cases are disjoint.",
+        "zh": "兩類隊伍不會重複，所以直接相加，得到四百四十一種。",
+        "en": "The two team types cannot overlap, so add their counts to obtain 441.",
         "highlight": [
          "21",
          "420",
@@ -847,30 +1027,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 先計不受限制的選法",
+         "en": "Step 1 · (a) Count unrestricted selections"
         },
-        "math": "\\binom{22}{6}=74613",
-        "zh": "共有二十二首不同歌曲；只選六首而不排列播放次序，所以用組合。",
-        "en": "There are 22 distinct songs. Select six without ordering them, so use combinations."
+        "math": "\\binom{22}{6}=\\frac{22!}{6!16!}\n=74613",
+        "zh": "十三首廣東歌加九首英文歌共二十二首，只選六首而不排播放次序，用組合。",
+        "en": "There are 13+9=22 songs. Select six without specifying a playing order, so use combinations."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (b) 找出至少一首的補集",
+         "en": "Step 2 · (b) Identify the complement of at least one"
         },
-        "math": "\\binom{13}{6}=1716",
-        "zh": "至少一首英文歌的相反情況是一首英文歌也沒有，即六首全是廣東歌。",
-        "en": "The complement of at least one English song is no English songs: all six are Cantonese."
+        "math": "\\text{at least 1 English}\\leftrightarrow\\text{not 0 English}",
+        "zh": "逐類計一至六首英文歌較繁複。相反條件是一首英文歌也沒有，即六首全是廣東歌。",
+        "en": "Counting one through six English songs needs several cases. The complement is no English song, meaning all six are Cantonese."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (b) 計算全廣東歌的選法",
+         "en": "Step 3 · (b) Count selections with no English songs"
+        },
+        "math": "\\binom{13}{6}=\\frac{13!}{6!7!}\n=1716",
+        "zh": "六首全從十三首廣東歌中選，這一類正是不符合至少一首英文歌的選擇。",
+        "en": "Choose all six from the thirteen Cantonese songs. These are exactly the selections that fail the English-song requirement."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 總數減去不符合的選法",
+         "en": "Step 4 · (b) Subtract unwanted selections"
         },
         "math": "74613-1716=72897",
-        "zh": "用所有選法減去全廣東歌的選法，即保留至少一首英文歌的組合。",
-        "en": "Subtract the all-Cantonese selections from the total to keep those containing at least one English song.",
+        "zh": "從第一問所有選法扣除全廣東歌，剩下的每組必定至少有一首英文歌。",
+        "en": "Subtract all-Cantonese selections from the unrestricted total. Every remaining selection contains at least one English song.",
         "highlight": [
          "74613",
          "72897"
@@ -924,30 +1113,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 九個不同數字各用一次",
+         "en": "Step 1 · (a) Use each of the nine distinct digits once"
         },
-        "math": "9!=362880",
-        "zh": "九個數字各用一次，沒有重複，所以全體密碼數是九階乘。",
-        "en": "Each of the nine digits is used once, giving 9! unrestricted passwords."
+        "math": "9!=9\\times8\\times7\\times6\\times5\\times4\\times3\\times2\\times1\n=362880",
+        "zh": "密碼使用一至九每個數字一次，不可重複，因此全部密碼是九個數字的全排列。",
+        "en": "The password uses each digit from 1 to 9 exactly once, so all passwords are permutations of nine distinct digits."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (b) 先安排首位和末位",
+         "en": "Step 2 · (b) Fill the first and last positions"
         },
-        "math": "P(4,2)=4\\times3=12",
-        "zh": "偶數只有二、四、六、八；首位選定後末位只餘三個偶數可選。",
-        "en": "There are four even digits: 2, 4, 6 and 8. After choosing the first, only three remain for the last."
+        "math": "\\{2,4,6,8\\}\n4\\times3=12",
+        "zh": "首位有四個偶數可選，用去一個後末位只剩三個。兩個位置不同，選法要相乘。",
+        "en": "The first digit has four even choices. After one is used, the last has three. The positions are distinct, so multiply."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (b) 排列剩下七個數字",
+         "en": "Step 3 · (b) Arrange the seven remaining digits"
         },
-        "math": "12\\times7!=60480",
-        "zh": "首末兩位固定後，其餘七個不同數字任意排列在中間七個位置。",
-        "en": "Once the endpoints are chosen, arrange the remaining seven digits freely in the middle positions.",
+        "math": "7!=7\\times6\\times5\\times4\\times3\\times2\\times1\n=5040",
+        "zh": "首末位固定後剩下七個不同數字，任意填中間七個位置，沒有其他限制。",
+        "en": "After fixing the endpoints, freely arrange the seven unused digits in the middle seven positions."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 合併兩項選擇",
+         "en": "Step 4 · (b) Combine the choices"
+        },
+        "math": "12\\times5040=60480",
+        "zh": "每種首末位的安排都可配五千零四十種中間排列，乘起來得六萬零四百八十種。",
+        "en": "Each endpoint assignment pairs with 5040 middle orders, giving 60480 passwords.",
         "highlight": [
          "362880",
          "60480"
@@ -992,30 +1190,39 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 計算所有四人隊伍",
+         "en": "Step 1 · Count every four-person team"
         },
-        "math": "\\binom{30}{4}=27405",
-        "zh": "共有三十名學生，先計不受年級限制的四人隊伍數目。",
-        "en": "First count all four-person teams from the thirty students without restrictions."
+        "math": "\\binom{30}{4}=\\frac{30!}{4!26!}\n=27405",
+        "zh": "十八名低年級加十二名高年級共三十人，先不限制年級，計全部四人組。",
+        "en": "There are 18+12=30 students. First count all four-person teams without a senior-student restriction."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 解讀至少一名的相反情況",
+         "en": "Step 2 · Identify the unwanted case"
         },
-        "math": "\\binom{18}{4}=3060",
-        "zh": "沒有高年級學生表示全隊都由十八名低年級學生選出。",
-        "en": "A team with no senior student consists entirely of four of the eighteen juniors."
+        "math": "\\text{at least 1 senior}\\leftrightarrow\\text{not all juniors}",
+        "zh": "至少一名高年級學生的相反情況是零名高年級，即四人全是低年級。",
+        "en": "The complement of at least one senior is zero seniors: all four team members are juniors."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · 計算全低年級隊伍",
+         "en": "Step 3 · Count all-junior teams"
+        },
+        "math": "\\binom{18}{4}=\\frac{18!}{4!14!}\n=3060",
+        "zh": "沒有高年級學生時，四人全從十八名低年級學生中選。",
+        "en": "With no senior student, choose all four members from the eighteen juniors."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 用總數減去補集",
+         "en": "Step 4 · Subtract the complement"
         },
         "math": "27405-3060=24345",
-        "zh": "至少一名高年級學生等於所有隊伍減去全是低年級學生的隊伍。",
-        "en": "Subtract all-junior teams from the total to leave teams with at least one senior.",
+        "zh": "扣除全低年級隊伍後，餘下的每隊必定有至少一名高年級學生。",
+        "en": "After removing all-junior teams, every remaining team must contain at least one senior.",
         "highlight": [
          "24345"
         ]
@@ -1059,39 +1266,57 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 計算所有六人委員會",
+         "en": "Step 1 · Count every six-person committee"
         },
-        "math": "\\binom{29}{6}=475020",
-        "zh": "十五名男生加十四名女生共二十九人，先計所有六人委員會。",
-        "en": "There are 29 students altogether. Start with all six-person committees."
+        "math": "\\binom{29}{6}=\\frac{29!}{6!23!}\n=475020",
+        "zh": "十五名男生加十四名女生共二十九人。委員會不分職位或次序，用組合。",
+        "en": "There are 15+14=29 students. The committee has no roles or order, so use combinations."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 列出不符合至少兩名的情況",
+         "en": "Step 2 · List the cases that fail at least two"
         },
-        "math": "\\binom{14}{6}=3003",
-        "zh": "不符合至少兩名男生的第一類，是零名男生，即六名全是女生。",
-        "en": "The first unwanted case has zero boys: all six members are girls."
+        "math": "0\\text{ boys}\\quad\\text{or}\\quad1\\text{ boy}",
+        "zh": "至少兩名男生的補集有兩類：零男生或恰好一男生，兩類都必須扣除。",
+        "en": "The complement of at least two boys has two cases: zero boys or exactly one boy. Both must be subtracted."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · 計算零名男生的委員會",
+         "en": "Step 3 · Count committees with zero boys"
         },
-        "math": "\\binom{15}{1}\\binom{14}{5}=30030",
-        "zh": "另一類不符合條件的是恰好一男五女，兩組選法要相乘。",
-        "en": "The other unwanted case has exactly one boy and five girls; multiply their selection counts."
+        "math": "\\binom{14}{6}=\\frac{14!}{6!8!}\n=3003",
+        "zh": "零男生表示六名全是女生，所以從十四名女生中選六名。",
+        "en": "With zero boys, all six members are girls, so choose six of the fourteen girls."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 4 步 · 計算一男生時的女生選法",
+         "en": "Step 4 · Count the girls when there is one boy"
+        },
+        "math": "\\binom{14}{5}=\\frac{14!}{5!9!}\n=2002",
+        "zh": "恰好一男生表示其餘五人是女生，先從十四名女生中選五名。",
+        "en": "Exactly one boy means the other five members are girls. First choose five of the fourteen girls."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · 配上一名男生",
+         "en": "Step 5 · Pair each group with one boy"
+        },
+        "math": "\\binom{15}{1}\\times2002\n=15\\times2002=30030",
+        "zh": "十五名男生任何一人都可配每組五女生，所以一男五女共有三萬零三十組。",
+        "en": "Any of the fifteen boys can join each five-girl selection, giving 30030 one-boy committees."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · 扣除兩類補集",
+         "en": "Step 6 · Subtract both unwanted cases"
         },
         "math": "475020-3003-30030=441987",
-        "zh": "把零男生和一男生兩種互不重疊情況扣除，剩下至少兩男生。",
-        "en": "Subtract the two disjoint unwanted cases to leave committees with at least two boys.",
+        "zh": "零男生和一男生兩類互不重疊；從總數各扣一次，便剩至少兩名男生的委員會。",
+        "en": "The zero-boy and one-boy cases are disjoint. Subtract each once from the total to leave committees with at least two boys.",
         "highlight": [
          "441987"
         ]
@@ -1144,30 +1369,48 @@ window.LEARN_TOPIC_EN07 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 先選三個部門",
+         "en": "Step 1 · (a) Choose three departments"
         },
-        "math": "\\binom{4}{3}\\times3^{3}=108",
-        "zh": "第一問先選三個不同部門，再從每個部門的三名代表中各選一名。",
-        "en": "For part (a), choose three departments, then one of the three representatives from each."
+        "math": "\\binom{4}{3}=\\frac{4!}{3!1!}\n=4",
+        "zh": "三人來自三個不同部門，先從四個部門中選三個，不計部門次序。",
+        "en": "For three different departments, first choose three of the four departments without ordering them."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 每個部門各選一名代表",
+         "en": "Step 2 · (a) Choose one representative per department"
         },
-        "math": "\\binom{12}{3}=220",
-        "zh": "第二問先計從十二名代表中任選三人的總數。",
-        "en": "For part (b), first count every three-person group from the twelve representatives."
+        "math": "3\\times3\\times3=27",
+        "zh": "每個被選中的部門有三名代表，各選一名，所以每組部門可配二十七種代表組合。",
+        "en": "Each selected department has three representatives. Choosing one from each gives 27 groups for every chosen set of departments."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 相乘得三部門組合數",
+         "en": "Step 3 · (a) Multiply the department and person choices"
+        },
+        "math": "4\\times27=108",
+        "zh": "先選部門再選各部門代表，是連續的選擇，要把兩個數目相乘。",
+        "en": "Choosing departments and then their representatives are successive choices, so multiply the two counts."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (b) 計算全部三人組",
+         "en": "Step 4 · (b) Count all three-person groups"
+        },
+        "math": "\\binom{12}{3}=\\frac{12!}{3!9!}\n=220",
+        "zh": "四部門各三名代表，共十二人。先計完全不受部門限制的三人組。",
+        "en": "Four departments with three representatives each give twelve people. Count every three-person group without restrictions."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 用補集求最多兩部門",
+         "en": "Step 5 · (b) Use a complement for at most two departments"
         },
         "math": "220-108=112",
-        "zh": "三人組最多涉及三個部門；總數扣除來自三個不同部門，就剩最多兩個部門。",
-        "en": "A three-person group uses at most three departments. Subtract groups from three departments to leave at most two.",
+        "zh": "三人最多來自三個部門。扣除第一問的三個不同部門後，就剩一個或兩個部門，剛好是最多兩個。",
+        "en": "Three people can represent at most three departments. Removing the three-department groups leaves exactly the one- or two-department cases.",
         "highlight": [
          "108",
          "112"

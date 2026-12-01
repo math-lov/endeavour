@@ -190,21 +190,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 消去左邊的常數",
+         "en": "Step 1 · Remove the constant"
         },
-        "math": "4x+16\\le0\n\\Rightarrow4x\\le-16",
-        "zh": "兩邊同減十六，先把含未知數的項獨立出來。",
-        "en": "Subtract 16 from both sides to isolate the term containing the unknown."
+        "math": "4x+16-16\\le0-16",
+        "zh": "目標是把含未知數的項單獨留下。兩邊同減十六，仍然是同一個不等式條件。",
+        "en": "We want the term containing x on its own. Subtract 16 from both sides to preserve the condition."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 整理兩邊",
+         "en": "Step 2 · Simplify both sides"
         },
-        "math": "x\\le-4",
-        "zh": "兩邊同除以正數四，不等號方向保持不變。",
-        "en": "Divide by positive 4, so the inequality sign stays the same.",
+        "math": "4x\\le-16",
+        "zh": "左邊的加十六和減十六互相抵銷，右邊零減十六得負十六。",
+        "en": "On the left, +16 and -16 cancel. On the right, 0-16 is -16."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 除以正係數",
+         "en": "Step 3 · Divide by the positive coefficient"
+        },
+        "math": "\\frac{4x}{4}\\le\\frac{-16}{4}\n\\Rightarrow x\\le-4",
+        "zh": "未知數乘四，所以兩邊同除以正數四。不等號方向不變。",
+        "en": "Since x is multiplied by 4, divide both sides by positive 4. The inequality sign does not reverse."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 寫出解集並檢查端點",
+         "en": "Step 4 · State the range and check the boundary"
+        },
+        "math": "4(-4)+16=0",
+        "zh": "答案包括負四，因為原題容許等號；所有小於負四的數也符合條件。",
+        "en": "The answer includes -4 because equality is allowed. Every value below -4 also satisfies the inequality.",
         "highlight": [
          "x\\le-4"
         ]
@@ -248,21 +266,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 先消去加九",
+         "en": "Step 1 · Subtract 9 from both sides"
         },
-        "math": "-2x+9>-5\n\\Rightarrow-2x>-14",
-        "zh": "兩邊同減九，得到負二乘未知數大於負十四。",
-        "en": "Subtract 9 from both sides to obtain the inequality with coefficient -2."
+        "math": "-2x+9-9>-5-9",
+        "zh": "要把負二倍未知數獨立出來，兩邊同減九；加減運算不會改變不等號方向。",
+        "en": "Subtract 9 from both sides to isolate -2x. Addition or subtraction does not reverse the inequality sign."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 整理右邊",
+         "en": "Step 2 · Simplify the right-hand side"
         },
-        "math": "x<7",
-        "zh": "兩邊同除以負二，所以必須把大於號反轉成小於號。",
-        "en": "Divide by negative 2 and reverse the inequality sign from greater than to less than.",
+        "math": "-2x>-14",
+        "zh": "右邊負五再減九等於負十四，左邊只剩負二倍未知數。",
+        "en": "The right side is -5-9=-14, leaving -2x alone on the left."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 除以負二必須反號",
+         "en": "Step 3 · Divide by negative 2 and reverse the sign"
+        },
+        "math": "\\frac{-2x}{-2}<\\frac{-14}{-2}\n\\Rightarrow x<7",
+        "zh": "兩邊同除以負數時，數值大小的次序反轉，因此大於號必須改為小於號。",
+        "en": "Dividing by a negative reverses the order of the numbers, so change the greater-than sign to a less-than sign."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 檢查七是否包括",
+         "en": "Step 4 · Check whether 7 is included"
+        },
+        "math": "-2(7)+9=-5",
+        "zh": "代入七時剛好等於負五，但題目要求嚴格大於負五，所以七不包括在答案內。",
+        "en": "At x=7 the left side equals -5. The question requires strictly greater than -5, so 7 is excluded.",
         "highlight": [
          "x<7"
         ]
@@ -306,21 +342,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 把未知數集中在左邊",
+         "en": "Step 1 · Collect x terms on the left"
         },
-        "math": "7x+8<4x-10\n\\Rightarrow3x<-18",
-        "zh": "兩邊同減四倍未知數，再同減八，把同類項集中。",
-        "en": "Subtract 4x and then 8 from both sides to collect like terms."
+        "math": "7x-4x+8<-10\n\\Rightarrow3x+8<-10",
+        "zh": "兩邊同減四倍未知數，右邊不再有未知數項；左邊七倍減四倍得三倍。",
+        "en": "Subtract 4x from both sides. This removes the x term on the right and leaves 3x on the left."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 把常數移到右邊",
+         "en": "Step 2 · Move the constant to the right"
+        },
+        "math": "3x+8-8<-10-8\n\\Rightarrow3x<-18",
+        "zh": "兩邊同減八，把未知數項獨立出來。右邊負十減八是負十八。",
+        "en": "Subtract 8 from both sides to isolate 3x. The right side becomes -18."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 除以正數三",
+         "en": "Step 3 · Divide by positive 3"
         },
         "math": "x<-6",
-        "zh": "兩邊同除以正數三，方向不變，答案不包括負六。",
-        "en": "Divide by positive 3; the strict inequality excludes -6.",
+        "zh": "兩邊同除以正數三，不等號方向保持不變。嚴格小於表示負六不包括在內。",
+        "en": "Divide by positive 3 without reversing the sign. The strict inequality excludes -6."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 用端點核對",
+         "en": "Step 4 · Check the boundary"
+        },
+        "math": "7(-6)+8=4(-6)-10=-34",
+        "zh": "代入負六時兩邊相等，確認端點不包括；這也可檢查移項運算有沒有出錯。",
+        "en": "Both sides equal -34 at x=-6, confirming that the endpoint is excluded and checking the rearrangement.",
         "highlight": [
          "x<-6"
         ]
@@ -364,21 +418,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 認出分母是正數",
+         "en": "Step 1 · Identify the positive denominator"
         },
-        "math": "\\frac{x-6}{2}\\ge2\n\\Rightarrow x-6\\ge4",
-        "zh": "分母是正數二，兩邊同乘二時不等號不變。",
-        "en": "Multiply both sides by the positive denominator 2 without reversing the sign."
+        "math": "\\frac{x-6}{2}\\ge2",
+        "zh": "分子是整項未知數減六。要清除分母二，可以把兩邊同乘正數二。",
+        "en": "The numerator is the whole expression x-6. Clear the denominator by multiplying both sides by positive 2."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 清除分母",
+         "en": "Step 2 · Clear the denominator"
         },
-        "math": "x\\ge10",
-        "zh": "兩邊同加六；大於或等於表示十也符合條件。",
-        "en": "Add 6 to both sides; the equality sign means that 10 is included.",
+        "math": "2\\times\\frac{x-6}{2}\\ge2\\times2\n\\Rightarrow x-6\\ge4",
+        "zh": "左邊的二相約後留下整個分子，右邊二乘二得四；乘正數不用反號。",
+        "en": "Cancel the factor 2 on the left, leaving the whole numerator. The right side becomes 4; a positive multiplier keeps the sign."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 兩邊同加六",
+         "en": "Step 3 · Add 6 to both sides"
+        },
+        "math": "x-6+6\\ge4+6\n\\Rightarrow x\\ge10",
+        "zh": "兩邊同加六便把未知數獨立出來；四加六得十。",
+        "en": "Add 6 to both sides to isolate x. Since 4+6=10, the bound is 10."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 代入端點作檢查",
+         "en": "Step 4 · Substitute the endpoint"
+        },
+        "math": "\\frac{10-6}{2}=2",
+        "zh": "代入十剛好等於二，而原題是大於或等於，所以十必須包括在解集內。",
+        "en": "Substituting 10 gives exactly 2. Because the original sign allows equality, include 10 in the solution.",
         "highlight": [
          "x\\ge10"
         ]
@@ -422,21 +494,48 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 把兩邊同乘正數三",
+         "en": "Step 1 · Multiply both sides by positive 3"
         },
-        "math": "25-4x\\ge3(2x+5)\n\\Rightarrow25-4x\\ge6x+15",
-        "zh": "兩邊同乘正數三；右邊整個括號的每一項都要乘三。",
-        "en": "Multiply both sides by positive 3 and distribute it to every term on the right."
+        "math": "25-4x\\ge3(2x+5)",
+        "zh": "分母三是正數，所以可以清分母而不反號。右邊整項都要乘三，用括號保留。",
+        "en": "The denominator 3 is positive, so clear it without reversing the sign. Multiply the entire right-hand side by 3."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 展開右邊括號",
+         "en": "Step 2 · Expand the right-hand bracket"
         },
-        "math": "-10x\\ge-10\n\\Rightarrow x\\le1",
-        "zh": "集中同類項後同除以負十，因此大於或等於反轉為小於或等於。",
-        "en": "Collect like terms, then divide by negative 10 and reverse the inequality sign.",
+        "math": "25-4x\\ge6x+15",
+        "zh": "三要乘括號內的兩項，因此得到六倍未知數加十五，不能只乘第一項。",
+        "en": "Multiply both terms inside the bracket by 3, giving 6x+15, not just 6x+5."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 集中未知數和常數",
+         "en": "Step 3 · Collect variables and constants"
+        },
+        "math": "-4x-6x\\ge15-25\n\\Rightarrow-10x\\ge-10",
+        "zh": "兩邊同減六倍未知數，再同減二十五；把未知數留左邊，常數留右邊。",
+        "en": "Subtract 6x and 25 from both sides, keeping the variable terms on the left and constants on the right."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 除以負十並反號",
+         "en": "Step 4 · Divide by negative 10 and reverse the sign"
+        },
+        "math": "x\\le1",
+        "zh": "係數是負十，兩邊同除以負十要把大於或等於反轉為小於或等於。",
+        "en": "The coefficient is negative 10, so division reverses the greater-than-or-equal sign to less-than-or-equal."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · 檢查答案包括等號",
+         "en": "Step 5 · Check the included endpoint"
+        },
+        "math": "\\frac{25-4(1)}{3}=7\n2(1)+5=7",
+        "zh": "代入一時左右都等於七，因此一符合原題的等號條件。",
+        "en": "At x=1 both sides equal 7, confirming that the endpoint satisfies the equality condition.",
         "highlight": [
          "x\\le1"
         ]
@@ -480,30 +579,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 解第一條：先減一",
+         "en": "Step 1 · First inequality: subtract 1"
         },
-        "math": "2x+1>13\n\\Rightarrow x>6",
-        "zh": "先獨立解第一條不等式，得到未知數必須大於六。",
-        "en": "Solve the first inequality separately to obtain x greater than 6."
+        "math": "2x>12",
+        "zh": "先把兩條分開處理。第一條兩邊同減一，留下二倍未知數大於十二。",
+        "en": "Solve the two conditions separately. In the first, subtract 1 from both sides to obtain 2x>12."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 解第一條：除以二",
+         "en": "Step 2 · First inequality: divide by 2"
+        },
+        "math": "x>6",
+        "zh": "兩邊同除以正數二，方向不變；第一條要求未知數大於六。",
+        "en": "Divide by positive 2 without reversing the sign. The first condition requires x>6."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 解第二條：除負數反號",
+         "en": "Step 3 · Second inequality: reverse when dividing"
         },
         "math": "-3x>6\n\\Rightarrow x<-2",
-        "zh": "第二條除以負三要反號，得到未知數必須小於負二。",
-        "en": "Divide the second inequality by negative 3 and reverse the sign."
+        "zh": "第二條兩邊同除以負三，必須反號，得到未知數小於負二。",
+        "en": "In the second condition divide by negative 3 and reverse the sign, giving x<-2."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 4 步 · and 表示兩條同時成立",
+         "en": "Step 4 · And means both must hold"
         },
         "math": "(6,\\infty)\\cap(-\\infty,-2)=\\varnothing",
-        "zh": "題目用「and」，必須同時成立；兩個範圍沒有共同部分，所以無解。",
-        "en": "The word \"and\" requires both conditions. Their ranges do not overlap, so there is no solution.",
+        "zh": "同一個數不可能既大於六又小於負二，兩個範圍沒有共同部分，所以無解。",
+        "en": "No number can be both greater than 6 and less than -2. The ranges have no common part, so there is no solution.",
         "highlight": [
          "\\text{No solution}"
         ]
@@ -547,30 +655,39 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 第一條：集中未知數",
+         "en": "Step 1 · First inequality: collect x terms"
         },
-        "math": "5x-14<2x-5\n\\Rightarrow3x<9\n\\Rightarrow x<3",
-        "zh": "第一條先移項集中未知數，再除以正數三。",
-        "en": "Collect the x terms in the first inequality and divide by positive 3."
+        "math": "5x-2x<-5+14\n\\Rightarrow3x<9",
+        "zh": "把兩邊同減二倍未知數，再同加十四，得到三倍未知數小於九。",
+        "en": "Subtract 2x and add 14 to both sides to obtain 3x<9."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 第一條：除以三",
+         "en": "Step 2 · First inequality: divide by 3"
+        },
+        "math": "x<3",
+        "zh": "除以正數三不用反號，第一個範圍是不包括三的左邊所有數。",
+        "en": "Divide by positive 3 without reversing the sign. The first range is everything below 3."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · 第二條：兩邊同減三",
+         "en": "Step 3 · Second inequality: subtract 3"
         },
         "math": "x+3\\le1\n\\Rightarrow x\\le-2",
-        "zh": "第二條兩邊同減三，得到小於或等於負二。",
-        "en": "Subtract 3 from both sides of the second inequality."
+        "zh": "第二條兩邊同減三，得到小於或等於負二的範圍。",
+        "en": "Subtract 3 from both sides of the second condition to obtain x at most -2."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 4 步 · or 表示符合任何一條",
+         "en": "Step 4 · Or means either condition suffices"
         },
         "math": "(-\\infty,3)\\cup(-\\infty,-2]=(-\\infty,3)",
-        "zh": "題目用「or」，符合任何一條就可以；第二個範圍已包含在第一個範圍內。",
-        "en": "For \"or\", either condition is sufficient. The second range is contained in the first.",
+        "zh": "小於或等於負二的數本身都小於三，所以第二個範圍已包含在第一個範圍之中。聯集保留較大的範圍。",
+        "en": "Every value at most -2 is already less than 3. The second range is contained in the first, so their union is x<3.",
         "highlight": [
          "x<3"
         ]
@@ -614,30 +731,48 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · 第一條：先展開括號",
+         "en": "Step 1 · First inequality: expand the bracket"
         },
-        "math": "17-x<3x-3\n\\Rightarrow20<4x\n\\Rightarrow x>5",
-        "zh": "展開右邊括號後，把未知數集中到右邊求解。",
-        "en": "Expand the bracket, then collect the x terms on the right."
+        "math": "17-x<3x-3",
+        "zh": "右邊三乘未知數得三倍未知數，三乘負一得負三，留意展開後的負號。",
+        "en": "Distribute 3 across x-1 to obtain 3x-3, keeping the minus sign."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · 第一條：集中同類項",
+         "en": "Step 2 · First inequality: collect like terms"
         },
-        "math": "21+8x>5\n\\Rightarrow8x>-16\n\\Rightarrow x>-2",
-        "zh": "第二條兩邊同減二十一，再除以正數八。",
-        "en": "Subtract 21 and divide by positive 8 in the second inequality."
+        "math": "17+3<3x+x\n\\Rightarrow20<4x\n\\Rightarrow x>5",
+        "zh": "兩邊同加未知數和三，再除以正數四。把答案寫成未知數在左邊時，大於五。",
+        "en": "Add x and 3 to both sides, then divide by positive 4. Writing x on the left gives x>5."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · 第二條：先減二十一",
+         "en": "Step 3 · Second inequality: subtract 21"
+        },
+        "math": "8x>5-21\n\\Rightarrow8x>-16",
+        "zh": "第二條兩邊同減二十一，先把八倍未知數獨立出來。",
+        "en": "Subtract 21 from both sides of the second condition to isolate 8x."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · 第二條：除以八",
+         "en": "Step 4 · Second inequality: divide by 8"
+        },
+        "math": "x>-2",
+        "zh": "兩邊除以正數八，方向不變，得到大於負二的範圍。",
+        "en": "Divide by positive 8 without reversing the sign, obtaining x>-2."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · and 取共同部分",
+         "en": "Step 5 · And takes the common part"
         },
         "math": "(5,\\infty)\\cap(-2,\\infty)=(5,\\infty)",
-        "zh": "「and」要求同時成立，大於五的數必然也大於負二。",
-        "en": "For \"and\", both conditions must hold. Every number greater than 5 is also greater than -2.",
+        "zh": "必須同時大於五和大於負二；大於五的限制較嚴格，而且已保證大於負二。",
+        "en": "The value must exceed both 5 and -2. The stricter condition x>5 already guarantees x>-2.",
         "highlight": [
          "x>5"
         ]
@@ -690,39 +825,57 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 第一條：展開負數括號",
+         "en": "Step 1 · (a) First condition: expand the negative factor"
         },
-        "math": "-8x-12>x+6\n\\Rightarrow-9x>18\n\\Rightarrow x<-2",
-        "zh": "展開負四的括號，集中同類項後除以負九，要反轉不等號。",
-        "en": "Expand the bracket, collect like terms and divide by negative 9, reversing the sign."
+        "math": "-8x-12>x+6",
+        "zh": "負四要乘括號內每一項，分別得到負八倍未知數和負十二。",
+        "en": "Multiply each term in 2x+3 by -4, obtaining -8x-12."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 第一條：移項",
+         "en": "Step 2 · (a) First condition: collect terms"
+        },
+        "math": "-8x-x>6+12\n\\Rightarrow-9x>18",
+        "zh": "兩邊同減未知數，再同加十二，把同類項集中在同一邊。",
+        "en": "Subtract x and add 12 on both sides to collect the variable terms and constants."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (a) 第一條：除負數反號",
+         "en": "Step 3 · (a) First condition: reverse the sign"
+        },
+        "math": "x<-2",
+        "zh": "兩邊同除以負九，必須反轉大於號，得到小於負二。",
+        "en": "Divide by negative 9 and reverse the sign to get x<-2."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 第二條：解另一個條件",
+         "en": "Step 4 · (a) Solve the second condition"
         },
         "math": "3x\\le-24\n\\Rightarrow x\\le-8",
-        "zh": "另一條不等式除以正數三，方向不變。",
-        "en": "Divide the other inequality by positive 3 without reversing the sign."
+        "zh": "第二條兩邊同除以正數三，不反號，端點負八包括在內。",
+        "en": "Divide the second condition by positive 3 without reversing the sign. Its endpoint -8 is included."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 5 步 · (a) 用 or 合併範圍",
+         "en": "Step 5 · (a) Combine the ranges with or"
         },
         "math": "x<-2\\quad\\text{or}\\quad x\\le-8\n\\Rightarrow x<-2",
-        "zh": "兩個範圍取聯集；小於或等於負八已包括在小於負二之內。",
-        "en": "Take the union: every number at most -8 is already less than -2."
+        "zh": "符合其中一條就可以。小於或等於負八的數全部小於負二，所以聯集就是小於負二。",
+        "en": "Either condition suffices. All values at most -8 are already below -2, so the union is x<-2."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 6 步 · (b) 找最大的合適整數",
+         "en": "Step 6 · (b) Find the greatest allowed integer"
         },
-        "math": "\\text{Greatest integer}=-3",
-        "zh": "負二是嚴格端點，不能選；再向下找一個整數就是負三。",
-        "en": "The strict bound excludes -2; the next smaller integer is -3.",
+        "math": "-3<-2\n\\text{Greatest integer}=-3",
+        "zh": "負二是嚴格上界，不能選。緊接負二以下的整數是負三，所有更大的整數都不符合。",
+        "en": "The strict upper bound excludes -2. The next smaller integer is -3, and every larger integer fails.",
         "highlight": [
          "x<-2",
          "-3"
@@ -776,39 +929,57 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 第一條：展開括號",
+         "en": "Step 1 · (a) First condition: expand"
         },
-        "math": "-4x-32>5x+4\n\\Rightarrow-9x>36\n\\Rightarrow x<-4",
-        "zh": "展開括號並移項，除以負九時要反轉不等號。",
-        "en": "Expand, collect like terms and reverse the sign when dividing by negative 9."
+        "math": "-4x-32>5x+4",
+        "zh": "負四乘未知數和八，分別得到負四倍未知數和負三十二。",
+        "en": "Distribute -4 across both x and 8 to obtain -4x-32."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 第一條：集中同類項",
+         "en": "Step 2 · (a) First condition: collect terms"
+        },
+        "math": "-4x-5x>4+32\n\\Rightarrow-9x>36",
+        "zh": "兩邊同減五倍未知數，再同加三十二，得到負九倍未知數大於三十六。",
+        "en": "Subtract 5x and add 32 on both sides to obtain -9x>36."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (a) 第一條：除負數反號",
+         "en": "Step 3 · (a) First condition: reverse the sign"
+        },
+        "math": "x<-4",
+        "zh": "兩邊同除以負九，大於號反轉為小於號，端點負四不包括。",
+        "en": "Divide by negative 9 and reverse the sign, giving a strict upper bound of -4."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 第二條：除以正數二",
+         "en": "Step 4 · (a) Second condition: divide by positive 2"
         },
         "math": "2x\\le-12\n\\Rightarrow x\\le-6",
-        "zh": "第二條除以正數二，得小於或等於負六。",
-        "en": "Divide the second inequality by positive 2 to obtain x at most -6."
+        "zh": "第二條兩邊除以正數二，方向不變，得到小於或等於負六。",
+        "en": "Divide the second condition by positive 2 without changing the sign, giving x at most -6."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 5 步 · (a) or 取聯集",
+         "en": "Step 5 · (a) Take the union"
         },
         "math": "x<-4\\quad\\text{or}\\quad x\\le-6\n\\Rightarrow x<-4",
-        "zh": "「or」取聯集，第二個範圍完全包含在第一個範圍內。",
-        "en": "For \"or\", take the union; the second range lies entirely inside the first."
+        "zh": "小於或等於負六的數全部已經小於負四，取聯集時不需要額外增加任何範圍。",
+        "en": "Every value at most -6 is already below -4, so the second condition adds no new values to the union."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 6 步 · (b) 由嚴格上界找整數",
+         "en": "Step 6 · (b) Use the strict upper bound"
         },
         "math": "\\text{Greatest integer}=-5",
-        "zh": "負四不能包括，所以符合條件的最大整數是負五。",
-        "en": "Since -4 is excluded, the greatest integer satisfying the inequality is -5.",
+        "zh": "負四不包括，向下一個整數是負五，因此最大整數是負五，不是負四。",
+        "en": "The endpoint -4 is excluded. The next integer below it is -5, so -5 is the greatest allowed integer.",
         "highlight": [
          "x<-4",
          "-5"
@@ -862,30 +1033,48 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 第一條：展開右邊",
+         "en": "Step 1 · (a) First condition: expand the right side"
         },
-        "math": "2x-5>3x-15\n\\Rightarrow10>x\n\\Rightarrow x<10",
-        "zh": "先展開括號，再移項，得到小於十的範圍。",
-        "en": "Expand the bracket and rearrange to obtain x less than 10."
+        "math": "2x-5>3x-15",
+        "zh": "先把三乘進括號每一項，尤其要保留三乘負五所得的負十五。",
+        "en": "Distribute 3 across the bracket, including 3 times -5, to obtain 3x-15."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 第一條：移項求解",
+         "en": "Step 2 · (a) First condition: rearrange"
+        },
+        "math": "2x-3x>-15+5\n\\Rightarrow-x>-10\n\\Rightarrow x<10",
+        "zh": "移項後得到負未知數大於負十；除以負一時反號，所以是小於十。",
+        "en": "Collect terms to get -x>-10, then divide by negative 1 and reverse the sign to obtain x<10."
+       },
+       {
+        "title": {
+         "zh": "第 3 步 · (a) 比較兩個範圍",
+         "en": "Step 3 · (a) Compare the two ranges"
+        },
+        "math": "x<10\\quad\\text{or}\\quad x\\ge-2",
+        "zh": "第二條已經是大於或等於負二。小於十的數符合第一條，十或以上的數符合第二條。",
+        "en": "The second condition is already x at least -2. Values below 10 satisfy the first; values at least 10 satisfy the second."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 聯集覆蓋所有實數",
+         "en": "Step 4 · (a) The union covers all real numbers"
         },
         "math": "(-\\infty,10)\\cup[-2,\\infty)=\\mathbb{R}",
-        "zh": "另一條是大於或等於負二；兩個範圍重疊並覆蓋所有實數。",
-        "en": "The other range is x at least -2. The overlapping ranges cover every real number."
+        "zh": "兩段中間沒有缺口，而且重疊，所以任何實數都至少符合一條，解集是所有實數。",
+        "en": "The ranges overlap with no gap. Every real number satisfies at least one condition, so the solution is all real numbers."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 5 步 · (b) 分清正整數與零",
+         "en": "Step 5 · (b) Distinguish positive integers from zero"
         },
-        "math": "\\text{Least positive integer}=1",
-        "zh": "所有實數都符合條件，而正整數從一開始，零不是正整數。",
-        "en": "All real numbers satisfy the condition. Positive integers start at 1, not 0.",
+        "math": "1,2,3,\\ldots\n\\text{Least positive integer}=1",
+        "zh": "解集是所有實數，但題目特別要正整數。正整數從一開始，零不屬於正整數。",
+        "en": "Although all real values are allowed, the question asks for a positive integer. Positive integers begin at 1; zero is not positive.",
         "highlight": [
          "x\\in\\mathbb{R}",
          "1"
@@ -939,39 +1128,66 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 第一條：每項同乘六",
+         "en": "Step 1 · (a) First condition: multiply every term by 6"
         },
-        "math": "5(3-x)-42<12(x+2)\n\\Rightarrow15-5x-42<12x+24",
-        "zh": "兩邊同乘正數六，清除分母；每一項包括負七都要乘六。",
-        "en": "Multiply every term by positive 6, including -7, to clear the denominator."
+        "math": "5(3-x)-42<12(x+2)",
+        "zh": "分母六是正數，可清分母而不反號。負七也要乘六，所以變成負四十二。",
+        "en": "Clear the positive denominator 6 without reversing the sign. Multiply -7 by 6 as well, giving -42."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 展開兩邊括號",
+         "en": "Step 2 · (a) Expand both brackets"
         },
-        "math": "-17x<51\n\\Rightarrow x>-3",
-        "zh": "集中同類項後除以負十七，要反轉不等號。",
-        "en": "Collect like terms and divide by negative 17, reversing the inequality sign."
+        "math": "15-5x-42<12x+24",
+        "zh": "五要乘三和負未知數，十二要乘未知數和二，兩邊都要分配到每一項。",
+        "en": "Distribute 5 across 3-x and 12 across x+2, multiplying every term."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 集中同類項",
+         "en": "Step 3 · (a) Collect like terms"
+        },
+        "math": "-5x-12x<24-15+42\n\\Rightarrow-17x<51",
+        "zh": "把含未知數項集中左邊，把常數集中右邊；右邊二十四減十五加四十二得五十一。",
+        "en": "Collect x terms on the left and constants on the right; 24-15+42=51."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 除負數反號",
+         "en": "Step 4 · (a) Reverse the sign when dividing"
+        },
+        "math": "x>-3",
+        "zh": "兩邊同除以負十七，不等號反轉，負三是嚴格下界而不包括。",
+        "en": "Divide by negative 17 and reverse the sign. The lower bound -3 is strict and excluded."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (a) 解第二條並取交集",
+         "en": "Step 5 · (a) Solve the second condition and intersect"
         },
         "math": "x-2\\le0\n\\Rightarrow x\\le2\n\\Rightarrow-3<x\\le2",
-        "zh": "第二條得小於或等於二；「both」取兩個條件的共同部分。",
-        "en": "The second condition gives x at most 2. \"Both\" means take the common part."
+        "zh": "第二條兩邊同加二。題目用 both，要同時大於負三和小於或等於二。",
+        "en": "Add 2 to both sides of the second condition. \"Both\" requires x above -3 and at most 2 simultaneously."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 6 步 · (b) 只列出負整數",
+         "en": "Step 6 · (b) List only the negative integers"
         },
-        "math": "\\{-2,-1\\}\\quad\\Rightarrow\\quad2\\text{ integers}",
-        "zh": "解集中的負整數只有負二和負一；負三被排除，零也不是負數。",
-        "en": "The only negative integers are -2 and -1; -3 is excluded and 0 is not negative.",
+        "math": "\\{-2,-1\\}",
+        "zh": "負三因嚴格下界被排除，負二和負一符合；零和正數都不是負整數。",
+        "en": "The strict bound excludes -3. Only -2 and -1 are negative integers in the range; zero and positive values do not count."
+       },
+       {
+        "title": {
+         "zh": "第 7 步 · (b) 數清列出的整數",
+         "en": "Step 7 · (b) Count the listed integers"
+        },
+        "math": "\\text{Number of negative integers}=2",
+        "zh": "清單只有兩個不同的整數，所以答案是二；不要把整個區間內的所有整數都數入。",
+        "en": "The list has exactly two distinct integers. Do not count every integer in the interval when only negative integers are requested.",
         "highlight": [
          "-3<x\\le2",
          "2"
@@ -1025,30 +1241,57 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 第一條：清除分母三",
+         "en": "Step 1 · (a) First condition: clear denominator 3"
         },
-        "math": "9x+12>5x-1\n\\Rightarrow4x>-13\n\\Rightarrow x>-\\frac{13}{4}",
-        "zh": "第一條兩邊同乘正數三，再集中同類項；分數的分子整項保留。",
-        "en": "Multiply the first inequality by positive 3, preserving the whole numerator, then collect like terms."
+        "math": "9x+12>5x-1",
+        "zh": "兩邊同乘正數三，不用反號。左邊的三倍未知數和四都要乘三。",
+        "en": "Multiply both sides by positive 3 without reversing the sign. Multiply both 3x and 4 on the left by 3."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 第一條：集中同類項",
+         "en": "Step 2 · (a) First condition: collect terms"
         },
-        "math": "2x-3<5\n\\Rightarrow x<4\n\\Rightarrow-\\frac{13}{4}<x<4",
-        "zh": "第二條解得小於四；「and」要求未知數同時位於兩個端點之間。",
-        "en": "Solve the second inequality for x less than 4, then intersect the two ranges."
+        "math": "9x-5x>-1-12\n\\Rightarrow4x>-13",
+        "zh": "兩邊同減五倍未知數和十二，得到四倍未知數大於負十三。",
+        "en": "Subtract 5x and 12 from both sides, giving 4x>-13."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 第一條：保留準確分數",
+         "en": "Step 3 · (a) First condition: keep the exact fraction"
         },
-        "math": "\\{-3,-2,-1\\}\\quad\\Rightarrow\\quad3\\text{ integers}",
-        "zh": "下界負十三除以四即負三點二五，所以負三、負二、負一都包括在內。",
-        "en": "The lower bound is -3.25, so -3, -2 and -1 are the three allowed negative integers.",
+        "math": "x>-\\frac{13}{4}",
+        "zh": "除以正數四不用反號。保留負十三除以四作準確下界，不要過早取整數。",
+        "en": "Divide by positive 4 without reversing the sign. Keep -13/4 as the exact lower bound rather than rounding to an integer."
+       },
+       {
+        "title": {
+         "zh": "第 4 步 · (a) 解第二條",
+         "en": "Step 4 · (a) Solve the second condition"
+        },
+        "math": "2x<8\n\\Rightarrow x<4",
+        "zh": "第二條先兩邊同加三，再同除以正數二，得到嚴格上界四。",
+        "en": "For the second condition, add 3 and divide by positive 2 to obtain the strict upper bound 4."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (a) and 取兩者交集",
+         "en": "Step 5 · (a) Intersect the two conditions"
+        },
+        "math": "-\\frac{13}{4}<x<4",
+        "zh": "兩條必須同時成立，答案是位於兩個端點之間，兩端都不包括。",
+        "en": "Both conditions must hold, so take the values between the two bounds, excluding both endpoints."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 列出並計算負整數",
+         "en": "Step 6 · (b) List and count the negative integers"
+        },
+        "math": "-\\frac{13}{4}=-3.25\n\\{-3,-2,-1\\}\\Rightarrow3\\text{ integers}",
+        "zh": "負三大於負三點二五，因此包括在內。負三、負二、負一共三個，零不是負數。",
+        "en": "Since -3 is greater than -3.25, it is included. The negative integers are -3, -2 and -1: three in total; zero is not negative.",
         "highlight": [
          "-\\frac{13}{4}<x<4",
          "3"
@@ -1102,39 +1345,57 @@ window.LEARN_TOPIC_EN06 = {
       "steps": [
        {
         "title": {
-         "zh": "第 1 步 · 逐步推算",
-         "en": "Step 1 · Work through the calculation"
+         "zh": "第 1 步 · (a) 清除正分母五",
+         "en": "Step 1 · (a) Clear the positive denominator 5"
         },
-        "math": "3x-8\\le10(x+2)\n\\Rightarrow3x-8\\le10x+20",
-        "zh": "兩邊同乘正數五，右邊整個括號都要乘十。",
-        "en": "Multiply by positive 5; distribute the resulting factor 10 over the bracket."
+        "math": "3x-8\\le10(x+2)",
+        "zh": "兩邊同乘正數五，不等號不變；右邊二乘五變成十，再乘整個括號。",
+        "en": "Multiply by positive 5 without changing the sign. On the right, 5 times 2 becomes 10 multiplying the whole bracket."
        },
        {
         "title": {
-         "zh": "第 2 步 · 逐步推算",
-         "en": "Step 2 · Work through the calculation"
+         "zh": "第 2 步 · (a) 展開並移項",
+         "en": "Step 2 · (a) Expand and collect terms"
         },
-        "math": "-7x\\le28\n\\Rightarrow x\\ge-4",
-        "zh": "集中同類項後除以負七，小於或等於反轉為大於或等於。",
-        "en": "Collect terms and divide by negative 7, reversing the inequality sign."
+        "math": "3x-8\\le10x+20\n\\Rightarrow3x-10x\\le20+8\n\\Rightarrow-7x\\le28",
+        "zh": "先展開右邊括號，再把未知數留左邊，常數留右邊。",
+        "en": "Expand the right-hand bracket, then collect variable terms on the left and constants on the right."
        },
        {
         "title": {
-         "zh": "第 3 步 · 逐步推算",
-         "en": "Step 3 · Work through the calculation"
+         "zh": "第 3 步 · (a) 除以負七並反號",
+         "en": "Step 3 · (a) Divide by negative 7 and reverse the sign"
         },
-        "math": "4x-8<0\n\\Rightarrow x<2\n\\Rightarrow-4\\le x<2",
-        "zh": "另一條不等式解得小於二，再和第一問的解集取交集。",
-        "en": "Solve the other inequality for x less than 2 and intersect it with part (a)."
+        "math": "x\\ge-4",
+        "zh": "係數是負七，所以除法使小於或等於反轉為大於或等於；端點負四包括。",
+        "en": "Dividing by negative 7 reverses less-than-or-equal to greater-than-or-equal. Include the endpoint -4."
        },
        {
         "title": {
-         "zh": "第 4 步 · 逐步推算",
-         "en": "Step 4 · Work through the calculation"
+         "zh": "第 4 步 · (b) 解新增的不等式",
+         "en": "Step 4 · (b) Solve the additional inequality"
+        },
+        "math": "4x-8<0\n\\Rightarrow4x<8\n\\Rightarrow x<2",
+        "zh": "第二問另外要求四倍未知數減八小於零，先加八再除以正數四。",
+        "en": "Part (b) also requires 4x-8<0. Add 8, then divide by positive 4."
+       },
+       {
+        "title": {
+         "zh": "第 5 步 · (b) 合併兩個條件",
+         "en": "Step 5 · (b) Combine both conditions"
+        },
+        "math": "-4\\le x<2",
+        "zh": "同時符合第一問及新增條件，要取交集：下界負四包括，上界二不包括。",
+        "en": "Intersect the answer to part (a) with the new condition: include the lower bound -4 and exclude the upper bound 2."
+       },
+       {
+        "title": {
+         "zh": "第 6 步 · (b) 列出所有整數並計數",
+         "en": "Step 6 · (b) List all integers and count them"
         },
         "math": "\\{-4,-3,-2,-1,0,1\\}\n\\Rightarrow6\\text{ integers}",
-        "zh": "由負四到一逐一列出；本題問整數，所以零和負數都要包括。",
-        "en": "List the integers from -4 to 1. The question asks for integers, so include zero and negatives.",
+        "zh": "本題問整數，沒有加「負」或「正」，所以零和所有符合條件的正負整數都要計。",
+        "en": "The question asks for integers without restricting their sign, so include zero and every allowed positive or negative integer.",
         "highlight": [
          "x\\ge-4",
          "6"

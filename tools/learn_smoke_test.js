@@ -187,20 +187,28 @@ for (const t of LESSONS.topics) {
   }
 }
 
-/* ── 3c. 分頁列要有「永遠可見」的滑動條 ──────────────────────────────────
-   老師要求：分頁列一定要見到滑動條，否則學生不知道右邊還有頁。
-   系統捲軸在 Windows 11 是 overlay、會自動隱藏（學生實測「乜都見唔到」），
-   所以改為自訂滑動條 .nav-slider：分頁列關掉系統捲軸，由 app.js 畫一條
-   長度＝可見比例、位置＝捲動位置的 bar，可拖可點。 */
+/* Page slider covers all logical pages, even when the buttons fit or collapse. */
 const cssNav = fs.readFileSync(path.join(root, "assets", "style.css"), "utf8");
 ok(/\.pagenav \{[\s\S]{0,420}?overflow-x: auto/.test(cssNav) &&
    /\.pagenav \{[\s\S]{0,420}?min-width: 0/.test(cssNav),
    "分頁列可橫向捲動，且闊度受父容器限制（min-width: 0）—— 否則整個分頁列會被切走");
-ok(/\.nav-slider \{[\s\S]{0,260}?height: 10px/.test(cssNav) &&
-   /\.nav-slider \.thumb \{[\s\S]{0,200}?background/.test(cssNav),
-   "分頁列有自訂滑動條（.nav-slider ＋ .thumb）");
-ok(/\.nav-slider\.on \{ display: block; \}/.test(cssNav),
-   "滑動條只在頁數溢出時顯示（未溢出不多餘一條 bar）");
+const sliderView = boot("topic.html", "?t=en06&p=10&nav=slider");
+const pageSlider = sliderView.$("#page-slider");
+ok(pageSlider.type === "range" && pageSlider.max === "14" && pageSlider.value === "10",
+   "revision slider covers all 15 pages, including collapsed questions");
+ok(sliderView.doc.activeElement === pageSlider && pageSlider.labels.length === 1,
+   "slider restores keyboard focus after navigation and has a visible label");
+pageSlider.value = "14";
+pageSlider.dispatchEvent(new sliderView.dom.window.Event("input"));
+ok(/15 \/ 15.*REV1-Q14/.test(sliderView.$(".nav-slider-value").textContent) &&
+   /15.*15.*REV1-Q14/.test(pageSlider.getAttribute("aria-valuetext")) &&
+   !sliderView.ctx.window.__LEARN_LAST_NAV,
+   "dragging previews the target without navigating before release");
+pageSlider.dispatchEvent(new sliderView.dom.window.Event("change"));
+ok(sliderView.ctx.window.__LEARN_LAST_NAV === "topic.html?t=en06&p=14&nav=slider",
+   "releasing the slider jumps directly to the selected question");
+ok(/\.nav-slider \{[^}]*display: grid/.test(cssNav) && !/\.nav-slider\.on/.test(cssNav),
+   "the slider remains visible without relying on overflow");
 
 /* ── 3b. 長公式要分幾行顯示（不是橫向滾動）──────────────────────────── */
 console.log("\n— 長公式斷行 —");
@@ -361,6 +369,9 @@ for (const [tid, count] of [["en06", 14], ["en07", 14], ["en08", 12]]) {
      tid + " includes all " + count + " original revision questions");
   ok(qs.every((q) => q.marks == null && markSum(q) === 0),
      tid + " does not invent marks absent from the source");
+  ok(qs.every((q) => SOLS[q.id].solution.steps.length >= 4 &&
+     !SOLS[q.id].solution.steps.some((s) => /Work through the calculation/.test(s.title.en))),
+     tid + " explains each solution in at least four descriptively titled steps");
   for (let i = 0; i < count; i++) {
     const q = qs[i];
     const view = boot("topic.html", "?t=" + tid + "&p=" + (i + 1));
@@ -688,6 +699,15 @@ console.log("\n— 版本戳（cache stamp）—");
   ok(!/new Date\(\)\.toISOString\(\)\.slice\(0, 13\)/.test(txt),
      p + " 不再用小時制快取戳（同一小時內再部署會取到舊檔）");
 });
+const releaseVersion = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8")).version;
+const buildVersion = /window\.__V = "([0-9a-f]{8})"/.exec(fs.readFileSync(path.join(root, "topic.html"), "utf8"))[1];
+for (const name of ["index.html", "topic.html", "wrong.html", "start.html", "quadratic-inequalities.html"]) {
+  const markup = fs.readFileSync(path.join(root, name), "utf8");
+  const footer = new JSDOM(markup).window.document.querySelector("footer.site-footer");
+  ok(footer && footer.querySelector("[data-site-version]").textContent === releaseVersion &&
+     footer.querySelector("[data-build-version]").textContent === buildVersion,
+     name + " displays the release number and matching build version in its footer");
+}
 
 /* 剪貼簿是 Promise，最後等一個 microtask 才驗狀態提示，然後才總結 */
 setTimeout(() => {

@@ -587,78 +587,60 @@
         } catch (e) {}
       }
 
-      syncNavSlider();                 // 分頁列畫完 → 更新滑動條（只有溢出時才顯示）
-      if (typeof window.requestAnimationFrame === "function") {
-        window.requestAnimationFrame(syncNavSlider);   // 字體載入後寬度可能再變
-      }
+      renderPageSlider(pages, cur, id);
 
       updateWrongBadge();
     });
   }
 
-  /* ── 分頁列的滑動條 ────────────────────────────────────────────────────
-     為什麼要自己做：Windows 11 的系統捲軸是 overlay，平時完全隱藏，學生見不到
-     「右邊還有頁」。所以 .pagenav 關掉系統捲軸，這裡畫一條永遠可見的滑動條：
-     長度＝可見比例、位置＝捲動位置；可以拖動，也可以點軌道直接跳。
-     分頁列每次重畫（換頁／換語言）都叫一次 syncNavSlider()。 */
-  function navSliderBar() {
+  /* Always navigate the complete page list, even when the buttons are collapsed.
+     Native range controls support touch, dragging, arrows, Home and End. */
+  function renderPageSlider(pages, cur, tid) {
     var nav = qs("#pagenav");
-    if (!nav || !nav.parentNode) return null;
+    if (!nav || !nav.parentNode) return;
     var bar = qs("#nav-slider");
-    if (bar) return bar;
-    bar = el("div", "nav-slider");
-    bar.id = "nav-slider";
-    bar.appendChild(el("div", "thumb"));
-    if (nav.nextSibling) nav.parentNode.insertBefore(bar, nav.nextSibling);
-    else nav.parentNode.appendChild(bar);
-
-    bar.addEventListener("pointerdown", function (e) {
-      var thumb = bar.firstChild;
-      var maxScroll = nav.scrollWidth - nav.clientWidth;
-      if (maxScroll <= 1) return;
-      var rect = bar.getBoundingClientRect();
-      var tw = thumb.offsetWidth || 40;
-      var startX = e.clientX;
-      var startLeft = nav.scrollLeft;
-      if (e.target !== thumb) {                       // 點在軌道上：直接跳到那個位置
-        var span0 = Math.max(1, rect.width - tw);
-        nav.scrollLeft = ((e.clientX - rect.left - tw / 2) / span0) * maxScroll;
-        startLeft = nav.scrollLeft;
-      }
-      try { bar.setPointerCapture(e.pointerId); } catch (err) {}
-      function move(ev) {
-        var span = Math.max(1, (bar.getBoundingClientRect().width || 1) - tw);
-        nav.scrollLeft = startLeft + ((ev.clientX - startX) * maxScroll / span);
-      }
-      function up() {
-        bar.removeEventListener("pointermove", move);
-        bar.removeEventListener("pointerup", up);
-        bar.removeEventListener("pointercancel", up);
-        syncNavSlider();
-      }
-      bar.addEventListener("pointermove", move);
-      bar.addEventListener("pointerup", up);
-      bar.addEventListener("pointercancel", up);
-      e.preventDefault();
-    });
-    nav.addEventListener("scroll", syncNavSlider, { passive: true });
-    window.addEventListener("resize", syncNavSlider);
-    return bar;
-  }
-
-  function syncNavSlider() {
-    var nav = qs("#pagenav");
-    var bar = nav && navSliderBar();
-    if (!nav || !bar) return;
-    var span = nav.scrollWidth - nav.clientWidth;
-    if (span <= 1) { bar.classList.remove("on"); return; }   // 全部頁數都放得落：不顯示
-    bar.classList.add("on");
-    var thumb = bar.firstChild;
-    var usable = bar.clientWidth || 200;
-    var w = Math.max(36, usable * (nav.clientWidth / nav.scrollWidth));
-    var room = Math.max(0, usable - w);
-    thumb.style.width = w + "px";
-    thumb.style.transform = "translateX(" + ((nav.scrollLeft / span) * room) + "px)";
+    if (!bar) {
+      bar = el("div", "nav-slider");
+      bar.id = "nav-slider";
+      nav.parentNode.insertBefore(bar, nav.nextSibling);
+    }
+    var restoreFocus = bar.contains(document.activeElement) ||
+      new URLSearchParams(location.search).get("nav") === "slider";
+    bar.innerHTML = "";
+    var label = el("label", "nav-slider-label");
+    label.htmlFor = "page-slider";
+    label.appendChild(biSpan({ zh: "滑動跳頁", en: "Slide to a page" }));
+    var output = el("output", "nav-slider-value");
+    output.htmlFor = "page-slider";
+    var input = el("input", "page-slider");
+    input.type = "range";
+    input.id = "page-slider";
+    input.min = "0";
+    input.max = String(Math.max(0, pages.length - 1));
+    input.step = "1";
+    input.value = String(cur);
+    input.disabled = pages.length < 2;
+    function preview() {
+      var i = Number(input.value);
+      var p = pages[i];
+      var name = p && p.q ? p.q.code : T({ zh: "學習", en: "Learn" });
+      if (p && p.kind === "mc") name = T({ zh: "練習", en: "Practice" });
+      output.value = (i + 1) + " / " + pages.length + " · " + name;
+      input.setAttribute("aria-valuetext", T({
+        zh: "第 " + (i + 1) + " 頁，共 " + pages.length + " 頁，" + name,
+        en: "Page " + (i + 1) + " of " + pages.length + ", " + name
+      }));
+    }
+    input.oninput = preview;
+    input.onchange = function () {
+      var i = Number(input.value);
+      if (i !== cur) go("topic.html?t=" + encodeURIComponent(tid) + "&p=" + i + "&nav=slider");
+    };
+    bar.appendChild(label);
+    bar.appendChild(output);
+    bar.appendChild(input);
+    preview();
+    if (restoreFocus) input.focus({ preventScroll: true });
   }
 
   /* 分頁列的「第 i 頁」按鈕。
