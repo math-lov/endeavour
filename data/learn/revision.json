@@ -501,9 +501,10 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -625,7 +626,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -636,7 +637,8 @@
            "hiLabel": "3"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -778,7 +780,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": 5,
@@ -789,7 +791,8 @@
            "hiLabel": null
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -926,7 +929,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -937,7 +940,8 @@
            "hiLabel": "-2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -975,7 +979,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -986,7 +990,8 @@
            "hiLabel": "-2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1124,7 +1129,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -1135,7 +1140,8 @@
            "hiLabel": "-4"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1173,7 +1179,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -1184,7 +1190,8 @@
            "hiLabel": "-4"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1198,7 +1205,7 @@
    "answers": [
     {
      "part": "(a)",
-     "math": "x\\in\\mathbb{R}"
+     "math": "\\text{All real numbers}"
     },
     {
      "part": "(b)",
@@ -1316,7 +1323,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -1327,7 +1334,8 @@
            "hiLabel": null
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1365,7 +1373,7 @@
          "colour": "given"
         },
         {
-         "label": "∪",
+         "label": "Ans",
          "intervals": [
           {
            "lo": null,
@@ -1376,7 +1384,8 @@
            "hiLabel": null
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1485,7 +1494,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -3,
@@ -1496,7 +1505,8 @@
            "hiLabel": "2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1534,7 +1544,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -3,
@@ -1545,7 +1555,8 @@
            "hiLabel": "2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1583,7 +1594,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -3,
@@ -1594,7 +1605,8 @@
            "hiLabel": "2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1731,7 +1743,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -3.25,
@@ -1742,7 +1754,8 @@
            "hiLabel": "4"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1780,7 +1793,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -3.25,
@@ -1791,7 +1804,8 @@
            "hiLabel": "4"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1929,7 +1943,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -4,
@@ -1940,7 +1954,8 @@
            "hiLabel": "2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },
@@ -1978,7 +1993,7 @@
          "colour": "given"
         },
         {
-         "label": "∩",
+         "label": "Ans",
          "intervals": [
           {
            "lo": -4,
@@ -1989,7 +2004,8 @@
            "hiLabel": "2"
           }
          ],
-         "colour": "claim"
+         "colour": "claim",
+         "combined": true
         }
        ]
       },

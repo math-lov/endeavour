@@ -364,6 +364,7 @@ ok(LESSONS.topics.every((t) => (t.cmdHints || []).length >= 4 && (t.cmdHints || 
    "every topic keeps 4–6 command words");
 
 /* Revision worksheet: preserve all source questions and the ungraded format. */
+const setNotation = /\\(?:cap\b|cup\b|varnothing\b|emptyset\b|mathbb\b|infty\b|in\b)|[∩∪∅∞ℝ∈]/;
 for (const [tid, count] of [["en06", 14], ["en07", 14], ["en08", 12]]) {
   const qs = BANK.filter((q) => q.topic === tid);
   const topic = LESSONS.topics.find((t) => t.id === tid);
@@ -414,8 +415,13 @@ for (const [tid, count] of [["en06", 14], ["en07", 14], ["en08", 12]]) {
     }
     if (tid === "en06") {
       const anim = view.ctx.window.LEARN_TOPIC_EN06.lessons[0].long[i].revision.inequalityAnim;
+      let plainNotation = !setNotation.test(JSON.stringify({solution:SOLS[q.id].solution,revision}));
       ok(!!view.$(".iq-player") && view.$(".iq-player").dataset.step === "0", q.code + " has the sister site's inequality player");
-      anim.steps.forEach(() => view.$(".cg-next").click());
+      anim.steps.forEach(() => {
+        view.$(".cg-next").click();
+        plainNotation = plainNotation && !setNotation.test(view.$(".iq-player").textContent);
+      });
+      ok(plainNotation, q.code + " uses inequalities and words in every answer, worked step and diagram frame");
       const endpointCount = anim.steps.at(-1).view.lanes.reduce((n,l) => n+l.intervals.reduce((n,v) => n+(v.lo != null)+(v.hi != null),0),0);
       ok(view.$(".iq-player").dataset.step === String(anim.steps.length) &&
          view.$$(".iq-endpoint").length === endpointCount && view.$$(".katex-error").length === 0,
@@ -515,6 +521,16 @@ function bootQuiz() {
 }
 
 const tQuiz = bootQuiz();
+ok(!setNotation.test(fs.readFileSync(path.join(root,"quadratic-inequalities.html"),"utf8")),
+   "quadratic explorer source uses comparison signs and words for all ranges and answers");
+for (const [a,b,c] of [[1,-3,2],[1,-2,1],[1,0,1],[-1,3,-2],[-1,2,-1],[-1,0,-1]]) {
+  for (const op of ["gt","gte","lt","lte"]) {
+    tQuiz.run(`state.a=${a};state.b=${b};state.c=${c};state.op=${JSON.stringify(op)};updateAll();`);
+    const content = ["#summaryInequality","#solutionTypeBadge","#step4Content","#step5Content"]
+      .map(s => tQuiz.$(s).textContent).join(" ");
+    ok(!setNotation.test(content), `quadratic explorer ${a},${b},${c},${op} renders inequality notation for each solution type`);
+  }
+}
 ok(!!tQuiz.$("#quizQuestionMath") && !!tQuiz.$("#quizValX1") && !!tQuiz.$("#quizValX2"),
    "the explorer page boots with a question and two answer boxes");
 ok(/3 sig\. figs\./.test(tQuiz.$("#quizRootsInputContainer").textContent),

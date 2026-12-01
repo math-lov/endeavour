@@ -404,12 +404,12 @@
 
               <label class="quiz-option border border-slate-800 bg-slate-900/80 p-3 rounded-xl cursor-pointer hover:border-blue-500 transition flex items-center gap-3">
                 <input type="radio" name="quizPattern" value="all_real" class="accent-blue-500">
-                <span>All Real Numbers ($\mathbb{R}$)</span>
+                <span>All Real Numbers</span>
               </label>
 
               <label class="quiz-option border border-slate-800 bg-slate-900/80 p-3 rounded-xl cursor-pointer hover:border-blue-500 transition flex items-center gap-3">
                 <input type="radio" name="quizPattern" value="empty" class="accent-blue-500">
-                <span>No Solution ($\emptyset$)</span>
+                <span>No Solution</span>
               </label>
             </div>
 
@@ -703,14 +703,14 @@
         if (testLeft && testRoot) {
           solutionType = 'all_real';
           intervals = [{ min: -Infinity, max: Infinity }];
-          inequalityStr = `\\text{All real numbers } (x \\in \\mathbb{R})`;
+          inequalityStr = `\\text{All real numbers}`;
         } else if (testLeft && !testRoot) {
           solutionType = 'all_except';
           intervals = [
             { min: -Infinity, max: r0 },
             { min: r0, max: Infinity }
           ];
-          inequalityStr = `x \\neq ${formatNum(r0)}`;
+          inequalityStr = `x < ${formatNum(r0)} \\quad \\text{or} \\quad x > ${formatNum(r0)}`;
         } else if (!testLeft && testRoot) {
           solutionType = 'single_point';
           intervals = [{ min: r0, max: r0 }];
@@ -718,7 +718,7 @@
         } else {
           solutionType = 'empty';
           intervals = [];
-          inequalityStr = `\\text{No solution } (\\emptyset)`;
+          inequalityStr = `\\text{No solution}`;
         }
       } else {
         // Delta < 0
@@ -726,11 +726,11 @@
         if (testPoint) {
           solutionType = 'all_real';
           intervals = [{ min: -Infinity, max: Infinity }];
-          inequalityStr = `\\text{All real numbers } (x \\in \\mathbb{R})`;
+          inequalityStr = `\\text{All real numbers}`;
         } else {
           solutionType = 'empty';
           intervals = [];
-          inequalityStr = `\\text{No solution } (\\emptyset)`;
+          inequalityStr = `\\text{No solution}`;
         }
       }
 
@@ -782,7 +782,7 @@
       const { a, b, c, op, delta, vertexX, vertexY, roots, testX } = sol;
 
       // Step 1: Form & Coefficients
-      const direction = a > 0 ? "Opens UPWARD (\\(\\cup\\))" : "Opens DOWNWARD (\\(\\cap\\))";
+      const direction = a > 0 ? "Opens UPWARD" : "Opens DOWNWARD";
       const vertType = a > 0 ? "Minimum" : "Maximum";
       document.getElementById('step1Content').innerHTML = `
         <p><strong>Form:</strong> $ax^2+bx+c$</p>
@@ -821,26 +821,26 @@
       document.getElementById('step3Content').innerHTML = step3HTML;
 
       // Step 4: Interval Testing
-      let step4HTML = '<table class="w-full text-left text-[11px] border-collapse mt-1"><thead><tr class="border-b border-slate-700 text-slate-400"><th>Interval</th><th>Test $x$</th><th>Pass?</th></tr></thead><tbody>';
+      let step4HTML = '<table class="w-full text-left text-[11px] border-collapse mt-1"><thead><tr class="border-b border-slate-700 text-slate-400"><th>Range of $x$</th><th>Test $x$</th><th>Pass?</th></tr></thead><tbody>';
       
       let testIntervals = [];
       if (delta > 1e-7) {
         const [r1, r2] = roots;
         testIntervals = [
-          { name: `$(-\\infty, ${formatNum(r1)})$`, pt: r1 - 1 },
-          { name: `$(${formatNum(r1)}, ${formatNum(r2)})$`, pt: (r1 + r2) / 2 },
-          { name: `$(${formatNum(r2)}, \\infty)$`, pt: r2 + 1 }
+          { name: `$x < ${formatNum(r1)}$`, pt: r1 - 1 },
+          { name: `$${formatNum(r1)} < x < ${formatNum(r2)}$`, pt: (r1 + r2) / 2 },
+          { name: `$x > ${formatNum(r2)}$`, pt: r2 + 1 }
         ];
       } else if (Math.abs(delta) <= 1e-7) {
         const r0 = roots[0];
         testIntervals = [
-          { name: `$(-\\infty, ${formatNum(r0)})$`, pt: r0 - 1 },
-          { name: `$\\{${formatNum(r0)}\\}$`, pt: r0 },
-          { name: `$(${formatNum(r0)}, \\infty)$`, pt: r0 + 1 }
+          { name: `$x < ${formatNum(r0)}$`, pt: r0 - 1 },
+          { name: `$x = ${formatNum(r0)}$`, pt: r0 },
+          { name: `$x > ${formatNum(r0)}$`, pt: r0 + 1 }
         ];
       } else {
         testIntervals = [
-          { name: `$(-\\infty, \\infty)$`, pt: 0 }
+          { name: `All real numbers`, pt: 0 }
         ];
       }
 
@@ -858,7 +858,7 @@
 
       // Step 5: Final Solution
       document.getElementById('step5Content').innerHTML = `
-        <p class="text-slate-400">Combining valid intervals:</p>
+        <p class="text-slate-400">Combine the valid ranges:</p>
         <p class="font-mono text-emerald-300 font-bold my-2 text-sm">$$${sol.inequalityStr}$$</p>
       `;
     }
@@ -1365,8 +1365,8 @@
       switch (type) {
         case 'interval_union': return '2 Outer Rays';
         case 'interval_single': return '1 Bounded Interval';
-        case 'all_real': return 'All Real Numbers (ℝ)';
-        case 'empty': return 'No Real Solution (∅)';
+        case 'all_real': return 'All Real Numbers';
+        case 'empty': return 'No Real Solution';
         case 'single_point': return '1 Point Solution';
         case 'all_except': return 'All Numbers Except Point';
         default: return 'Solution Set';
@@ -1379,6 +1379,6 @@
       return (Math.round(num * 100) / 100).toString();
     }
   </script>
-<footer class="site-footer">Endeavour · <span class="l-zh">版本 </span><span class="l-en">Version </span><span data-site-version>1.2.0</span> · <code data-build-version>39b6df58</code></footer>
+<footer class="site-footer">Endeavour · <span class="l-zh">版本 </span><span class="l-en">Version </span><span data-site-version>1.2.1</span> · <code data-build-version>745a5a7b</code></footer>
 </body>
 </html>

@@ -572,7 +572,7 @@
     // 2) Compound lanes -> combined intersection/union lane
     if (lanes.length >= 2) {
       var lastRow = lanes[lanes.length - 1];
-      var isCombined = lastRow.label === '∩' || lastRow.label === '∪' ||
+      var isCombined = lastRow.combined ||
         (lastRow.colour === 'claim' && lanes.slice(0, -1).every(function (r) { return r.colour === 'given'; }));
       if (isCombined) {
         var topY = offset + 38;
@@ -625,7 +625,10 @@
 
       var labels = [];
       if (!(row.intervals || []).length) {
-        text(216, y - 14, '∅', colour, 22, 'middle', 'iq-empty-set' + (isNew ? ' iq-anim-pop' : ''));
+        var empty = text(216, y - 14, '', colour, 16, 'middle', 'iq-no-solution' + (isNew ? ' iq-anim-pop' : ''));
+        empty.appendChild(svg('tspan', { class: 'l-zh' }, '無解'));
+        empty.appendChild(svg('tspan', { class: 'iq-bi-sep' }, ' · '));
+        empty.appendChild(svg('tspan', { class: 'l-en' }, 'No solution'));
       }
 
       (row.intervals || []).forEach(function (interval) {

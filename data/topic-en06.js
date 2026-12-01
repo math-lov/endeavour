@@ -1210,9 +1210,10 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -1220,7 +1221,8 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "同一個數不可能既大於六又小於負二，兩個範圍沒有共同部分，所以無解。",
          "en": "No number can be both greater than 6 and less than -2. The ranges have no common part, so there is no solution.",
          "mathLines": [
-          "(6,\\infty)\\cap(-\\infty,-2)=\\varnothing",
+          "x>6\\quad\\text{and}\\quad x<-2",
+          "\\Rightarrow\\text{No solution}",
           "\\text{No solution}"
          ]
         }
@@ -1261,7 +1263,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 4 步 · and 表示兩條同時成立",
          "en": "Step 4 · And means both must hold"
         },
-        "math": "(6,\\infty)\\cap(-\\infty,-2)=\\varnothing",
+        "math": "x>6\\quad\\text{and}\\quad x<-2\n\\Rightarrow\\text{No solution}",
         "zh": "同一個數不可能既大於六又小於負二，兩個範圍沒有共同部分，所以無解。",
         "en": "No number can be both greater than 6 and less than -2. The ranges have no common part, so there is no solution.",
         "highlight": [
@@ -1433,7 +1435,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -1444,7 +1446,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "3"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -1452,7 +1455,8 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "小於或等於負二的數本身都小於三，所以第二個範圍已包含在第一個範圍之中。聯集保留較大的範圍。",
          "en": "Every value at most -2 is already less than 3. The second range is contained in the first, so their union is x<3.",
          "mathLines": [
-          "(-\\infty,3)\\cup(-\\infty,-2]=(-\\infty,3)",
+          "x<3\\quad\\text{or}\\quad x\\le-2",
+          "\\Rightarrow x<3",
           "x<3"
          ]
         }
@@ -1493,7 +1497,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 4 步 · or 表示符合任何一條",
          "en": "Step 4 · Or means either condition suffices"
         },
-        "math": "(-\\infty,3)\\cup(-\\infty,-2]=(-\\infty,3)",
+        "math": "x<3\\quad\\text{or}\\quad x\\le-2\n\\Rightarrow x<3",
         "zh": "小於或等於負二的數本身都小於三，所以第二個範圍已包含在第一個範圍之中。聯集保留較大的範圍。",
         "en": "Every value at most -2 is already less than 3. The second range is contained in the first, so their union is x<3.",
         "highlight": [
@@ -1691,7 +1695,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": 5,
@@ -1702,7 +1706,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": null
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -1710,7 +1715,8 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "必須同時大於五和大於負二；大於五的限制較嚴格，而且已保證大於負二。",
          "en": "The value must exceed both 5 and -2. The stricter condition x>5 already guarantees x>-2.",
          "mathLines": [
-          "(5,\\infty)\\cap(-2,\\infty)=(5,\\infty)",
+          "x>5\\quad\\text{and}\\quad x>-2",
+          "\\Rightarrow x>5",
           "x>5"
          ]
         }
@@ -1760,7 +1766,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 5 步 · and 取共同部分",
          "en": "Step 5 · And takes the common part"
         },
-        "math": "(5,\\infty)\\cap(-2,\\infty)=(5,\\infty)",
+        "math": "x>5\\quad\\text{and}\\quad x>-2\n\\Rightarrow x>5",
         "zh": "必須同時大於五和大於負二；大於五的限制較嚴格，而且已保證大於負二。",
         "en": "The value must exceed both 5 and -2. The stricter condition x>5 already guarantees x>-2.",
         "highlight": [
@@ -1961,7 +1967,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -1972,7 +1978,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "-2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2016,7 +2023,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -2027,7 +2034,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "-2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2299,7 +2307,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -2310,7 +2318,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "-4"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2354,7 +2363,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -2365,7 +2374,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "-4"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2490,7 +2500,7 @@ window.LEARN_TOPIC_EN06 = {
       "answers": [
        {
         "part": "(a)",
-        "math": "x\\in\\mathbb{R}"
+        "math": "\\text{All real numbers}"
        },
        {
         "part": "(b)",
@@ -2625,7 +2635,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -2636,7 +2646,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": null
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2644,7 +2655,8 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "兩段中間沒有缺口，而且重疊，所以任何實數都至少符合一條，解集是所有實數。",
          "en": "The ranges overlap with no gap. Every real number satisfies at least one condition, so the solution is all real numbers.",
          "mathLines": [
-          "(-\\infty,10)\\cup[-2,\\infty)=\\mathbb{R}"
+          "x<10\\quad\\text{or}\\quad x\\ge-2",
+          "\\Rightarrow\\text{All real numbers}"
          ]
         },
         {
@@ -2679,7 +2691,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∪",
+            "label": "Ans",
             "intervals": [
              {
               "lo": null,
@@ -2690,7 +2702,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": null
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2701,7 +2714,7 @@ window.LEARN_TOPIC_EN06 = {
          "mathLines": [
           "1,2,3,\\ldots",
           "\\text{Least positive integer}=1",
-          "x\\in\\mathbb{R}",
+          "\\text{All real numbers}",
           "1"
          ]
         }
@@ -2742,7 +2755,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 4 步 · (a) 聯集覆蓋所有實數",
          "en": "Step 4 · (a) The union covers all real numbers"
         },
-        "math": "(-\\infty,10)\\cup[-2,\\infty)=\\mathbb{R}",
+        "math": "x<10\\quad\\text{or}\\quad x\\ge-2\n\\Rightarrow\\text{All real numbers}",
         "zh": "兩段中間沒有缺口，而且重疊，所以任何實數都至少符合一條，解集是所有實數。",
         "en": "The ranges overlap with no gap. Every real number satisfies at least one condition, so the solution is all real numbers."
        },
@@ -2755,7 +2768,7 @@ window.LEARN_TOPIC_EN06 = {
         "zh": "解集是所有實數，但題目特別要正整數。正整數從一開始，零不屬於正整數。",
         "en": "Although all real values are allowed, the question asks for a positive integer. Positive integers begin at 1; zero is not positive.",
         "highlight": [
-         "x\\in\\mathbb{R}",
+         "\\text{All real numbers}",
          "1"
         ]
        }
@@ -2923,7 +2936,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -3,
@@ -2934,7 +2947,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2979,7 +2993,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -3,
@@ -2990,7 +3004,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -2998,7 +3013,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "負三因嚴格下界被排除，負二和負一符合；零和正數都不是負整數。",
          "en": "The strict bound excludes -3. Only -2 and -1 are negative integers in the range; zero and positive values do not count.",
          "mathLines": [
-          "\\{-2,-1\\}"
+          "\\text{Negative integers: }-2,-1"
          ]
         },
         {
@@ -3033,7 +3048,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -3,
@@ -3044,7 +3059,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -3113,7 +3129,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 6 步 · (b) 只列出負整數",
          "en": "Step 6 · (b) List only the negative integers"
         },
-        "math": "\\{-2,-1\\}",
+        "math": "\\text{Negative integers: }-2,-1",
         "zh": "負三因嚴格下界被排除，負二和負一符合；零和正數都不是負整數。",
         "en": "The strict bound excludes -3. Only -2 and -1 are negative integers in the range; zero and positive values do not count."
        },
@@ -3323,7 +3339,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -3.25,
@@ -3334,7 +3350,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "4"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -3377,7 +3394,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -3.25,
@@ -3388,7 +3405,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "4"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -3398,7 +3416,7 @@ window.LEARN_TOPIC_EN06 = {
          "en": "Since -3 is greater than -3.25, it is included. The negative integers are -3, -2 and -1: three in total; zero is not negative.",
          "mathLines": [
           "-\\frac{13}{4}=-3.25",
-          "\\{-3,-2,-1\\}\\Rightarrow3\\text{ integers}",
+          "-3,-2,-1\\Rightarrow3\\text{ integers}",
           "-\\frac{13}{4}<x<4",
           "3"
          ]
@@ -3458,7 +3476,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 6 步 · (b) 列出並計算負整數",
          "en": "Step 6 · (b) List and count the negative integers"
         },
-        "math": "-\\frac{13}{4}=-3.25\n\\{-3,-2,-1\\}\\Rightarrow3\\text{ integers}",
+        "math": "-\\frac{13}{4}=-3.25\n-3,-2,-1\\Rightarrow3\\text{ integers}",
         "zh": "負三大於負三點二五，因此包括在內。負三、負二、負一共三個，零不是負數。",
         "en": "Since -3 is greater than -3.25, it is included. The negative integers are -3, -2 and -1: three in total; zero is not negative.",
         "highlight": [
@@ -3662,7 +3680,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -4,
@@ -3673,7 +3691,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -3716,7 +3735,7 @@ window.LEARN_TOPIC_EN06 = {
             "colour": "given"
            },
            {
-            "label": "∩",
+            "label": "Ans",
             "intervals": [
              {
               "lo": -4,
@@ -3727,7 +3746,8 @@ window.LEARN_TOPIC_EN06 = {
               "hiLabel": "2"
              }
             ],
-            "colour": "claim"
+            "colour": "claim",
+            "combined": true
            }
           ]
          },
@@ -3736,7 +3756,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "本題問整數，沒有加「負」或「正」，所以零和所有符合條件的正負整數都要計。",
          "en": "The question asks for integers without restricting their sign, so include zero and every allowed positive or negative integer.",
          "mathLines": [
-          "\\{-4,-3,-2,-1,0,1\\}",
+          "-4,-3,-2,-1,0,1",
           "\\Rightarrow6\\text{ integers}",
           "x\\ge-4",
           "6"
@@ -3797,7 +3817,7 @@ window.LEARN_TOPIC_EN06 = {
          "zh": "第 6 步 · (b) 列出所有整數並計數",
          "en": "Step 6 · (b) List all integers and count them"
         },
-        "math": "\\{-4,-3,-2,-1,0,1\\}\n\\Rightarrow6\\text{ integers}",
+        "math": "-4,-3,-2,-1,0,1\n\\Rightarrow6\\text{ integers}",
         "zh": "本題問整數，沒有加「負」或「正」，所以零和所有符合條件的正負整數都要計。",
         "en": "The question asks for integers without restricting their sign, so include zero and every allowed positive or negative integer.",
         "highlight": [
