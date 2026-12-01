@@ -461,16 +461,7 @@
       var nav = qs("#pagenav");
       var lessons = topic.lessons || [];
       var multiLesson = lessons.length > 1;
-      /* 分頁列摺疊（老師要求）：同一節只顯示「現時題 ±2 格」，其餘收成一個「…」。
-         否則 30+ 題的課題會出現一條長到看不完的分頁列。按「…」可以直接跳去第一條收起的題目。 */
-      var NAV_WINDOW = 2;
-      var curLesson = pages[cur] ? pages[cur].lesson : null;
-      var hiddenGroups = {};       // lesson 序號 → { first, n, codes, btn }
-      function navHidden(p, i) {
-        if (p.kind !== "long") return false;              // 學習頁與練習頁照樣顯示
-        if (p.lesson !== curLesson) return true;          // 其他節：題目全部收起
-        return Math.abs(i - cur) > NAV_WINDOW;            // 本節：只留現時題 ±2
-      }
+      // Match s5a-maths: keep every page button in one horizontal scroll row.
       /* 長題標籤：淨數字（WS1B-Q1 → 1）。若同一節的數字有重複（例如 WS1-EX1 與 WS1-S1 都是 1），
          該節就改用「第幾題」1、2、3…；MC 頁在「同一課題也有長題」時才加 P 前綴，避免撞號。*/
       var hasLong = pages.some(function (x) { return x.kind === "long"; });
@@ -502,19 +493,6 @@
           sep.title = (p.lesson.title && p.lesson.title.zh) || "";
           nav.appendChild(sep);
         }
-        if (navHidden(p, i)) {
-          var key = String(lessons.indexOf(p.lesson));
-          var g = hiddenGroups[key] || (hiddenGroups[key] = { first: i, n: 0, codes: [], btn: null });
-          g.n++;
-          g.codes.push((p.q && p.q.code) ? p.q.code : "");
-          if (g.btn) return;                              // 同一節連續收起 → 只出一個「…」
-          var dots = el("button", "pg pg-more", "…");
-          dots.dataset.page = String(i);
-          dots.onclick = function () { gotoPage(id, i); };
-          g.btn = dots;
-          nav.appendChild(dots);
-          return;
-        }
         var b = el("button", "pg" + (i === cur ? " current" : "") + (pageDone(p) ? " done" : ""));
         if (p.kind === "cards") {
           b.appendChild(biSpan({ zh: "學習", en: "Learn" }));
@@ -537,21 +515,12 @@
           b.textContent = (hasLong ? "P" : "") + mcIdx;   // 同課題有長題時加 P，避免與題號撞
           b.title = T({ zh: "練習 第 " + mcIdx + " 頁", en: "Practice page " + mcIdx });
         }
+        b.type = "button";
         b.dataset.page = String(i);
+        if (i === cur) b.setAttribute("aria-current", "page");
         b.onclick = function () { gotoPage(id, i); };
         nav.appendChild(b);
       });
-      // 「…」的提示：講清楚收起了幾多題、由哪一條開始（按一下就可以跳去）
-      Object.keys(hiddenGroups).forEach(function (k) {
-        var g = hiddenGroups[k];
-        if (!g.btn) return;
-        var codes = g.codes.filter(Boolean).join("、");
-        g.btn.title = T({
-          zh: "已收起 " + g.n + " 題" + (codes ? "（" + codes + "）" : "") + "—— 按一下跳去第一題",
-          en: g.n + " questions hidden" + (codes ? " (" + codes + ")" : "") + " — press to jump to the first one"
-        });
-      });
-
       renderPage(pages, cur, id, focusQid);
 
       // 頁數位置與完成度：都顯示在頂部（底部不再有上一頁／下一頁，跳頁一律按頂部分頁列）
@@ -588,67 +557,11 @@
         } catch (e) {}
       }
 
-      renderPageSlider(pages, cur, id);
-
       updateWrongBadge();
     });
   }
 
-  /* Always navigate the complete page list, even when the buttons are collapsed.
-     Native range controls support touch, dragging, arrows, Home and End. */
-  function renderPageSlider(pages, cur, tid) {
-    var nav = qs("#pagenav");
-    if (!nav || !nav.parentNode) return;
-    var bar = qs("#nav-slider");
-    if (!bar) {
-      bar = el("div", "nav-slider");
-      bar.id = "nav-slider";
-      nav.parentNode.insertBefore(bar, nav.nextSibling);
-    }
-    var restoreFocus = bar.contains(document.activeElement) ||
-      new URLSearchParams(location.search).get("nav") === "slider";
-    bar.innerHTML = "";
-    var label = el("label", "nav-slider-label");
-    label.htmlFor = "page-slider";
-    label.appendChild(biSpan({ zh: "滑動跳頁", en: "Slide to a page" }));
-    var output = el("output", "nav-slider-value");
-    output.htmlFor = "page-slider";
-    var input = el("input", "page-slider");
-    input.type = "range";
-    input.id = "page-slider";
-    input.min = "0";
-    input.max = String(Math.max(0, pages.length - 1));
-    input.step = "1";
-    input.value = String(cur);
-    input.disabled = pages.length < 2;
-    function preview() {
-      var i = Number(input.value);
-      var p = pages[i];
-      var name = p && p.q ? p.q.code : T({ zh: "學習", en: "Learn" });
-      if (p && p.kind === "mc") name = T({ zh: "練習", en: "Practice" });
-      output.value = (i + 1) + " / " + pages.length + " · " + name;
-      input.setAttribute("aria-valuetext", T({
-        zh: "第 " + (i + 1) + " 頁，共 " + pages.length + " 頁，" + name,
-        en: "Page " + (i + 1) + " of " + pages.length + ", " + name
-      }));
-    }
-    input.oninput = preview;
-    input.onchange = function () {
-      var i = Number(input.value);
-      if (i !== cur) go("topic.html?t=" + encodeURIComponent(tid) + "&p=" + i + "&nav=slider");
-    };
-    bar.appendChild(label);
-    bar.appendChild(output);
-    bar.appendChild(input);
-    preview();
-    if (restoreFocus) input.focus({ preventScroll: true });
-  }
-
-  /* 分頁列的「第 i 頁」按鈕。
-     注意：中間會夾雜「第 N 節」分隔元素，而且現在會把不需要的題目收成「…」
-     （渲染出來的格數 ≠ 頁數），所以**不可以**用 nav.children[i]，也不可以用
-     .pg 清單的第 i 個 —— 一定要認 dataset.page，否則「✓ 完成」會標錯格，
-     而且「自動捲到現時頁」會失效（學生按完題號後分頁列彈回最左）。 */
+  /* Find the logical page button even when lesson headings precede it. */
   function navPageBtn(i) {
     var cells = qsa("#pagenav .pg");
     for (var k = 0; k < cells.length; k++) {

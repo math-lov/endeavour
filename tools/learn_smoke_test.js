@@ -107,10 +107,11 @@ for (const t of LESSONS.topics) {
   ok((p0.$("#topic-name").textContent || "").trim().length > 0,
      t.id + " renders its topic name (" + p0.$("#topic-name").textContent + ")");
   const navCells = p0.$$("#pagenav .pg").length;
-  ok(navCells >= 1 && navCells <= expectedPages(t),
-     t.id + " 分頁列只渲染需要顯示的格（" + navCells + " / 邏輯上最多 " + expectedPages(t) + "）");
+  ok(navCells === expectedPages(t),
+     t.id + " renders every logical page in the horizontal navigation row");
   ok(!!p0.$("#pagenav .pg.current"), t.id + " 分頁列標出「現時頁」");
-  ok(!!p0.$("#nav-slider"), t.id + " 分頁列有滑動條元素（#nav-slider）");
+  ok(!p0.$("#nav-slider") && !p0.$("#pagenav .pg-more"),
+     t.id + " uses the sister site's full page row without a separate range slider");
   /* 概念卡：一頁全部顯示（不再按「下一張」逐張揭）——卡片數、每張有序號、底部一個完成鈕 */
   const nCards0 = (t.lessons[0].conceptCards || []).length;
   ok(p0.$$(".ccard-head h3").length === nCards0,
@@ -153,15 +154,9 @@ for (const t of LESSONS.topics) {
        t.id + " 長題可以逐題加入弱點升級庫");
     ok(/^1$/.test((((pdemo.$$("#pagenav .pg")[1] || {}).textContent) || "").trim()),
        t.id + " 導覽列用淨數字做標籤（" + ((pdemo.$$("#pagenav .pg")[1] || {}).textContent || "") + "）");
-    ok(!!pdemo.$("#pagenav .pg-more"),
-       t.id + " 同一節其餘題目收成「…」（只顯示現時題 ±2）");
-    /* 「…」按一下要跳到第一條收起的題目（第 1 節 = Q1…Q8，收起 Q4 起） */
-    const dots = pdemo.$("#pagenav .pg-more");
-    ok(!!dots && dots.dataset.page === "4" && /收起/.test(dots.title || ""),
-       "「…」指向第一條收起的題目（第 4 格＝Q4），並說明收起了幾題");
-    /* 摺疊後「現時頁」與「✓ 完成」都要認 dataset.page（不再靠 .pg 清單位置）：
-       由 lessons.json 推算最後一條長題的頁碼（第 0 格＝概念卡頁，之後每條長題一頁），
-       這一頁離現時位置最遠，摺疊後一定不會排在原本的位置 */
+    ok(pdemo.$$("#pagenav .pg").length === expectedPages(t),
+       t.id + " keeps distant questions directly available in the same row");
+    /* Completion and current-page markers must still refer to the last question. */
     const longIds = t.lessons.reduce((a, l) => a.concat(l.longQuestionIds || []), []);
     let lastQPage = 0;
     t.lessons.forEach((l) => {
@@ -174,10 +169,10 @@ for (const t of LESSONS.topics) {
       JSON.stringify({ mc: {}, long: { [lastQid]: true }, cards: {}, weak: {} }), "zh");
     const curCell = dNav.$("#pagenav .pg.current");
     ok(!!curCell && curCell.dataset.page === String(lastQPage),
-       t.id + " 摺疊後「現時頁」仍指對格（dataset.page=" + (curCell && curCell.dataset.page) + "）");
+       t.id + " marks the last question as current");
     const doneCells = dNav.$$("#pagenav .pg.done");
     ok(doneCells.length === 1 && doneCells[0].dataset.page === String(lastQPage),
-       t.id + " 摺疊後「✓ 完成」標在正確的格（" +
+       t.id + " 「✓ 完成」標在正確的格（" +
        doneCells.map((x) => x.dataset.page).join(",") + "）");
     /* 頁底要有「← 上一題」（按「全部顯示」看完示範後才會出現；跳頁本身是 go()，jsdom 不模擬） */
     const pPrev = boot("topic.html", "?t=" + t.id + "&p=5");     // 第 5 格 = 第 1 節的第 5 題
@@ -189,28 +184,23 @@ for (const t of LESSONS.topics) {
   }
 }
 
-/* Page slider covers all logical pages, even when the buttons fit or collapse. */
+/* The scrollbar moves the full page row, matching s5a-maths. */
 const cssNav = fs.readFileSync(path.join(root, "assets", "style.css"), "utf8");
 ok(/\.pagenav \{[\s\S]{0,420}?overflow-x: auto/.test(cssNav) &&
    /\.pagenav \{[\s\S]{0,420}?min-width: 0/.test(cssNav),
    "分頁列可橫向捲動，且闊度受父容器限制（min-width: 0）—— 否則整個分頁列會被切走");
-const sliderView = boot("topic.html", "?t=en06&p=10&nav=slider");
-const pageSlider = sliderView.$("#page-slider");
-ok(pageSlider.type === "range" && pageSlider.max === "14" && pageSlider.value === "10",
-   "revision slider covers all 15 pages, including collapsed questions");
-ok(sliderView.doc.activeElement === pageSlider && pageSlider.labels.length === 1,
-   "slider restores keyboard focus after navigation and has a visible label");
-pageSlider.value = "14";
-pageSlider.dispatchEvent(new sliderView.dom.window.Event("input"));
-ok(/15 \/ 15.*REV1-Q14/.test(sliderView.$(".nav-slider-value").textContent) &&
-   /15.*15.*REV1-Q14/.test(pageSlider.getAttribute("aria-valuetext")) &&
-   !sliderView.ctx.window.__LEARN_LAST_NAV,
-   "dragging previews the target without navigating before release");
-pageSlider.dispatchEvent(new sliderView.dom.window.Event("change"));
-ok(sliderView.ctx.window.__LEARN_LAST_NAV === "topic.html?t=en06&p=14&nav=slider",
-   "releasing the slider jumps directly to the selected question");
-ok(/\.nav-slider \{[^}]*display: grid/.test(cssNav) && !/\.nav-slider\.on/.test(cssNav),
-   "the slider remains visible without relying on overflow");
+const navView = boot("topic.html", "?t=en06&p=10&nav=slider");
+ok(navView.$$("#pagenav .pg").length === 15 && !navView.$('input[type="range"]'),
+   "all 15 revision pages appear directly, including for old slider bookmarks");
+ok(navView.$("#pagenav").tagName === "NAV" &&
+   navView.$('#pagenav [aria-current="page"]').dataset.page === "10",
+   "page navigation has an accessible name and identifies the current question");
+navView.$('#pagenav [data-page="14"]').click();
+ok(navView.ctx.window.__LEARN_LAST_NAV === "topic.html?t=en06&p=14",
+   "a distant question can be selected directly from the full navigation row");
+ok(/\.pagenav::-webkit-scrollbar \{ height: 9px; \}/.test(cssNav) &&
+   !/scrollbar-width: none|\.pagenav::-webkit-scrollbar \{ display: none/.test(cssNav),
+   "the navigation scrollbar is visible like the sister site");
 
 /* ── 3b. 長公式要分幾行顯示（不是橫向滾動）──────────────────────────── */
 console.log("\n— 長公式斷行 —");
