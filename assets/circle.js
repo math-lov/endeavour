@@ -824,31 +824,36 @@
     function setSay(node, txt, mathLines) {
       node.setAttribute("data-tex-inline", "1");
       node.textContent = txt || "";
-      if (split && txt) {
+      if (split && txt && mathLines && mathLines.length) {
         node.textContent = "";
-        var offset = 0, match, math = /\$([^$]+)\$/g, matched = false;
+        // Strip only a trailing ": $...$." equation when mathLines supplies the display block,
+        // preserving every inline $...$ inside the prose sentence.
+        var prose = txt.replace(/\s*[:：]\s*\$[^$]+\$\s*[.。]?\s*$/, "");
+        if (prose) {
+          var span = document.createElement("span");
+          span.textContent = prose;
+          node.appendChild(span);
+        }
+        mathLines.forEach(function (line) {
+          var equation = document.createElement("span");
+          equation.className = "cg-equation";
+          equation.textContent = "$\\displaystyle " + line + "$";
+          node.appendChild(equation);
+        });
+      } else if (split && txt) {
+        node.textContent = "";
+        var offset = 0, match, math = /\$([^$]+)\$/g;
         while ((match = math.exec(txt))) {
-          matched = true;
           var words = txt.slice(offset, match.index).trim().replace(/[:：]$/, "");
           if (words) node.appendChild(document.createTextNode(words));
-          (mathLines || [match[1]]).forEach(function (line) {
-            var equation = document.createElement("span");
-            equation.className = "cg-equation";
-            equation.textContent = "$\\displaystyle " + line + "$";
-            node.appendChild(equation);
-          });
+          var equation = document.createElement("span");
+          equation.className = "cg-equation";
+          equation.textContent = "$\\displaystyle " + match[1] + "$";
+          node.appendChild(equation);
           offset = math.lastIndex;
         }
         var tail = txt.slice(offset);
         if (!/^[\s.。]*$/.test(tail)) node.appendChild(document.createTextNode(tail));
-        if (!matched && mathLines && mathLines.length) {
-          mathLines.forEach(function (line) {
-            var equation = document.createElement("span");
-            equation.className = "cg-equation";
-            equation.textContent = "$\\displaystyle " + line + "$";
-            node.appendChild(equation);
-          });
-        }
       }
       if (!txt || !window.renderMathInElement) return;
       try {

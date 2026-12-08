@@ -815,7 +815,20 @@ if (en09) {
       const total = spec.steps.length;
       ok(!!pl.querySelector(".cg-svg") && !!pl.querySelector(".cg-next"),
          qid + " mounts SVG and Next-step control");
-      for (let s = 0; s < total; s++) pl.querySelector(".cg-next").click();
+      for (let s = 0; s < total; s++) {
+        pl.querySelector(".cg-next").click();
+        const expectedEq = (spec.steps[s].mathLines || []).length;
+        const zhEq = pl.querySelectorAll(".cg-zh .cg-equation").length;
+        const enEq = pl.querySelectorAll(".cg-en .cg-equation").length;
+        ok(zhEq === expectedEq && enEq === expectedEq,
+           qid + " step " + (s + 1) + " renders exact mathLines count (" + expectedEq + ", got zh=" + zhEq + " en=" + enEq + ")");
+        const zhProse = ((pl.querySelector(".cg-zh > span:not(.cg-equation)") || {}).textContent || "").trim();
+        const enProse = ((pl.querySelector(".cg-en > span:not(.cg-equation)") || {}).textContent || "").trim();
+        ok(!/\bof$/i.test(enProse) && !/的$/.test(zhProse),
+           qid + " step " + (s + 1) + " prose is not truncated (zh=" + JSON.stringify(zhProse) + ", en=" + JSON.stringify(enProse) + ")");
+        ok(pl.querySelectorAll(".katex-error").length === 0,
+           qid + " step " + (s + 1) + " has zero KaTeX errors");
+      }
       ok(pl.querySelector(".cg-next").disabled && !!pl.querySelector(".cg-answer"),
          qid + " steps through all " + total + " visual step(s) to conclusion (" +
          ((pl.querySelector(".cg-answer") || {}).textContent || "") + ")");

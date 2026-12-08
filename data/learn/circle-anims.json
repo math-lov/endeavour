@@ -831,7 +831,7 @@
     },
     {
      "zh": "(a) 同樣對着弧 $PS$ 的圓周角相等，加上對頂角：$\\triangle PQT \\sim \\triangle SRT$。",
-     "en": "(a) Angles on arc $PS$ and vertically opposite angles at $T$ match, so $\\triangle PQT \\sim \\triangle SRT$.",
+     "en": "(a) Angles on arc $PS$ and vertically opposite angles at $T$ match, giving AAA similarity: $\\triangle PQT \\sim \\triangle SRT$.",
      "polygons": [
       [
        "P",
@@ -1400,8 +1400,8 @@
      ]
     },
     {
-     "zh": "同弓形得 $\\angle ABD = 32^\\circ$；在等腰 $\\triangle ABE$（$AB=BE$）：$\\angle BAE = \\frac{180^\\circ - 32^\\circ}{2} = 74^\\circ$。",
-     "en": "By same segment, $\\angle ABD = 32^\\circ$; in isosceles $\\triangle ABE$ ($AB=BE$): $\\angle BAE = 74^\\circ$.",
+     "zh": "先用同弓形圓周角，再在等腰 $\\triangle ABE$（$AB=BE$）求底角：$\\angle BAE = \\frac{180^\\circ - 32^\\circ}{2} = 74^\\circ$。",
+     "en": "Use angles in the same segment and base angles of isosceles $\\triangle ABE$ ($AB=BE$): $\\angle BAE = 74^\\circ$.",
      "polygons": [
       [
        "A",
@@ -1658,8 +1658,8 @@
      ]
     },
     {
-     "zh": "由 $AB // DC$ 的內錯角得 $\\angle BDC = x$：$\\angle BDC = \\angle ABD = x$。",
-     "en": "By alternate angles ($AB // DC$), $\\angle BDC = x$: $\\angle BDC = \\angle ABD = x$.",
+     "zh": "由 $AB // DC$ 的內錯角得：$\\angle BDC = \\angle ABD = x$。",
+     "en": "By alternate angles ($AB // DC$): $\\angle BDC = \\angle ABD = x$.",
      "arcs": [
       [
        "D",
@@ -2534,7 +2534,7 @@
    "steps": [
     {
      "zh": "連輔助線 $AC$。因 $AD$ 是直徑，半圓直角給出 $\\angle CAD$：$\\angle ACD = 90^\\circ,\\ \\angle CAD = 44^\\circ$。",
-     "en": "Join $AC$. Diameter $AD$ gives $\\angle ACD = 90^\\circ$, so $\\angle CAD = 44^\\circ$.",
+     "en": "Join $AC$. Diameter $AD$ gives a right angle at $C$, yielding $\\angle CAD$:",
      "lines": [
       [
        "A",
@@ -2582,7 +2582,7 @@
     },
     {
      "zh": "由 $ABCD$ 對角互補與 $AB = BC$ 求 $\\angle BAC$：$\\angle ABC = 134^\\circ,\\ \\angle BAC = 23^\\circ$。",
-     "en": "Cyclic quad. $ABCD$ gives $\\angle ABC = 134^\\circ$, and $AB = BC$ gives $\\angle BAC = 23^\\circ$.",
+     "en": "Cyclic quad. $ABCD$ gives $\\angle ABC$, and $AB = BC$ gives $\\angle BAC$:",
      "polygons": [
       [
        "A",
@@ -2771,8 +2771,8 @@
    ],
    "steps": [
     {
-     "zh": "設 $\\angle BAC = x$。因 $AB = BC$ 且 $AB // DC$，故 $\\angle BCA = \\angle ACD = x$。",
-     "en": "Let $\\angle BAC = x$. Since $AB = BC$ and $AB // DC$, $\\angle BCA = \\angle ACD = x$.",
+     "zh": "設 $\\angle BAC = x$。因 $AB = BC$ 且 $AB // DC$，各底角與內錯角均等於 $x$：",
+     "en": "Let $\\angle BAC = x$. Since $AB = BC$ and $AB // DC$, the base and alternate angles equal $x$:",
      "arcs": [
       [
        "A",
@@ -2845,7 +2845,7 @@
     },
     {
      "zh": "同弓形得 $\\angle ABD = 34^\\circ$，由 $\\triangle ABE$ 外角得 $\\angle AED$：$\\angle AED = 34^\\circ + 34^\\circ = 68^\\circ$。",
-     "en": "Same segment gives $\\angle ABD = 34^\\circ$, so exterior angle of $\\triangle ABE$ is $34^\\circ + 34^\\circ = 68^\\circ$.",
+     "en": "Same segment gives $\\angle ABD = 34^\\circ$, so exterior angle of $\\triangle ABE$ gives:",
      "polygons": [
       [
        "A",
@@ -3066,8 +3066,8 @@
      ]
     },
     {
-     "zh": "$AD$ 是直徑得 $\\angle ACD = 90^\\circ$，故 $\\angle ADC = 69^\\circ$，同弓形得 $\\angle AEC = 69^\\circ$。",
-     "en": "Diameter $AD$ gives $\\angle ACD = 90^\\circ$, so $\\angle ADC = 69^\\circ$, and same segment gives $\\angle AEC = 69^\\circ$.",
+     "zh": "$AD$ 是直徑得 $\\angle ACD = 90^\\circ$，求得 $\\angle ADC$ 後由同弓形求 $\\angle AEC$：",
+     "en": "Diameter $AD$ gives $\\angle ACD = 90^\\circ$, yielding $\\angle ADC$ and hence $\\angle AEC$:",
      "arcs": [
       [
        "C",
@@ -3228,8 +3228,8 @@
      ]
     },
     {
-     "zh": "連半徑 $OA$，$OA = OB$ 得 $\\angle OAB = 30^\\circ$，故 $\\angle OAC = 69^\\circ - 30^\\circ = 39^\\circ$。",
-     "en": "Join $OA$; $OA = OB$ gives $\\angle OAB = 30^\\circ$, so $\\angle OAC = 69^\\circ - 30^\\circ = 39^\\circ$.",
+     "zh": "連半徑 $OA$，由半徑相等及相減求 $\\angle OAC$：",
+     "en": "Join radius $OA$; equal radii $OA = OB$ give $\\angle OAB$, then subtract to find $\\angle OAC$:",
      "radii": [
       "A",
       "B"
@@ -3403,7 +3403,7 @@
    "steps": [
     {
      "zh": "兩直徑 $AC$、$BD$ 交於圓心 $O$，$OB = OC$ 得等腰底角：$\\angle DBC = \\angle ACB = 44^\\circ$。",
-     "en": "Diameters $AC$ and $BD$ meet at centre $O$; $OB = OC$ gives $\\angle DBC = \\angle ACB = 44^\\circ$.",
+     "en": "Diameters $AC$ and $BD$ meet at centre $O$; radii $OB = OC$ give equal base angles:",
      "show": [
       "O"
      ],
@@ -3608,7 +3608,7 @@
    "steps": [
     {
      "zh": "設 $\\angle CAD = x$；由角平分線與平行線內錯角得：$\\angle DAE = \\angle ACB = x$。",
-     "en": "Let $\\angle CAD = x$; angle bisector and $BC // AD$ give $\\angle DAE = \\angle ACB = x$.",
+     "en": "Let $\\angle CAD = x$; angle bisector and parallel lines $BC // AD$ give equal angles:",
      "arcs": [
       [
        "A",
@@ -3649,7 +3649,7 @@
     },
     {
      "zh": "連 $CE$；由 $\\triangle ABC$ 與四點共圓 $ABCE$ 及同弓形得：$\\angle AED = 30^\\circ + 2x$。",
-     "en": "Join $CE$; cyclic quad. $ABCE$ gives $\\angle AEC = 30^\\circ + x$, and same segment $\\angle CED = x$, so $\\angle AED = 30^\\circ + 2x$.",
+     "en": "Join $CE$; cyclic quad. $ABCE$ and angles in the same segment give $\\angle AED$:",
      "lines": [
       [
        "C",
@@ -3696,7 +3696,7 @@
     },
     {
      "zh": "在 $\\triangle ADE$ 解出 $x = 40^\\circ$，再由 $ACDE$ 對角互補得：$\\angle ACD = 70^\\circ$。",
-     "en": "In $\\triangle ADE$, $3x + 60^\\circ = 180^\\circ \\implies x = 40^\\circ$; cyclic quad. $ACDE$ gives $\\angle ACD = 70^\\circ$.",
+     "en": "Solve $3x + 60^\\circ = 180^\\circ$ in $\\triangle ADE$, then use cyclic quad. $ACDE$:",
      "polygons": [
       [
        "A",
@@ -4100,8 +4100,8 @@
      ]
     },
     {
-     "zh": "(a) $PS$ 為直徑得 $\\angle PTS = 90^\\circ$，故 $\\angle STU = 90^\\circ - 56^\\circ = 34^\\circ$。",
-     "en": "(a) Diameter $PS$ gives $\\angle PTS = 90^\\circ$, so $\\angle STU = 90^\\circ - 56^\\circ = 34^\\circ$.",
+     "zh": "(a) $PS$ 為直徑得 $\\angle PTS = 90^\\circ$，相減即得 $\\angle STU$：",
+     "en": "(a) Diameter $PS$ gives a right angle at $T$, then subtract $56^\\circ$ to find $\\angle STU$:",
      "arcs": [
       [
        "T",
@@ -4137,7 +4137,7 @@
     },
     {
      "zh": "(b) 加入 $OR // TS$；由內錯角及半徑 $OT = OR$ 得：$\\angle OTS = 34^\\circ + 34^\\circ = 68^\\circ$。",
-     "en": "(b) With $OR // TS$, alternate angles and radii $OT = OR$ give $\\angle OTS = 68^\\circ$.",
+     "en": "(b) With $OR // TS$, alternate angles and radii $OT = OR$ give $\\angle OTS$:",
      "parallel": [
       [
        "O",
@@ -4230,7 +4230,7 @@
     },
     {
      "zh": "(b) 計算扇形 $OST$ 周界（兩半徑加弧長）並與 $70\\text{ cm}$ 比較：$50 + \\frac{55}{9}\\pi \\approx 69.2\\text{ cm} < 70\\text{ cm}$。",
-     "en": "(b) Perimeter of sector $OST$ (two radii + arc) is $50 + \\frac{55}{9}\\pi \\approx 69.2\\text{ cm} < 70\\text{ cm}$ (No).",
+     "en": "(b) Compute the perimeter of sector $OST$ (two radii plus arc length) and compare with $70\\text{ cm}$ (No):",
      "polygons": [
       [
        "O",
@@ -4429,7 +4429,7 @@
     },
     {
      "zh": "(b)(i) 代入 $PS=90$、$RS=120$，由相似比例求 $QS$ 與直徑 $PQ$：$QS = 160\\text{ cm},\\ PQ = 70\\text{ cm}$。",
-     "en": "(b)(i) Using $\\frac{QS}{120} = \\frac{120}{90}$: $QS = 160\\text{ cm}$, so diameter $PQ = 70\\text{ cm}$.",
+     "en": "(b)(i) Substitute $PS = 90$ and $RS = 120$ into the similarity ratio to find $QS$ and diameter $PQ$:",
      "segmentLabels": [
       {
        "between": [
@@ -4478,8 +4478,8 @@
      ]
     },
     {
-     "zh": "(b)(ii) $PQ$ 為直徑得 $\\angle PRQ = 90^\\circ$，且 $PR:RQ = 90:120 = 3:4$：$\\angle PRQ = 90^\\circ,\\ PR:RQ = 3:4$。",
-     "en": "(b)(ii) Diameter $PQ$ gives $\\angle PRQ = 90^\\circ$, and similarity gives $PR:RQ = 3:4$.",
+     "zh": "(b)(ii) $PQ$ 為直徑得半圓直角，配合相似邊比：",
+     "en": "(b)(ii) Diameter $PQ$ gives a right angle at $R$, and similarity gives the ratio of legs:",
      "polygons": [
       [
        "P",
@@ -4510,8 +4510,8 @@
      ]
     },
     {
-     "zh": "(b)(ii) 由畢氏定理算得 $PR = 42$、$RQ = 56$，周界 $= 168\\text{ cm} < 170\\text{ cm}$：$42 + 56 + 70 = 168\\text{ cm}$。",
-     "en": "(b)(ii) Pythagoras gives $PR = 42\\text{ cm}$, $RQ = 56\\text{ cm}$, so perimeter $= 168\\text{ cm} < 170\\text{ cm}$ (Disagree).",
+     "zh": "(b)(ii) 由畢氏定理算得邊長並比較周界：",
+     "en": "(b)(ii) Pythagoras' theorem gives the two legs, so the perimeter falls below $170\\text{ cm}$ (Disagree):",
      "polygons": [
       [
        "P",
@@ -4638,7 +4638,7 @@
    "steps": [
     {
      "zh": "$OABC$ 是菱形（$OA // BC$），求圓心角 $\\angle AOC$：$\\angle AOC = 180^\\circ - 130^\\circ = 50^\\circ$。",
-     "en": "Since $OABC$ is a rhombus ($OA // BC$), $\\angle AOC = 180^\\circ - 130^\\circ = 50^\\circ$.",
+     "en": "Since $OABC$ is a rhombus ($OA // BC$), interior angles give:",
      "polygons": [
       [
        "O",
@@ -4677,7 +4677,7 @@
     },
     {
      "zh": "圓周角等於圓心角一半，加上直線 $BCD$ 鄰角：$\\angle ADC = 25^\\circ,\\ \\angle OCD = 50^\\circ$。",
-     "en": "Half the centre angle gives $\\angle ADC = 25^\\circ$, and straight line $BCD$ gives $\\angle OCD = 50^\\circ$.",
+     "en": "Half the centre angle gives $\\angle ADC$, and straight line $BCD$ gives $\\angle OCD$:",
      "arcs": [
       [
        "D",
@@ -4849,7 +4849,7 @@
    "steps": [
     {
      "zh": "設 $\\angle DEC = x$；由 $AC = CE$ 得等腰底角：$\\angle CAD = \\angle CEA = x$。",
-     "en": "Let $\\angle DEC = x$; since $AC = CE$, base angles give $\\angle CAD = \\angle CEA = x$.",
+     "en": "Let $\\angle DEC = x$; since $AC = CE$, equal base angles give:",
      "polygons": [
       [
        "A",
@@ -4889,7 +4889,7 @@
     },
     {
      "zh": "同弓形得 $\\angle CBD = x$，故 $\\triangle ABE$ 三隻內角均可用 $x$ 表示：$\\angle ABE = 44^\\circ + x$。",
-     "en": "Same segment gives $\\angle CBD = x$, so in $\\triangle ABE$, $\\angle ABE = 44^\\circ + x$.",
+     "en": "Angles in the same segment express all three angles of $\\triangle ABE$ in terms of $x$:",
      "circleArcs": [
       [
        "C",
@@ -5104,7 +5104,7 @@
     },
     {
      "zh": "同弓形得 $\\angle DAE = 12^\\circ$，且等弦 $AD = CE$ 給出等角：$\\angle ACD = \\angle CAE = x + 12^\\circ$。",
-     "en": "Same segment gives $\\angle DAE = 12^\\circ$, and equal chords $AD = CE$ give $\\angle ACD = \\angle CAE = x + 12^\\circ$.",
+     "en": "Angles in the same segment and equal chords $AD = CE$ give:",
      "arcs": [
       [
        "A",
@@ -5310,7 +5310,7 @@
    "steps": [
     {
      "zh": "設 $\\angle DAB = a$；分別在 $\\triangle ABF$ 與 $\\triangle ADE$ 表出對角：$\\angle ABC = 138^\\circ - a,\\ \\angle ADC = 126^\\circ - a$。",
-     "en": "Let $\\angle DAB = a$; in $\\triangle ABF$ and $\\triangle ADE$, $\\angle ABC = 138^\\circ - a$ and $\\angle ADC = 126^\\circ - a$.",
+     "en": "Let $\\angle DAB = a$; use $\\triangle ABF$ and $\\triangle ADE$ to express the opposite angles:",
      "polygons": [
       [
        "A",
@@ -5348,8 +5348,8 @@
      ]
     },
     {
-     "zh": "圓內接四邊形 $ABCD$ 對角互補解得 $a = 42^\\circ$，故 $\\angle ADC = 84^\\circ,\\ \\angle BCD = 138^\\circ$。",
-     "en": "Cyclic quad. $ABCD$ gives $a = 42^\\circ$, so $\\angle ADC = 84^\\circ$ and $\\angle BCD = 138^\\circ$.",
+     "zh": "圓內接四邊形 $ABCD$ 對角互補解得 $a$，進而求出 $\\angle ADC$ 與 $\\angle BCD$：",
+     "en": "Cyclic quad. $ABCD$ solves for $a$, giving $\\angle ADC$ and $\\angle BCD$:",
      "polygons": [
       [
        "A",
@@ -5391,8 +5391,8 @@
      ]
     },
     {
-     "zh": "由 $BC = CD$ 得 $\\angle CDB = 21^\\circ$，相減即求得：$\\angle ADB = 84^\\circ - 21^\\circ = 63^\\circ$。",
-     "en": "$BC = CD$ gives $\\angle CDB = 21^\\circ$, so $\\angle ADB = 84^\\circ - 21^\\circ = 63^\\circ$.",
+     "zh": "由 $BC = CD$ 得等腰底角，相減即求得 $\\angle ADB$：",
+     "en": "Isosceles $\\triangle BCD$ ($BC = CD$) gives $\\angle CDB$, then subtract to find $\\angle ADB$:",
      "polygons": [
       [
        "B",
@@ -5546,7 +5546,7 @@
    "steps": [
     {
      "zh": "設 $\\angle ACE = x$；由角平分線與 $AB // EC$ 內錯角得：$\\angle ECD = \\angle BAC = x$。",
-     "en": "Let $\\angle ACE = x$; angle bisector and $AB // EC$ give $\\angle ECD = \\angle BAC = x$.",
+     "en": "Let $\\angle ACE = x$; angle bisector and alternate angles ($AB // EC$) give:",
      "arcs": [
       [
        "C",
@@ -6536,7 +6536,7 @@
    ],
    "steps": [
     {
-     "zh": "兩對同弓形圓周角分別相等：$\\angle QPT = \\angle RST$，$\\angle PQT = \\angle SRT$。",
+     "zh": "兩對同弓形圓周角分別相等：",
      "en": "Two pairs of circumference angles stand on the same arcs: $\\angle QPT = \\angle RST,\\ \\angle PQT = \\angle SRT$.",
      "arcs": [
       [
@@ -6587,7 +6587,7 @@
     },
     {
      "zh": "配對頂角 $\\angle PTQ = \\angle STR$，得 AAA 相似：$\\triangle PQT \\sim \\triangle SRT$。",
-     "en": "With vertically opposite angles at T, AAA similarity gives $\\triangle PQT \\sim \\triangle SRT$.",
+     "en": "With vertically opposite angles at $T$, AAA similarity gives: $\\triangle PQT \\sim \\triangle SRT$.",
      "polygons": [
       [
        "P",

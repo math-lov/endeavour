@@ -307,7 +307,7 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-08T04:21:53Z",
+ "generatedAt": "2026-12-08T05:45:27Z",
  "counts": {
   "topics": 9,
   "held": 0,

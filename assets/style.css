@@ -853,7 +853,8 @@ body[data-lang="zh"] .iq-svg .iq-bi-sep { display: none; }
 .cg-ref:empty { display: none; }
 .cg-row { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 8px; }
 .cg-count { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.cg-next:disabled, .cg-restart:disabled { opacity: .45; cursor: default; }
+.cg-next:disabled { background: var(--line-soft); border-color: var(--line); color: var(--muted); opacity: 1; box-shadow: none; }
+.cg-restart:disabled { opacity: .45; cursor: default; }
 body[data-lang="en"] .cg-zh { display: none; }
 body[data-lang="zh"] .cg-en { display: none; }
 .anim-card .section-title { margin-bottom: 2px; }
