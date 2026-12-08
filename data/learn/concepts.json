@@ -1254,6 +1254,216 @@
     "zh": "本工作紙最後一題的原答案漏計全綠；有八粒綠珠，當然能選出六粒。",
     "en": "The supplied key for the last question omits all-green selections; eight green marbles can supply six."
    }
+  },
+  {
+   "id": "en9-c1",
+   "topic": "en09",
+   "title": {
+    "zh": "圓心角與圓周角（$\\angle$ at centre twice $\\angle$ at $\\odot^{\\text{ce}}$）",
+    "en": "Angle at centre twice angle at circumference ($\\angle$ at centre twice $\\angle$ at $\\odot^{\\text{ce}}$)"
+   },
+   "body": {
+    "zh": "當圓心角與圓周角對着同一條弧 $AB$ 時，圓心角永遠是圓周角的兩倍：\n{{math:0}}\n· 若頂點 $P$ 位於劣弧 $AB$ 上，它對着的是優弧 $AB$，必須配反角 $\\text{reflex }\\angle AOB = 2\\angle APB$。\n· 同一圓內所有半徑都相等（$OA = OB$），看到圓心連到圓周兩點，立即想起等腰三角形底角相等（base $\\angle$s, isos. $\\triangle$）。",
+    "en": "When an angle at the centre and an angle at the circumference stand on the same arc $AB$, the angle at the centre is twice the angle at the circumference:\n{{math:0}}\n· If the vertex $P$ lies on the minor arc $AB$, then $\\angle APB$ stands on the major arc $AB$, so use the reflex angle: $\\text{reflex }\\angle AOB = 2\\angle APB$.\n· All radii of a circle are equal ($OA = OB$), forming an isosceles triangle with equal base angles (base $\\angle$s, isos. $\\triangle$)."
+   },
+   "math": [
+    "\\angle AOB = 2\\angle APB"
+   ],
+   "warn": {
+    "zh": "兩個頂點都在圓周上時是「同弓形內的圓周角相等」，不是兩倍；另外要注意分清應否使用反角。",
+    "en": "Two angles both at the circumference in the same segment are equal, not doubled. Always check whether the reflex centre angle is needed."
+   },
+   "vocab": [
+    {
+     "en": "angle at centre twice angle at circumference",
+     "zh": "圓心角兩倍於圓周角"
+    },
+    {
+     "en": "reflex angle",
+     "zh": "反角（大於 $180^\\circ$ 小於 $360^\\circ$）"
+    },
+    {
+     "en": "radii of the same circle",
+     "zh": "同圓半徑相等"
+    }
+   ]
+  },
+  {
+   "id": "en9-c2",
+   "topic": "en09",
+   "title": {
+    "zh": "半圓上的圓周角與同弓形角（$\\angle$ in semi-circle & $\\angle$s in the same segment）",
+    "en": "Angle in semi-circle & angles in the same segment"
+   },
+   "body": {
+    "zh": "這兩條定理是圓形幾何最常用的工具：\n① 若 $AB$ 是直徑、$P$ 在圓周上，則半圓上的圓周角必為直角：\n{{math:0}}\n② 同一條弧（或弦）同一側的圓周角全部相等：\n{{math:1}}\n做題時先找「有沒有直徑」，再找「兩隻角是不是落在同一條弧的腳上」。",
+    "en": "These two properties appear in almost every circle question:\n(1) If $AB$ is a diameter and $P$ lies on the circle, the angle in the semi-circle is a right angle:\n{{math:0}}\n(2) Angles at the circumference standing on the same arc (in the same segment) are equal:\n{{math:1}}\nCheck for diameters first, then trace the endpoints of each angle back to the same arc."
+   },
+   "math": [
+    "\\angle APB = 90^\\circ \\quad (\\angle \\text{ in semi-circle})",
+    "\\angle AXB = \\angle AYB \\quad (\\angle\\text{s in the same segment})"
+   ],
+   "warn": {
+    "zh": "直徑必須「通過圓心」，且 $90^\\circ$ 的頂點要在圓周上；若兩隻角在弦的兩側，則是互補而不是相等。",
+    "en": "The $90^\\circ$ vertex must lie on the circumference opposite a true diameter. Angles on opposite sides of a chord are supplementary, not equal."
+   },
+   "vocab": [
+    {
+     "en": "angle in semi-circle",
+     "zh": "半圓上的圓周角"
+    },
+    {
+     "en": "angles in the same segment",
+     "zh": "同弓形內的圓周角"
+    }
+   ]
+  },
+  {
+   "id": "en9-c3",
+   "topic": "en09",
+   "title": {
+    "zh": "等弦、等弧與等角（equal chords, equal arcs, equal angles）",
+    "en": "Equal chords, equal arcs and equal angles"
+   },
+   "body": {
+    "zh": "在同一個圓（或等圓）內，弦長相等、弧長相等、圓心角／圓周角相等可以互相推導：\n{{math:0}}\n另外，若兩條相鄰弦相等（例如 $BC = CD$），除了 $\\triangle BCD$ 是等腰三角形之外，兩段弧所對的圓周角也相等（例如 $\\angle BAC = \\angle CAD$）。",
+    "en": "In the same circle (or equal circles), equal chords, equal arcs, and equal angles at the centre or circumference correspond to one another:\n{{math:0}}\nWhenever two adjacent chords are equal (such as $BC = CD$), $\\triangle BCD$ is isosceles AND the circumference angles subtended by those two chords are equal."
+   },
+   "math": [
+    "BC = CD \\iff \\widehat{BC} = \\widehat{CD}\n\\iff \\angle BOC = \\angle COD \\iff \\angle BAC = \\angle CAD"
+   ],
+   "warn": {
+    "zh": "弧長與圓心角（或圓周角）成正比，但「弦長」並不是跟角度成正比，不要把 $2:1$ 的角度比例直接當成弦長比例。",
+    "en": "Arc lengths are proportional to centre or circumference angles, but chord lengths are NOT proportional to angles."
+   },
+   "vocab": [
+    {
+     "en": "equal chords, equal angles",
+     "zh": "等弦對等角"
+    },
+    {
+     "en": "base angles of isosceles triangle",
+     "zh": "等腰三角形底角"
+    }
+   ]
+  },
+  {
+   "id": "en9-c4",
+   "topic": "en09",
+   "title": {
+    "zh": "圓內接四邊形（opp. $\\angle$s, cyclic quad. & ext. $\\angle$, cyclic quad.）",
+    "en": "Cyclic quadrilaterals: opposite angles & exterior angle"
+   },
+   "body": {
+    "zh": "只要四個頂點都在圓上（五邊形 $ABCDE$ 內任何四點都可以！），它們就組成圓內接四邊形：\n① 對角互補：\n{{math:0}}\n② 外角等於內對角：\n{{math:1}}\n小技巧：遇到圓內接五邊形 $ABCDE$ 時，懂得選出合適的四點組成圓內接四邊形，往往一兩步就解到題目。",
+    "en": "Any four vertices on a circle (including four vertices chosen from a cyclic pentagon $ABCDE$) form a cyclic quadrilateral:\n(1) Opposite angles are supplementary:\n{{math:0}}\n(2) An exterior angle equals the interior opposite angle:\n{{math:1}}\nTip: in a pentagon $ABCDE$ inscribed in a circle, pick the 4 vertices that connect the given angle to the target angle."
+   },
+   "math": [
+    "\\angle A + \\angle C = 180^\\circ \\quad (\\text{opp. }\\angle\\text{s, cyclic quad.})",
+    "\\angle CDE = \\angle B \\quad (\\text{ext. }\\angle\\text{, cyclic quad.})"
+   ],
+   "warn": {
+    "zh": "圓內接四邊形是指四個頂點都在圓上；若其中一個頂點在圓心（例如 $ABCO$），就不是圓內接四邊形。",
+    "en": "All four vertices must lie on the circle. A quadrilateral with one vertex at the centre $O$ is not cyclic."
+   },
+   "vocab": [
+    {
+     "en": "opposite angles, cyclic quadrilateral",
+     "zh": "圓內接四邊形對角"
+    },
+    {
+     "en": "exterior angle, cyclic quadrilateral",
+     "zh": "圓內接四邊形外角"
+    }
+   ]
+  },
+  {
+   "id": "en9-c5",
+   "topic": "en09",
+   "title": {
+    "zh": "平行弦、相似三角形與畢氏定理逆定理",
+    "en": "Parallel chords, similar triangles & converse of Pythagoras"
+   },
+   "body": {
+    "zh": "圓內接幾何題常把以下三個工具結合起來：\n① 平行線：內錯角（alt. $\\angle$s）相等、同旁內角（int. $\\angle$s）互補；\n② 兩弦相交於 $T$ 時，利用同弓形角及對頂角證相似（AAA），再列對應邊比例：\n{{math:0}}\n③ 判斷兩條弦是否垂直，可檢查交點兩側三角形的三邊是否符合畢氏定理逆定理：\n{{math:1}}",
+    "en": "Three algebraic-geometric tools often appear with circle theorems:\n(1) Parallel chords give equal alternate angles (alt. $\\angle$s) and supplementary interior angles (int. $\\angle$s).\n(2) Intersecting chords $PR$ and $QS$ at $T$ form similar triangles by AAA (angles in the same segment + vertically opposite angles):\n{{math:0}}\n(3) To test whether two chords are perpendicular, check the converse of Pythagoras' theorem:\n{{math:1}}"
+   },
+   "math": [
+    "\\triangle PQT \\sim \\triangle SRT \\ (\\text{AAA}) \\implies \\frac{ST}{PT} = \\frac{RT}{QT}",
+    "AE^{2} + BE^{2} = AB^{2}\n\\implies \\angle AEB = 90^\\circ \\ (\\text{converse of Pyth. theorem})"
+   ],
+   "warn": {
+    "zh": "寫相似三角形時，頂點次序必須按等角對應排列；用畢氏逆定理時，只可用已知邊長計算，不可先假設 $90^\\circ$。",
+    "en": "Match vertices in order of equal angles when writing similar triangles. Do not assume $90^\\circ$ before verifying $a^2+b^2=c^2$."
+   },
+   "vocab": [
+    {
+     "en": "corresponding sides, similar triangles",
+     "zh": "相似三角形對應邊"
+    },
+    {
+     "en": "converse of Pythagoras' theorem",
+     "zh": "畢氏定理的逆定理"
+    }
+   ]
+  },
+  {
+   "id": "en9-c6",
+   "topic": "en09",
+   "title": {
+    "zh": "圓的切線與交錯弓形角（tangent $\\perp$ radius & $\\angle$ in alt. segment）",
+    "en": "Tangents and angle in the alternate segment"
+   },
+   "body": {
+    "zh": "若 $RS$ 是圓在 $R$ 點的切線，$P$、$Q$ 在圓上：\n① 切線與接觸點半徑垂直（tangent $\\perp$ radius）；\n② 交錯弓形角定理：切線與弦的夾角，等於弦在另一側弓形所對的圓周角：\n{{math:0}}\n當切線 $RS$ 與割線 $QPS$ 從同一外點 $S$ 出發時，配共用角 $\\angle PSR$ 即得 $\\triangle PRS \\sim \\triangle RQS$（AAA）。",
+    "en": "When $RS$ is tangent to the circle at $R$ and $P, Q$ lie on the circle:\n(1) The tangent is perpendicular to the radius at the contact point (tangent $\\perp$ radius).\n(2) Angle in the alternate segment: the angle between the tangent and a chord equals the angle in the alternate segment:\n{{math:0}}\nWith a secant $QPS$ meeting the tangent at $S$, the common angle $\\angle PSR$ gives $\\triangle PRS \\sim \\triangle RQS$ (AAA)."
+   },
+   "math": [
+    "\\angle PRS = \\angle RQS \\quad (\\angle \\text{ in alt. segment})"
+   ],
+   "warn": {
+    "zh": "$\\angle PRS$ 與 $\\angle RQS$ 必須站在「同一條弦 $PR$」兩側：切線一側的角對着弦另一側的圓周角。",
+    "en": "Always identify the shared chord $PR$: the tangent–chord angle on one side equals the circumference angle on the opposite side of $PR$."
+   },
+   "vocab": [
+    {
+     "en": "angle in the alternate segment",
+     "zh": "交錯弓形的圓周角"
+    },
+    {
+     "en": "common angle",
+     "zh": "公共角"
+    }
+   ]
+  },
+  {
+   "id": "en9-c7",
+   "topic": "en09",
+   "title": {
+    "zh": "家課解題清單：扇形周界、延長線與切線相似",
+    "en": "Homework checklist: sector perimeter, produced lines & tangent similarity"
+   },
+   "body": {
+    "zh": "家課 Section A（Q1–Q3）與 Section B（Q4–Q9）集中練習三個綜合考點：\n① 圓內接四邊形 ＋ 延長線交點（HW Q5, Q7）：設未知角 $x$，用外角／對角互補／內角和列一次方程；\n② 扇形周界（HW Q2）：周界一定要加兩條半徑，不能只算弧長：\n{{math:0}}\n③ 切線＋直徑綜合題（HW Q3）：先用交錯弓形角證相似求出直徑，再用 $\\angle$ in semi-circle 配比例或畢氏定理求其餘兩邊。",
+    "en": "Homework Section A (Q1–Q3) and Section B (Q4–Q9) bring together three DSE patterns:\n(1) Produced chords meeting outside (HW Q5, Q7): let an unknown angle be $x$ and form a linear equation using cyclic quad. properties and angle sum of $\\triangle$.\n(2) Perimeter of a sector (HW Q2): include BOTH radii as well as the arc length:\n{{math:0}}\n(3) Tangent + diameter (HW Q3): use $\\angle$ in alt. segment to get similar triangles and the diameter, then $\\angle$ in semi-circle for the right triangle."
+   },
+   "math": [
+    "\\text{Perimeter of sector } OST\n= 2r + 2\\pi r \\times \\frac{\\theta}{360^\\circ}"
+   ],
+   "warn": {
+    "zh": "計算扇形周界時，最常見的失分位是漏加兩條半徑 $2r$（本題為 $25 + 25 = 50\\text{ cm}$），只算弧長 $19.2\\text{ cm}$。",
+    "en": "The most common mistake for sector perimeter is forgetting the two straight radii $2r$, reporting only the arc length."
+   },
+   "vocab": [
+    {
+     "en": "perimeter of sector",
+     "zh": "扇形周界（兩半徑加弧長）"
+    },
+    {
+     "en": "produced to meet",
+     "zh": "延長線相交"
+    }
+   ]
   }
  ]
 }

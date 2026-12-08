@@ -54,7 +54,8 @@ SIMPLE2TRAD = {
 
 SITE_FILES = ["index.html", "topic.html", "start.html", "wrong.html",
               "quadratic-inequalities.html", "README.md",
-              os.path.join("assets", "app.js"), os.path.join("assets", "style.css")]
+              os.path.join("assets", "app.js"), os.path.join("assets", "style.css"),
+              os.path.join("assets", "circle.js")]
 
 
 def scan(path: str, label: str, hits: list[str]) -> int:
@@ -85,7 +86,7 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     targets = [(os.path.join(DATA, f), f) for f in
-               ("bank.json", "concepts.json", "solutions.json", "lessons.json")]
+               ("bank.json", "concepts.json", "solutions.json", "lessons.json", "circle-anims.json")]
     if args.site:
         targets += [(os.path.join(BASE, f), f.replace("\\", "/")) for f in SITE_FILES]
 

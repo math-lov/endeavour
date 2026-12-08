@@ -54,7 +54,7 @@ function boot(page, search, storage) {
   const topicFiles = fs.readdirSync(path.join(learn, "data")).filter((f) => /^topic-.*\.js$/.test(f));
   topicFiles.forEach((f) => vm.runInContext(fs.readFileSync(path.join(learn, "data", f), "utf8"), ctx, { filename: f }));
   vm.runInContext(i18nJs, ctx, { filename: "i18n.js" });   // 語言層（頁面用 <script defer>）
-  ["inequalities.js", "revision.js"].forEach((f) =>
+  ["inequalities.js", "circle.js", "revision.js"].forEach((f) =>
     vm.runInContext(fs.readFileSync(path.join(learn, "assets", f), "utf8"), ctx, {filename:f}));
   vm.runInContext(appJs, ctx, { filename: "app.js" });
   if (typeof ctx.window.__LEARN_START === "function") ctx.window.__LEARN_START();
@@ -786,6 +786,51 @@ ok(!!altQ.$(".alt-body.hidden"), "另解預設收起");
 if (altQ.$(".alt-toggle")) {
   altQ.$(".alt-toggle").click();
   ok(!altQ.$(".alt-body").classList.contains("hidden"), "按一下 → 另解展開");
+}
+
+/* ── 10c. Lesson 6（en09）圓形幾何：全部 25 題互動式分步圖解 ──────────── */
+console.log("\n— Lesson 6 圓形幾何逐步圖解 —");
+const en09 = LESSONS.topics.find((t) => t.id === "en09");
+ok(!!en09 && en09.lessons.length === 2, "en09 splits cleanly into Classwork and Homework");
+if (en09) {
+  const animDoc = JSON.parse(fs.readFileSync(path.join(root, "data", "learn", "circle-anims.json"), "utf8"));
+  const en09Pages = [];
+  en09.lessons.forEach((l) => {
+    en09Pages.push({ kind: "cards" });
+    l.longQuestionIds.forEach((qid) => en09Pages.push({ kind: "long", qid }));
+    l.mcPages.forEach((row) => en09Pages.push({ kind: "mc", row }));
+  });
+  let checkedDiagrams = 0;
+  en09Pages.forEach((pg, pageIdx) => {
+    if (pg.kind === "cards") return;
+    const view = boot("topic.html", "?t=en09&p=" + pageIdx);
+    view.ctx.window.matchMedia = () => ({ matches: true });
+    const players = view.$$(".cg");
+    const expectedCount = pg.kind === "long" ? 1 : pg.row.length;
+    ok(players.length === expectedCount,
+       "en09 p=" + pageIdx + " (" + pg.kind + ") renders " + expectedCount + " circle diagram(s)");
+    players.forEach((pl, j) => {
+      const qid = pg.kind === "long" ? pg.qid : pg.row[j];
+      const spec = animDoc.questions[qid];
+      const total = spec.steps.length;
+      ok(!!pl.querySelector(".cg-svg") && !!pl.querySelector(".cg-next"),
+         qid + " mounts SVG and Next-step control");
+      for (let s = 0; s < total; s++) pl.querySelector(".cg-next").click();
+      ok(pl.querySelector(".cg-next").disabled && !!pl.querySelector(".cg-answer"),
+         qid + " steps through all " + total + " visual step(s) to conclusion (" +
+         ((pl.querySelector(".cg-answer") || {}).textContent || "") + ")");
+      pl.querySelector(".cg-back").click();
+      ok(!pl.querySelector(".cg-next").disabled && !pl.querySelector(".cg-answer"),
+         qid + " Back rewinds cleanly");
+      pl.querySelector(".cg-restart").click();
+      ok(pl.querySelector(".cg-back").disabled && pl.querySelector(".cg-restart").disabled,
+         qid + " Restart returns to initial figure");
+      checkedDiagrams++;
+    });
+    ok(view.$$(".katex-error").length === 0, "en09 p=" + pageIdx + " has zero KaTeX errors");
+    view.dom.window.close();
+  });
+  ok(checkedDiagrams === 25, "verified all 25 interactive Lesson 6 circle diagrams (got " + checkedDiagrams + ")");
 }
 
 /* ── 11. 版本戳：一定要是「內容 hash」，不可退回小時制 ─────────────────── */

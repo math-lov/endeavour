@@ -121,6 +121,24 @@ for (const [qid, revision] of Object.entries(revisions)) {
   }
 }
 
+const circleAnimsPath = path.join(dataDir, "circle-anims.json");
+if (fs.existsSync(circleAnimsPath)) {
+  const circleAnims = JSON.parse(fs.readFileSync(circleAnimsPath, "utf8"));
+  for (const [section, map] of [["question", circleAnims.questions || {}], ["card", circleAnims.cards || {}]]) {
+    for (const [id, anim] of Object.entries(map)) {
+      if (anim.intro) {
+        checkField(anim.intro.zh, `${section} ${id} intro.zh`);
+        checkField(anim.intro.en, `${section} ${id} intro.en`);
+      }
+      for (const [idx, st] of (anim.steps || []).entries()) {
+        (st.mathLines || []).forEach((math) => check(math, `${section} ${id} step ${idx + 1} mathLines`));
+        checkField(st.zh, `${section} ${id} step ${idx + 1} zh`);
+        checkField(st.en, `${section} ${id} step ${idx + 1} en`);
+      }
+    }
+  }
+}
+
 console.log(`checked ${checked} LaTeX fragment(s) across ${bank.questions.length} questions, ` +
             `${(concepts.cards || []).length} concept cards and ${Object.keys(solutions).length} solutions`);
 console.log(errors ? `${errors} LaTeX problem(s)` : "all LaTeX renders cleanly");

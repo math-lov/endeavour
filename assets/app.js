@@ -489,7 +489,12 @@
       nav.innerHTML = "";
       pages.forEach(function (p, i) {
         if (multiLesson && p.lesson && (i === 0 || pages[i - 1].lesson !== p.lesson)) {
-          var sep = el("span", "pg-lesson", "第 " + (lessons.indexOf(p.lesson) + 1) + " 節");
+          var sep = el("span", "pg-lesson");
+          if (p.lesson.short && (p.lesson.short.zh || p.lesson.short.en)) {
+            sep.appendChild(biSpan(p.lesson.short));
+          } else {
+            sep.textContent = "第 " + (lessons.indexOf(p.lesson) + 1) + " 節";
+          }
           sep.title = (p.lesson.title && p.lesson.title.zh) || "";
           nav.appendChild(sep);
         }
@@ -787,6 +792,11 @@
 
       // 概念卡示意圖（一張卡可以有多幅圖：例如變換多於一次就逐步畫）
       appendFigures(card, c);
+      if (c.anim && window.S5A_CIRCLE) {
+        var cAnim = el("div", "card-anim anim-host");
+        card.appendChild(cAnim);
+        window.S5A_CIRCLE.mount(cAnim, c.anim);
+      }
 
       /* 正文：中英各渲染一次（{{math:N}} 兩邊一樣，所以兩份都插得對）*/
       var b = el("div", "ccard-body concept-body");
@@ -929,6 +939,20 @@
       card.appendChild(d);
     });
 
+    var solHost = card;
+    if (q.anim && window.S5A_CIRCLE) {
+      body.appendChild(card);
+      var animCard = el("div", "card anim-card revision-diagram");
+      var ah = el("h2", "section-title");
+      ah.appendChild(biSpan({ zh: "逐步圖解", en: "Figure, step by step" }));
+      animCard.appendChild(ah);
+      var animHolder = el("div", "anim-host");
+      animCard.appendChild(animHolder);
+      body.appendChild(animCard);
+      window.S5A_CIRCLE.mount(animHolder, q.anim);
+      solHost = el("div", "card");
+    }
+
     var tryRow = el("div", "demo-try");
     var tt = el("span");
     tt.appendChild(biSpan({
@@ -944,10 +968,10 @@
       ai.onclick = function () { openPrompt({ q: q, item: q }); };
       tryRow.appendChild(ai);
     }
-    card.appendChild(tryRow);
+    solHost.appendChild(tryRow);
 
     var stepsHost = el("div", "steps");
-    card.appendChild(stepsHost);
+    solHost.appendChild(stepsHost);
 
     var moreRow = el("div", "row");
     moreRow.style.marginTop = "12px";
@@ -956,10 +980,10 @@
     moreRow.appendChild(moreBtn);
     moreRow.appendChild(allBtn);
     moreRow.classList.add("hidden");
-    card.appendChild(moreRow);
+    solHost.appendChild(moreRow);
 
     var endRow = el("div", "hidden");
-    card.appendChild(endRow);
+    solHost.appendChild(endRow);
 
     function drawStep(i) {
       var st = steps[i];
@@ -1058,7 +1082,7 @@
         if (nb) nb.classList.add("done");
       }
     }
-    body.appendChild(card);
+    body.appendChild(solHost);
   }
 
   function renderRevision(body, page, pages, cur, tid) {
@@ -1227,6 +1251,17 @@
     var stem = el("div", "q-stem");
     stem.appendChild(biNode(q.stem || { zh: "", en: "" }));
     card.appendChild(stem);
+
+    if (q.anim && window.S5A_CIRCLE) {
+      var mcAnim = el("div", "mc-anim");
+      var mcAnimHead = el("div", "mc-anim-head");
+      mcAnimHead.appendChild(biSpan({ zh: "題圖與逐步圖解", en: "Figure & step-by-step hints" }));
+      mcAnim.appendChild(mcAnimHead);
+      var mcAnimHost = el("div", "anim-host");
+      mcAnim.appendChild(mcAnimHost);
+      card.appendChild(mcAnim);
+      window.S5A_CIRCLE.mount(mcAnimHost, q.anim);
+    }
 
     // 注意：題目示意圖唔好放喺題幹下面 —— 圖入面有影像點，會洩漏答案。
     // 改為作答後（或按「看完整解答」）先同解說一齊出現，見 showTail()。

@@ -131,6 +131,30 @@ window.LEARN_INDEX = {
    ]
   },
   {
+   "id": "en09",
+   "stage": 1,
+   "unit": 11,
+   "name": {
+    "zh": "Lesson 6 · 圓的基本性質（圓周角、圓內接四邊形、切線與相似三角形）",
+    "en": "Lesson 6 · Basic Properties of Circles (angles, cyclic quads, tangents & similar △s)"
+   },
+   "intro": {
+    "zh": "這一節是「圓的基本性質」工作紙，共 25 題，清楚分成兩部分：\n① Classwork 課堂練習（約 60 分鐘｜40 分）：Section A 結構題 Q1–Q8（32 分）＋ Section B 選擇題 Q9–Q16（8 分）；\n② Homework 家課練習（約 30 分鐘｜24 分）：Section A 結構題 HW Q1–Q3（18 分）＋ Section B 選擇題 HW Q4–Q9（6 分）。\n每題均配有互動式分步圖解：按「下一步」逐層高亮等腰半徑、圓心角與圓周角、半圓直角、同弓形、圓內接四邊形、平行線、切線與交錯弓形角，並附上標準 HKDSE 理由。",
+    "en": "This lesson covers the Basic Properties of Circles worksheet with all 25 questions in two clear parts:\n(1) Classwork (~60 min | 40 marks): Section A conventional questions Q1–Q8 (32 marks) + Section B multiple-choice Q9–Q16 (8 marks);\n(2) Homework (~30 min | 24 marks): Section A conventional questions HW Q1–Q3 (18 marks) + Section B multiple-choice HW Q4–Q9 (6 marks).\nEvery question includes an interactive step-by-step figure showing equal radii, angles at centre and circumference, semi-circle right angles, same-segment angles, cyclic quadrilaterals, parallel chords, tangents and angles in the alternate segment with standard HKDSE reasons."
+   },
+   "source": "S.K.H. Bishop Baker Secondary School · S.5 After-School Tutorial · Endeavour Lesson 6（Basic Properties of Circles，25 題）",
+   "stats": {
+    "mc": 14,
+    "long": 11,
+    "cards": 7,
+    "pages": 5
+   },
+   "lessonIds": [
+    "en09-1",
+    "en09-2"
+   ]
+  },
+  {
    "id": "en06",
    "stage": 1,
    "unit": 0,
@@ -283,13 +307,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-01T13:50:05Z",
+ "generatedAt": "2026-12-08T04:21:53Z",
  "counts": {
-  "topics": 8,
+  "topics": 9,
   "held": 0,
-  "mc": 30,
-  "long": 79,
-  "cards": 36,
+  "mc": 44,
+  "long": 90,
+  "cards": 43,
   "blocked": 0
  }
 };

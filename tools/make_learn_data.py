@@ -49,8 +49,8 @@ STAMP_LINKS = (
 STAMP_HTML = ("index.html", "topic.html", "wrong.html", "start.html",
               "quadratic-inequalities.html")
 STAMP_ASSETS = ("assets/app.js", "assets/i18n.js", "assets/style.css",
-                "assets/revision.js", "assets/inequalities.js",
-                "data/learn/revision.json",
+                "assets/revision.js", "assets/inequalities.js", "assets/circle.js",
+                "data/learn/revision.json", "data/learn/circle-anims.json",
                 "data/learn/bank.json", "data/learn/lessons.json",
                 "data/learn/solutions.json", "data/learn/concepts.json",
                 "data/learn/prompt-templates.json", "package.json")
@@ -182,13 +182,16 @@ def build_topic(topic: dict, bank_by_id: dict, cards_by_id: dict, sols: dict,
             if row:
                 pages.append(row)
 
-        lessons_out.append({
+        les_out = {
             "id": les.get("id"),
             "title": les.get("title", {}),
             "cards": cards,
             "long": long_qs,
             "pages": pages,
-        })
+        }
+        if les.get("short"):
+            les_out["short"] = les.get("short")
+        lessons_out.append(les_out)
 
     n_mc = sum(len(p) for les in lessons_out for p in les["pages"])
     n_long = sum(len(les["long"]) for les in lessons_out)
@@ -244,6 +247,17 @@ def main(argv: list[str] | None = None) -> int:
         if qid not in bank_by_id:
             raise SystemExit("Revision references an unknown question: " + qid)
         bank_by_id[qid]["revision"] = revision
+
+    # Circle geometry step-by-step animations (assets/circle.js).
+    circle_anims = _load("circle-anims.json", {"questions": {}, "cards": {}})
+    for qid, anim in (circle_anims.get("questions") or {}).items():
+        if qid not in bank_by_id:
+            raise SystemExit("Circle anim references an unknown question: " + qid)
+        bank_by_id[qid]["anim"] = anim
+    for cid, anim in (circle_anims.get("cards") or {}).items():
+        if cid not in cards_by_id:
+            raise SystemExit("Circle anim references an unknown concept card: " + cid)
+        cards_by_id[cid]["anim"] = anim
 
     # 未覆核（review 非 null）→ 不出站（除非 --include-review）
     blocked: set[str] = set()

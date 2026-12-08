@@ -404,6 +404,125 @@
    ]
   },
   {
+   "id": "en09",
+   "stage": 1,
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "source": "S.K.H. Bishop Baker Secondary School · S.5 After-School Tutorial · Endeavour Lesson 6（Basic Properties of Circles，25 題）",
+   "name": {
+    "zh": "Lesson 6 · 圓的基本性質（圓周角、圓內接四邊形、切線與相似三角形）",
+    "en": "Lesson 6 · Basic Properties of Circles (angles, cyclic quads, tangents & similar △s)"
+   },
+   "intro": {
+    "zh": "這一節是「圓的基本性質」工作紙，共 25 題，清楚分成兩部分：\n① Classwork 課堂練習（約 60 分鐘｜40 分）：Section A 結構題 Q1–Q8（32 分）＋ Section B 選擇題 Q9–Q16（8 分）；\n② Homework 家課練習（約 30 分鐘｜24 分）：Section A 結構題 HW Q1–Q3（18 分）＋ Section B 選擇題 HW Q4–Q9（6 分）。\n每題均配有互動式分步圖解：按「下一步」逐層高亮等腰半徑、圓心角與圓周角、半圓直角、同弓形、圓內接四邊形、平行線、切線與交錯弓形角，並附上標準 HKDSE 理由。",
+    "en": "This lesson covers the Basic Properties of Circles worksheet with all 25 questions in two clear parts:\n(1) Classwork (~60 min | 40 marks): Section A conventional questions Q1–Q8 (32 marks) + Section B multiple-choice Q9–Q16 (8 marks);\n(2) Homework (~30 min | 24 marks): Section A conventional questions HW Q1–Q3 (18 marks) + Section B multiple-choice HW Q4–Q9 (6 marks).\nEvery question includes an interactive step-by-step figure showing equal radii, angles at centre and circumference, semi-circle right angles, same-segment angles, cyclic quadrilaterals, parallel chords, tangents and angles in the alternate segment with standard HKDSE reasons."
+   },
+   "cmdHints": [
+    {
+     "en": "$AB$ is a diameter",
+     "zh": "見到直徑 → 立即在半圓找 $90^\\circ$（$\\angle$ in semi-circle）"
+    },
+    {
+     "en": "$ABCD$ is a cyclic quad.",
+     "zh": "圓內接四邊形 → 對角和 $=180^\\circ$（opp. $\\angle$s, cyclic quad.）"
+    },
+    {
+     "en": "$O$ is the centre",
+     "zh": "圓心兩條半徑等長（isos. $\\triangle$）；同弧圓心角 $= 2\\times$ 圓周角"
+    },
+    {
+     "en": "$AB = BC$ / $\\widehat{AB} = \\widehat{BC}$",
+     "zh": "等弦對等角與等弧（equal chords, equal angles / arcs）"
+    },
+    {
+     "en": "$RS$ is the tangent at $R$",
+     "zh": "切線垂直半徑，或找弦切角（$\\angle$ in alt. segment）"
+    },
+    {
+     "en": "Prove that $\\triangle PQT \\sim \\triangle SRT$",
+     "zh": "交叉弦常配同弓形角與對頂角 → 寫出 AAA 相似"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "en09-1",
+     "short": {
+      "zh": "課堂",
+      "en": "Classwork"
+     },
+     "title": {
+      "zh": "Classwork 課堂練習（~60 分鐘｜40 分：Q1–Q8 結構題 ＋ Q9–Q16 選擇題）",
+      "en": "Classwork (~60 min | 40 marks: Q1–Q8 conventional + Q9–Q16 MC)"
+     },
+     "conceptCards": [
+      "en9-c1",
+      "en9-c2",
+      "en9-c3",
+      "en9-c4",
+      "en9-c5",
+      "en9-c6"
+     ],
+     "longQuestionIds": [
+      "eph-en09-q1",
+      "eph-en09-q2",
+      "eph-en09-q3",
+      "eph-en09-q4",
+      "eph-en09-q5",
+      "eph-en09-q6",
+      "eph-en09-q7",
+      "eph-en09-q8"
+     ],
+     "mcPages": [
+      [
+       "eph-en09-m1",
+       "eph-en09-m2",
+       "eph-en09-m3"
+      ],
+      [
+       "eph-en09-m4",
+       "eph-en09-m5",
+       "eph-en09-m6"
+      ],
+      [
+       "eph-en09-m7",
+       "eph-en09-m8"
+      ]
+     ]
+    },
+    {
+     "id": "en09-2",
+     "short": {
+      "zh": "家課",
+      "en": "Homework"
+     },
+     "title": {
+      "zh": "Homework 家課練習（~30 分鐘｜24 分：HW Q1–Q3 結構題 ＋ HW Q4–Q9 選擇題）",
+      "en": "Homework (~30 min | 24 marks: HW Q1–Q3 conventional + HW Q4–Q9 MC)"
+     },
+     "conceptCards": [
+      "en9-c7"
+     ],
+     "longQuestionIds": [
+      "eph-en09-q9",
+      "eph-en09-q10",
+      "eph-en09-q11"
+     ],
+     "mcPages": [
+      [
+       "eph-en09-m9",
+       "eph-en09-m10",
+       "eph-en09-m11"
+      ],
+      [
+       "eph-en09-m12",
+       "eph-en09-m13",
+       "eph-en09-m14"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "en06",
    "stage": 1,
    "unit": 0,

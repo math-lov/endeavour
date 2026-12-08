@@ -2457,6 +2457,538 @@
     }
    ],
    "review": null
+  },
+  {
+   "id": "eph-en09-q1",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 1,
+   "code": "CW-Q1",
+   "source": "Classwork Sec. A Q1 · [EPH Skills 11&12.1 — Cyclic Quadrilateral]",
+   "stem": {
+    "en": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at the point $E$. It is given that $BC = CD$, $\\angle ABD = 27^\\circ$ and $\\angle BDC = 70^\\circ$. Find $\\angle CBD$ and $\\angle ADB$.",
+    "zh": "圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。已知 $BC = CD$、$\\angle ABD = 27^\\circ$ 及 $\\angle BDC = 70^\\circ$。求 $\\angle CBD$ 及 $\\angle ADB$。"
+   },
+   "marks": 3,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q2",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 1,
+   "code": "CW-Q2",
+   "source": "Classwork Sec. A Q2 · [EPH Skills 11&12.2 — Angle in Semi-circle & Cyclic Quad.]",
+   "stem": {
+    "en": "In the figure, $AD$ is a diameter of the circle $ABCDE$. $AD$ and $CE$ intersect at the point $F$. It is given that $\\angle ABC = 108^\\circ$. Find $\\angle AEC$ and $\\angle CED$.",
+    "zh": "圖中，$AD$ 為圓 $ABCDE$ 的直徑。$AD$ 與 $CE$ 相交於點 $F$。已知 $\\angle ABC = 108^\\circ$。求 $\\angle AEC$ 及 $\\angle CED$。"
+   },
+   "marks": 3,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q3",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q3",
+   "source": "Classwork Sec. A Q3 · [EPH Skills 11&12.2 — Angle at Centre & Circumference]",
+   "stem": {
+    "en": "In the figure, $O$ is the centre of the semi-circle $ABCD$. $OC$ and $BD$ intersect at $E$. It is given that $\\angle ODB = 35^\\circ$ and $\\angle CBD = 32^\\circ$. Find $\\angle DOE$ and $\\angle BOC$.",
+    "zh": "圖中，$O$ 為半圓 $ABCD$ 的圓心。$OC$ 與 $BD$ 相交於 $E$。已知 $\\angle ODB = 35^\\circ$ 及 $\\angle CBD = 32^\\circ$。求 $\\angle DOE$ 及 $\\angle BOC$。"
+   },
+   "marks": 3,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q4",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q4",
+   "source": "Classwork Sec. A Q4 · [EPH Skills 11&12.3 — Similar Triangles]",
+   "stem": {
+    "en": "In the figure, $PQ$, $QR$, $RS$ and $PS$ are chords of the circle. $PR$ and $QS$ intersect at $T$.",
+    "zh": "圖中，$PQ$、$QR$、$RS$ 及 $PS$ 為圓上的弦。$PR$ 與 $QS$ 相交於 $T$。"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Prove that $\\triangle PQT \\sim \\triangle SRT$.",
+     "zh": "證明 $\\triangle PQT \\sim \\triangle SRT$。",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "en": "If $PT = 9$, $QT = 18$ and $RT = 21$, find $ST$.",
+     "zh": "若 $PT = 9$、$QT = 18$ 及 $RT = 21$，求 $ST$。",
+     "marks": 2
+    }
+   ],
+   "marks": 4,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q5",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q5",
+   "source": "Classwork Sec. A Q5 · [Modified from HKDSE 2023 Paper 1 Q7]",
+   "stem": {
+    "en": "In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. If $\\angle BDC = 30^\\circ$ and $\\angle BEC = 88^\\circ$, find $\\angle ABD$ and $\\angle CBD$.",
+    "zh": "圖中，$AC$ 為圓 $ABCD$ 的直徑。設 $AC$ 與 $BD$ 的交點為 $E$。若 $\\angle BDC = 30^\\circ$ 及 $\\angle BEC = 88^\\circ$，求 $\\angle ABD$ 及 $\\angle CBD$。"
+   },
+   "marks": 4,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q6",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q6",
+   "source": "Classwork Sec. A Q6 · [Modified from HKDSE 2015 Paper 1 Q8]",
+   "stem": {
+    "en": "In the figure, $ABCD$ is a circle. $E$ is a point lying on $BD$ such that $AB = BE$. It is given that $AD = CD$, $\\angle ACD = 32^\\circ$ and $\\angle BAC = 65^\\circ$. Find $\\angle ACB$ and $\\angle DAE$.",
+    "zh": "圖中，$ABCD$ 為一圓。$E$ 為 $BD$ 上的一點使得 $AB = BE$。已知 $AD = CD$、$\\angle ACD = 32^\\circ$ 及 $\\angle BAC = 65^\\circ$。求 $\\angle ACB$ 及 $\\angle DAE$。"
+   },
+   "marks": 5,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q7",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "CW-Q7",
+   "source": "Classwork Sec. A Q7 · [Modified from HKDSE 2018 Paper 1 Q8]",
+   "stem": {
+    "en": "In the figure, $ABCDE$ is a circle. It is given that $AB // DC$. $AC$ and $BD$ intersect at the point $F$. Express $x$ and $y$ in terms of $\\theta$.",
+    "zh": "圖中，$ABCDE$ 為一圓。已知 $AB // DC$。$AC$ 與 $BD$ 相交於點 $F$。以 $\\theta$ 表示 $x$ 及 $y$。"
+   },
+   "marks": 5,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q8",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "CW-Q8",
+   "source": "Classwork Sec. A Q8 · [Modified from HKDSE 2012 Paper 1 Q8]",
+   "stem": {
+    "en": "In the figure, $AB$, $BC$, $CD$ and $AD$ are chords of the circle. $AC$ and $BD$ intersect at $E$. It is given that $AE = CE = 12\\text{ cm}$ and $DE = 16\\text{ cm}$.",
+    "zh": "圖中，$AB$、$BC$、$CD$ 及 $AD$ 為圓上的弦。$AC$ 與 $BD$ 相交於 $E$。已知 $AE = CE = 12\\text{ cm}$ 及 $DE = 16\\text{ cm}$。"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Write down a pair of similar triangles in the figure. Also, find $BE$.",
+     "zh": "寫出圖中的一對相似三角形，並求 $BE$。",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "en": "Suppose that $AB = 15\\text{ cm}$. Are $AC$ and $BD$ perpendicular to each other? Explain your answer.",
+     "zh": "假設 $AB = 15\\text{ cm}$。$AC$ 與 $BD$ 是否互相垂直？試解釋你的答案。",
+     "marks": 2
+    }
+   ],
+   "marks": 5,
+   "review": null
+  },
+  {
+   "id": "eph-en09-m1",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 1,
+   "code": "CW-Q9",
+   "source": "Classwork Sec. B Q9 · [HKDSE 2014 Paper 2 Q20]",
+   "stem": {
+    "en": "In the figure, $PR$ is a diameter of the circle $PQRST$. If $\\angle RTS = 26^\\circ$, then $\\angle PQS =$",
+    "zh": "圖中，$PR$ 為圓 $PQRST$ 的直徑。若 $\\angle RTS = 26^\\circ$，則 $\\angle PQS =$"
+   },
+   "options": {
+    "A": "$52^\\circ$",
+    "B": "$64^\\circ$",
+    "C": "$73^\\circ$",
+    "D": "$76^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m2",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q10",
+   "source": "Classwork Sec. B Q10 · [HKDSE Sample Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $O$ is the centre of the circle $ABCDE$. If $\\angle AEB = 50^\\circ$ and $\\text{reflex }\\angle AOD = 240^\\circ$, then $\\angle BCD =$",
+    "zh": "圖中，$O$ 為圓 $ABCDE$ 的圓心。若 $\\angle AEB = 50^\\circ$ 及反角 $\\angle AOD = 240^\\circ$，則 $\\angle BCD =$"
+   },
+   "options": {
+    "A": "$105^\\circ$",
+    "B": "$110^\\circ$",
+    "C": "$115^\\circ$",
+    "D": "$120^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m3",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q11",
+   "source": "Classwork Sec. B Q11 · [HKDSE 2015 Paper 2 Q20]",
+   "stem": {
+    "en": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle ADC = 46^\\circ$ and $AB = BC$, then $\\angle BED =$",
+    "zh": "圖中，$AD$ 為圓 $ABCDE$ 的直徑。若 $\\angle ADC = 46^\\circ$ 及 $AB = BC$，則 $\\angle BED =$"
+   },
+   "options": {
+    "A": "$44^\\circ$",
+    "B": "$46^\\circ$",
+    "C": "$67^\\circ$",
+    "D": "$73^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m4",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q12",
+   "source": "Classwork Sec. B Q12 · [HKDSE 2013 Paper 2 Q19]",
+   "stem": {
+    "en": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at $E$. If $AB = BC$ and $AB // DC$, then $\\angle AED =$",
+    "zh": "圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於 $E$。若 $AB = BC$ 及 $AB // DC$，則 $\\angle AED =$"
+   },
+   "options": {
+    "A": "$66^\\circ$",
+    "B": "$68^\\circ$",
+    "C": "$70^\\circ$",
+    "D": "$72^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m5",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q13",
+   "source": "Classwork Sec. B Q13 · [HKDSE 2017 Paper 2 Q21]",
+   "stem": {
+    "en": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $BC = CD$ and $\\angle BCD = 138^\\circ$, then $\\angle AEC =$",
+    "zh": "圖中，$AD$ 為圓 $ABCDE$ 的直徑。若 $BC = CD$ 及 $\\angle BCD = 138^\\circ$，則 $\\angle AEC =$"
+   },
+   "options": {
+    "A": "$42^\\circ$",
+    "B": "$69^\\circ$",
+    "C": "$74^\\circ$",
+    "D": "$82^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m6",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q14",
+   "source": "Classwork Sec. B Q14 · [HKDSE 2022 Paper 2 Q21]",
+   "stem": {
+    "en": "In the figure, $O$ is the centre of the circle $ABC$. If $\\angle ABO = 30^\\circ$ and $\\angle BOC = 138^\\circ$, then $\\angle ACO =$",
+    "zh": "圖中，$O$ 為圓 $ABC$ 的圓心。若 $\\angle ABO = 30^\\circ$ 及 $\\angle BOC = 138^\\circ$，則 $\\angle ACO =$"
+   },
+   "options": {
+    "A": "$39^\\circ$",
+    "B": "$41^\\circ$",
+    "C": "$48^\\circ$",
+    "D": "$54^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m7",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "CW-Q15",
+   "source": "Classwork Sec. B Q15 · [HKDSE 2024 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $ABCDE$ is a circle. $AC$ and $BD$ are diameters of the circle. Let $F$ be the point of intersection of $BD$ and $CE$. If $\\angle ACB = 44^\\circ$ and $\\angle ACE = 18^\\circ$, then $\\angle BFE =$",
+    "zh": "圖中，$ABCDE$ 為一圓。$AC$ 及 $BD$ 為該圓的直徑。設 $F$ 為 $BD$ 與 $CE$ 的交點。若 $\\angle ACB = 44^\\circ$ 及 $\\angle ACE = 18^\\circ$，則 $\\angle BFE =$"
+   },
+   "options": {
+    "A": "$104^\\circ$",
+    "B": "$106^\\circ$",
+    "C": "$116^\\circ$",
+    "D": "$124^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m8",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "CW-Q16",
+   "source": "Classwork Sec. B Q16 · [HKDSE 2025 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $ABCDE$ is a circle. It is given that $BC // AD$ and $AD$ is the angle bisector of $\\angle CAE$. If $\\angle BAC = \\angle ADE = 30^\\circ$, then $\\angle ACD =$",
+    "zh": "圖中，$ABCDE$ 為一圓。已知 $BC // AD$，且 $AD$ 為 $\\angle CAE$ 的角平分線。若 $\\angle BAC = \\angle ADE = 30^\\circ$，則 $\\angle ACD =$"
+   },
+   "options": {
+    "A": "$40^\\circ$",
+    "B": "$66^\\circ$",
+    "C": "$70^\\circ$",
+    "D": "$74^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-q9",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 1,
+   "code": "HW-Q1",
+   "source": "Homework Sec. A Q1 · [EPH Skills 11&12.1 — Angles in the Same Segment]",
+   "stem": {
+    "en": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at the point $E$. It is given that $AD // BC$ and $\\angle CBD = 28^\\circ$. Find $\\angle AED$.",
+    "zh": "圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。已知 $AD // BC$ 及 $\\angle CBD = 28^\\circ$。求 $\\angle AED$。"
+   },
+   "marks": 3,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q10",
+   "type": "long",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q2",
+   "source": "Homework Sec. A Q2 · [Modified from HKDSE 2019 Paper 1 Q13]",
+   "stem": {
+    "en": "In the figure, $O$ is the centre of the circle $PQRST$. $PS$ is a diameter of the circle. $OS$ and $RT$ intersect at the point $U$. It is given that $\\angle PQR = 124^\\circ$.",
+    "zh": "圖中，$O$ 為圓 $PQRST$ 的圓心。$PS$ 為該圓的直徑。$OS$ 與 $RT$ 相交於點 $U$。已知 $\\angle PQR = 124^\\circ$。"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Find $\\angle STU$.",
+     "zh": "求 $\\angle STU$。",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "en": "Suppose that $OR // TS$ and $OT = 25\\text{ cm}$. Is the perimeter of the sector $OST$ greater than $70\\text{ cm}$? Explain your answer.",
+     "zh": "假設 $OR // TS$ 及 $OT = 25\\text{ cm}$。扇形 $OST$ 的周界是否大於 $70\\text{ cm}$？試解釋你的答案。",
+     "marks": 5
+    }
+   ],
+   "marks": 8,
+   "review": null
+  },
+  {
+   "id": "eph-en09-q11",
+   "type": "long",
+   "topic": "en09",
+   "unit": 12,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q3",
+   "source": "Homework Sec. A Q3 · [Modified from HKDSE 2020 Paper 1 Q18]",
+   "stem": {
+    "en": "In the figure, $P$, $Q$ and $R$ are points lying on a circle. Denote the circle by $C$. $RS$ is the tangent to $C$ at $R$ such that $QPS$ is a straight line.",
+    "zh": "圖中，$P$、$Q$ 及 $R$ 為圓上的點，記該圓為 $C$。$RS$ 為 $C$ 於 $R$ 的切線，使得 $QPS$ 為一條直線。"
+   },
+   "parts": [
+    {
+     "label": "(a)",
+     "en": "Prove that $\\triangle PRS \\sim \\triangle RQS$.",
+     "zh": "證明 $\\triangle PRS \\sim \\triangle RQS$。",
+     "marks": 2
+    },
+    {
+     "label": "(b)(i)",
+     "en": "It is given that $PQ$ is a diameter of $C$. Suppose that $PS = 90\\text{ cm}$ and $RS = 120\\text{ cm}$. Express the circumference of $C$ in terms of $\\pi$.",
+     "zh": "已知 $PQ$ 為 $C$ 的直徑。假設 $PS = 90\\text{ cm}$ 及 $RS = 120\\text{ cm}$。以 $\\pi$ 表示 $C$ 的圓周。",
+     "marks": 2
+    },
+    {
+     "label": "(b)(ii)",
+     "en": "Someone claims that the perimeter of $\\triangle PQR$ exceeds $170\\text{ cm}$. Do you agree? Explain your answer.",
+     "zh": "有人宣稱 $\\triangle PQR$ 的周界超過 $170\\text{ cm}$。你是否同意？試解釋你的答案。",
+     "marks": 3
+    }
+   ],
+   "marks": 7,
+   "review": null
+  },
+  {
+   "id": "eph-en09-m9",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "HW-Q4",
+   "source": "Homework Sec. B Q4 · [HKDSE 2016 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $OABC$ is a rhombus. $O$ is the centre of the circle $ACD$ and $BCD$ is a straight line. $OC$ and $AD$ intersect at $E$. If $\\angle OCB = 130^\\circ$, then $\\angle CED =$",
+    "zh": "圖中，$OABC$ 為一菱形。$O$ 為圓 $ACD$ 的圓心，且 $BCD$ 為一條直線。$OC$ 與 $AD$ 相交於 $E$。若 $\\angle OCB = 130^\\circ$，則 $\\angle CED =$"
+   },
+   "options": {
+    "A": "$100^\\circ$",
+    "B": "$105^\\circ$",
+    "C": "$110^\\circ$",
+    "D": "$115^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m10",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 2,
+   "code": "HW-Q5",
+   "source": "Homework Sec. B Q5 · [HKDSE 2018 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $ABCD$ is a circle. $BC$ produced and $AD$ produced meet at the point $E$. It is given that $AC = CE$, $\\angle ABD = 44^\\circ$ and $\\angle BAC = 40^\\circ$. Find $\\angle DEC$.",
+    "zh": "圖中，$ABCD$ 為一圓。$BC$ 的延線與 $AD$ 的延線相交於點 $E$。已知 $AC = CE$、$\\angle ABD = 44^\\circ$ 及 $\\angle BAC = 40^\\circ$。求 $\\angle DEC$。"
+   },
+   "options": {
+    "A": "$32^\\circ$",
+    "B": "$42^\\circ$",
+    "C": "$46^\\circ$",
+    "D": "$50^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m11",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q6",
+   "source": "Homework Sec. B Q6 · [HKDSE 2021 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $ABCDE$ is a circle. If $AD = CE$, $\\angle ABC = 110^\\circ$ and $\\angle DCE = 12^\\circ$, then $\\angle CAD =$",
+    "zh": "圖中，$ABCDE$ 為一圓。若 $AD = CE$、$\\angle ABC = 110^\\circ$ 及 $\\angle DCE = 12^\\circ$，則 $\\angle CAD =$"
+   },
+   "options": {
+    "A": "$46^\\circ$",
+    "B": "$49^\\circ$",
+    "C": "$51^\\circ$",
+    "D": "$55^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m12",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q7",
+   "source": "Homework Sec. B Q7 · [HKDSE 2023 Paper 2 Q22]",
+   "stem": {
+    "en": "The figure shows the cyclic quadrilateral $ABCD$, where $BC = CD$. $AB$ produced and $DC$ produced meet at the point $E$ while $AD$ produced and $BC$ produced meet at the point $F$. If $\\angle AED = 54^\\circ$ and $\\angle AFB = 42^\\circ$, then $\\angle ADB =$",
+    "zh": "圖中所示為圓內接四邊形 $ABCD$，其中 $BC = CD$。$AB$ 的延線與 $DC$ 的延線相交於點 $E$，而 $AD$ 的延線與 $BC$ 的延線相交於點 $F$。若 $\\angle AED = 54^\\circ$ 及 $\\angle AFB = 42^\\circ$，則 $\\angle ADB =$"
+   },
+   "options": {
+    "A": "$63^\\circ$",
+    "B": "$65^\\circ$",
+    "C": "$71^\\circ$",
+    "D": "$76^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m13",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q8",
+   "source": "Homework Sec. B Q8 · [HKDSE 2025 Paper 2 Q22]",
+   "stem": {
+    "en": "In the figure, $ABCDE$ is a circle. It is given that $AB // EC$ and $CE$ is the angle bisector of $\\angle ACD$. If $\\angle ACB = 36^\\circ$ and $\\angle CED = 30^\\circ$, then $\\angle AEC =$",
+    "zh": "圖中，$ABCDE$ 為一圓。已知 $AB // EC$，且 $CE$ 為 $\\angle ACD$ 的角平分線。若 $\\angle ACB = 36^\\circ$ 及 $\\angle CED = 30^\\circ$，則 $\\angle AEC =$"
+   },
+   "options": {
+    "A": "$68^\\circ$",
+    "B": "$70^\\circ$",
+    "C": "$72^\\circ$",
+    "D": "$74^\\circ$"
+   },
+   "review": null
+  },
+  {
+   "id": "eph-en09-m14",
+   "type": "mc",
+   "topic": "en09",
+   "unit": 11,
+   "subtopic": "basic-properties-of-circles",
+   "difficulty": 3,
+   "code": "HW-Q9",
+   "source": "Homework Sec. B Q9 · [HKDSE 2026 Paper 2 Q25]",
+   "stem": {
+    "en": "In the figure, $O$ is the centre of the circle $ABCD$. $AC$ and $OD$ intersect at the point $E$. If $\\angle DOC = 96^\\circ$ and $\\angle DEC = 106^\\circ$, then $\\angle DBA =$",
+    "zh": "圖中，$O$ 為圓 $ABCD$ 的圓心。$AC$ 與 $OD$ 相交於點 $E$。若 $\\angle DOC = 96^\\circ$ 及 $\\angle DEC = 106^\\circ$，則 $\\angle DBA =$"
+   },
+   "options": {
+    "A": "$10^\\circ$",
+    "B": "$20^\\circ$",
+    "C": "$26^\\circ$",
+    "D": "$32^\\circ$"
+   },
+   "review": null
   }
  ]
 }

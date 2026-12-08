@@ -1,0 +1,6777 @@
+{
+ "questions": {
+  "eph-en09-q1": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "D": {
+     "at": 90
+    },
+    "A": {
+     "at": 144
+    },
+    "B": {
+     "at": 170
+    },
+    "C": {
+     "at": 310
+    },
+    "E": {
+     "cross": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      0,
+      -14
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "在 $\\triangle BCD$ 中，因 $BC = CD$，底角相等：$\\angle CBD = \\angle BDC = 70^\\circ$。",
+     "en": "In $\\triangle BCD$, $BC = CD$ gives equal base angles: $\\angle CBD = \\angle BDC = 70^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "C",
+       "D",
+       "70°",
+       "claim",
+       24
+      ]
+     ],
+     "ref": "(base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle CBD = \\angle BDC = 70^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "由 $\\triangle BCD$ 內角和求頂角：$\\angle BCD = 180^\\circ - 70^\\circ - 70^\\circ = 40^\\circ$。",
+     "en": "Use the angle sum of $\\triangle BCD$: $\\angle BCD = 180^\\circ - 70^\\circ - 70^\\circ = 40^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "B",
+       "D",
+       "40°",
+       "claim",
+       26
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle BCD = 180^\\circ - 70^\\circ - 70^\\circ = 40^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形 $ABCD$ 對角互補：$\\angle BAD = 180^\\circ - 40^\\circ = 140^\\circ$。",
+     "en": "Opposite angles of cyclic quad. $ABCD$ are supplementary: $\\angle BAD = 180^\\circ - 40^\\circ = 140^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "140°",
+       "claim",
+       20
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle BAD = 180^\\circ - 40^\\circ = 140^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "最後在 $\\triangle ABD$ 用內角和：$\\angle ADB = 180^\\circ - 140^\\circ - 27^\\circ = 13^\\circ$。",
+     "en": "Finally, by the angle sum of $\\triangle ABD$: $\\angle ADB = 180^\\circ - 140^\\circ - 27^\\circ = 13^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "C",
+       "D",
+       "70°",
+       "claim",
+       24
+      ],
+      [
+       "D",
+       "A",
+       "B",
+       "13°",
+       "accent",
+       42
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle ADB = 180^\\circ - 140^\\circ - 27^\\circ = 13^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠CBD = 70°, ∠ADB = 13°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "B",
+     "C",
+     "D",
+     "∠CBD"
+    ],
+    [
+     "D",
+     "A",
+     "B",
+     "∠ADB"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "B",
+      "C",
+      1
+     ],
+     [
+      "C",
+      "D",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "B",
+      "A",
+      "D",
+      "27°",
+      "given",
+      34
+     ],
+     [
+      "D",
+      "B",
+      "C",
+      "70°",
+      "given",
+      24
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q1: Cyclic quadrilateral ABCD"
+   }
+  },
+  "eph-en09-q2": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 196
+    },
+    "B": {
+     "at": 122
+    },
+    "C": {
+     "at": 52
+    },
+    "D": {
+     "at": 16
+    },
+    "E": {
+     "at": 265
+    },
+    "F": {
+     "cross": [
+      "A",
+      "D",
+      "C",
+      "E"
+     ],
+     "labelOffset": [
+      -13,
+      -8
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "選定圓內接四邊形 $ABCE$，對角互補：$\\angle AEC = 180^\\circ - 108^\\circ = 72^\\circ$。",
+     "en": "In cyclic quadrilateral $ABCE$, opposite angles are supplementary: $\\angle AEC = 180^\\circ - 108^\\circ = 72^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "C",
+       "72°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle AEC = 180^\\circ - 108^\\circ = 72^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "$AD$ 為直徑，半圓上的圓周角是直角：$\\angle AED = 90^\\circ$。",
+     "en": "Since $AD$ is a diameter, the angle in the semi-circle is a right angle: $\\angle AED = 90^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "E",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "D",
+       "90°",
+       "accent",
+       22
+      ]
+     ],
+     "ref": "(∠ in semi-circle)",
+     "mathLines": [
+      "\\angle AED = 90^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "將直角減去 $\\angle AEC$：$\\angle CED = 90^\\circ - 72^\\circ = 18^\\circ$。",
+     "en": "Subtract $\\angle AEC$ from $90^\\circ$: $\\angle CED = 90^\\circ - 72^\\circ = 18^\\circ$.",
+     "arcs": [
+      [
+       "E",
+       "A",
+       "C",
+       "72°",
+       "claim",
+       28
+      ],
+      [
+       "E",
+       "C",
+       "D",
+       "18°",
+       "accent",
+       42
+      ]
+     ],
+     "mathLines": [
+      "\\angle CED = 90^\\circ - 72^\\circ = 18^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠AEC = 72°, ∠CED = 18°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "A",
+     "C",
+     "∠AEC"
+    ],
+    [
+     "E",
+     "C",
+     "D",
+     "∠CED"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "B",
+      "A",
+      "C",
+      "108°",
+      "given",
+      24
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q2: Diameter AD in circle ABCDE"
+   }
+  },
+  "eph-en09-q3": {
+   "cx": 210,
+   "cy": 235,
+   "r": 145,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      0,
+      16
+     ]
+    },
+    "A": {
+     "at": 180
+    },
+    "D": {
+     "at": 0
+    },
+    "B": {
+     "at": 110
+    },
+    "C": {
+     "at": 64
+    },
+    "E": {
+     "cross": [
+      "O",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      12,
+      4
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "D"
+    ],
+    [
+     "O",
+     "B"
+    ],
+    [
+     "O",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "在弧 $CD$ 上，圓心角是圓周角的兩倍：$\\angle DOE = \\angle DOC = 2(32^\\circ) = 64^\\circ$。",
+     "en": "On arc $CD$, the centre angle is twice the circumference angle: $\\angle DOE = 2(32^\\circ) = 64^\\circ$.",
+     "circleArcs": [
+      [
+       "C",
+       "D",
+       "B",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "O",
+       "D",
+       "C",
+       "64°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(∠ at centre twice ∠ at ○ᶜᵉ)",
+     "mathLines": [
+      "\\angle DOE = 2\\angle CBD = 64^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "$OB = OD$ 為半徑，等腰 $\\triangle OBD$ 底角相等：$\\angle OBD = \\angle ODB = 35^\\circ$。",
+     "en": "$OB = OD$ (radii), so base angles of isosceles $\\triangle OBD$ are equal: $\\angle OBD = 35^\\circ$.",
+     "radii": [
+      "B",
+      "D"
+     ],
+     "polygons": [
+      [
+       "O",
+       "B",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "O",
+       "D",
+       "35°",
+       "claim",
+       32
+      ]
+     ],
+     "ref": "(radii of same circle); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle OBD = \\angle ODB = 35^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle OBD$ 用內角和求 $\\angle BOD$：$\\angle BOD = 180^\\circ - 35^\\circ - 35^\\circ = 110^\\circ$。",
+     "en": "By angle sum of $\\triangle OBD$: $\\angle BOD = 180^\\circ - 35^\\circ - 35^\\circ = 110^\\circ$.",
+     "polygons": [
+      [
+       "O",
+       "B",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "O",
+       "B",
+       "D",
+       "110°",
+       "accent",
+       22
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle BOD = 110^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "相減求 $\\angle BOC$：$\\angle BOC = 110^\\circ - 64^\\circ = 46^\\circ$。",
+     "en": "Subtract to find $\\angle BOC$: $\\angle BOC = 110^\\circ - 64^\\circ = 46^\\circ$.",
+     "arcs": [
+      [
+       "O",
+       "D",
+       "C",
+       "64°",
+       "claim",
+       28
+      ],
+      [
+       "O",
+       "B",
+       "C",
+       "46°",
+       "accent",
+       38
+      ]
+     ],
+     "mathLines": [
+      "\\angle BOC = 110^\\circ - 64^\\circ = 46^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠DOE = 64°, ∠BOC = 46°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "O",
+     "D",
+     "C",
+     "∠DOE"
+    ],
+    [
+     "O",
+     "B",
+     "C",
+     "∠BOC"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "D",
+      "O",
+      "B",
+      "35°",
+      "given",
+      34
+     ],
+     [
+      "B",
+      "C",
+      "D",
+      "32°",
+      "given",
+      30
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q3: Semi-circle ABCD"
+   },
+   "semi": [
+    "A",
+    "D",
+    "B"
+   ]
+  },
+  "eph-en09-q4": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "P": {
+     "at": 165
+    },
+    "Q": {
+     "at": 55
+    },
+    "R": {
+     "at": 335
+    },
+    "S": {
+     "at": 210
+    },
+    "T": {
+     "cross": [
+      "P",
+      "R",
+      "Q",
+      "S"
+     ],
+     "labelOffset": [
+      0,
+      16
+     ]
+    }
+   },
+   "segments": [
+    [
+     "P",
+     "Q"
+    ],
+    [
+     "Q",
+     "R"
+    ],
+    [
+     "R",
+     "S"
+    ],
+    [
+     "P",
+     "S"
+    ],
+    [
+     "P",
+     "R"
+    ],
+    [
+     "Q",
+     "S"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "(a) 對着弧 $QR$ 的同弓形圓周角相等：$\\angle QPT = \\angle RST$。",
+     "en": "(a) Angles in the same segment on arc $QR$ are equal: $\\angle QPT = \\angle RST$.",
+     "circleArcs": [
+      [
+       "Q",
+       "R",
+       "P",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "P",
+       "Q",
+       "T",
+       "α",
+       "claim",
+       28
+      ],
+      [
+       "S",
+       "R",
+       "T",
+       "α",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle QPT = \\angle RST"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "(a) 同樣對着弧 $PS$ 的圓周角相等，加上對頂角：$\\triangle PQT \\sim \\triangle SRT$。",
+     "en": "(a) Angles on arc $PS$ and vertically opposite angles at $T$ match, so $\\triangle PQT \\sim \\triangle SRT$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "T"
+      ],
+      [
+       "S",
+       "R",
+       "T"
+      ]
+     ],
+     "arcs": [
+      [
+       "Q",
+       "P",
+       "T",
+       "β",
+       "accent",
+       26
+      ],
+      [
+       "R",
+       "S",
+       "T",
+       "β",
+       "accent",
+       26
+      ],
+      [
+       "T",
+       "P",
+       "Q",
+       "γ",
+       "given",
+       20
+      ],
+      [
+       "T",
+       "S",
+       "R",
+       "γ",
+       "given",
+       20
+      ]
+     ],
+     "ref": "(∠s in the same segment); (vert. opp. ∠s); (AAA)",
+     "mathLines": [
+      "\\angle PQT = \\angle SRT",
+      "\\angle PTQ = \\angle STR",
+      "\\therefore \\triangle PQT \\sim \\triangle SRT"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "(b) 標出已知邊長並寫出相似三角形對應邊比例：$\\frac{ST}{PT} = \\frac{RT}{QT}$。",
+     "en": "(b) Label the given lengths and match corresponding sides: $\\frac{ST}{PT} = \\frac{RT}{QT}$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "T"
+      ],
+      [
+       "S",
+       "R",
+       "T"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "P",
+        "T"
+       ],
+       "text": "9",
+       "id": "PT",
+       "dx": -4,
+       "dy": -12,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "Q",
+        "T"
+       ],
+       "text": "18",
+       "id": "QT",
+       "dx": -12,
+       "dy": -8,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "R",
+        "T"
+       ],
+       "text": "21",
+       "id": "RT",
+       "dx": 8,
+       "dy": -10,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "S",
+        "T"
+       ],
+       "text": "ST = ?",
+       "id": "ST",
+       "dx": 6,
+       "dy": 15,
+       "colour": "claim"
+      }
+     ],
+     "ref": "(corr. sides, ~ △s)",
+     "mathLines": [
+      "\\frac{ST}{PT} = \\frac{RT}{QT}"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "(b) 代入 $PT = 9$、$QT = 18$、$RT = 21$ 求得：$ST = 10.5$。",
+     "en": "(b) Substitute $PT = 9$, $QT = 18$, $RT = 21$: $ST = 10.5$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "T"
+      ],
+      [
+       "S",
+       "R",
+       "T"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "S",
+        "T"
+       ],
+       "text": "ST = 10.5",
+       "id": "ST",
+       "dx": 8,
+       "dy": 16,
+       "colour": "claim"
+      }
+     ],
+     "mathLines": [
+      "\\frac{ST}{9} = \\frac{21}{18} \\implies ST = 10.5"
+     ],
+     "final": true,
+     "answer": "△PQT ~ △SRT; ST = 10.5",
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    }
+   ],
+   "goal": [],
+   "givens": {},
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q4: Similar triangles PQT and SRT"
+   },
+   "replaceSolvedGivens": true
+  },
+  "eph-en09-q5": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 195
+    },
+    "C": {
+     "at": 15
+    },
+    "B": {
+     "at": 75
+    },
+    "D": {
+     "at": 311
+    },
+    "E": {
+     "cross": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      6,
+      16
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "同弓形內圓周角相等，將 $30^\\circ$ 移至 $\\angle BAC$：$\\angle BAC = \\angle BDC = 30^\\circ$。",
+     "en": "Angles in the same segment on arc $BC$ are equal: $\\angle BAC = \\angle BDC = 30^\\circ$.",
+     "circleArcs": [
+      [
+       "B",
+       "C",
+       "A",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "C",
+       "30°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle BAC = \\angle BDC = 30^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "利用 $\\triangle ABE$ 的外角 $\\angle BEC = 88^\\circ$ 求 $\\angle ABD$：$\\angle ABD = 88^\\circ - 30^\\circ = 58^\\circ$。",
+     "en": "Use exterior angle $\\angle BEC = 88^\\circ$ of $\\triangle ABE$: $\\angle ABD = 88^\\circ - 30^\\circ = 58^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "58°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(ext. ∠ of △)",
+     "mathLines": [
+      "\\angle ABD = 88^\\circ - 30^\\circ = 58^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "$AC$ 為直徑，故半圓上的圓周角是直角：$\\angle ABC = 90^\\circ$。",
+     "en": "Since $AC$ is a diameter, the angle in the semi-circle is $90^\\circ$: $\\angle ABC = 90^\\circ$.",
+     "arcs": [
+      [
+       "B",
+       "A",
+       "C",
+       "90°",
+       "accent",
+       22
+      ]
+     ],
+     "ref": "(∠ in semi-circle)",
+     "mathLines": [
+      "\\angle ABC = 90^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "由 $90^\\circ$ 減去 $\\angle ABD$ 求 $\\angle CBD$：$\\angle CBD = 90^\\circ - 58^\\circ = 32^\\circ$。",
+     "en": "Subtract $\\angle ABD$ from $90^\\circ$: $\\angle CBD = 90^\\circ - 58^\\circ = 32^\\circ$.",
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "58°",
+       "claim",
+       28
+      ],
+      [
+       "B",
+       "C",
+       "D",
+       "32°",
+       "accent",
+       42
+      ]
+     ],
+     "mathLines": [
+      "\\angle CBD = 90^\\circ - 58^\\circ = 32^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠ABD = 58°, ∠CBD = 32°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "B",
+     "A",
+     "D",
+     "∠ABD"
+    ],
+    [
+     "B",
+     "C",
+     "D",
+     "∠CBD"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "D",
+      "B",
+      "C",
+      "30°",
+      "given",
+      28
+     ],
+     [
+      "E",
+      "B",
+      "C",
+      "88°",
+      "given",
+      22
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q5: Diameter AC and intersecting chords"
+   }
+  },
+  "eph-en09-q6": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 120
+    },
+    "B": {
+     "at": 222
+    },
+    "C": {
+     "at": 352
+    },
+    "D": {
+     "at": 56
+    },
+    "E": {
+     "between": [
+      "B",
+      "D",
+      0.783
+     ],
+     "labelOffset": [
+      12,
+      8
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ],
+    [
+     "A",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "在等腰 $\\triangle ACD$ 中（$AD = CD$），先求頂角：$\\angle ADC = 180^\\circ - 32^\\circ - 32^\\circ = 116^\\circ$。",
+     "en": "In isosceles $\\triangle ACD$ ($AD = CD$), find $\\angle ADC$: $\\angle ADC = 180^\\circ - 32^\\circ - 32^\\circ = 116^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "32°",
+       "claim",
+       26
+      ],
+      [
+       "D",
+       "A",
+       "C",
+       "116°",
+       "claim",
+       20
+      ]
+     ],
+     "ref": "(base ∠s, isos. △); (∠ sum of △)",
+     "mathLines": [
+      "\\angle CAD = 32^\\circ",
+      "\\angle ADC = 116^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形 $ABCD$ 對角互補，再求 $\\angle ACB$：$\\angle ABC = 64^\\circ,\\ \\angle ACB = 51^\\circ$。",
+     "en": "Use cyclic quad. $ABCD$ and angle sum of $\\triangle ABC$: $\\angle ABC = 64^\\circ,\\ \\angle ACB = 51^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "C",
+       "64°",
+       "claim",
+       26
+      ],
+      [
+       "C",
+       "A",
+       "B",
+       "51°",
+       "accent",
+       32
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.); (∠ sum of △)",
+     "mathLines": [
+      "\\angle ABC = 180^\\circ - 116^\\circ = 64^\\circ",
+      "\\angle ACB = 180^\\circ - 65^\\circ - 64^\\circ = 51^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形得 $\\angle ABD = 32^\\circ$；在等腰 $\\triangle ABE$（$AB=BE$）：$\\angle BAE = \\frac{180^\\circ - 32^\\circ}{2} = 74^\\circ$。",
+     "en": "By same segment, $\\angle ABD = 32^\\circ$; in isosceles $\\triangle ABE$ ($AB=BE$): $\\angle BAE = 74^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "32°",
+       "claim",
+       40
+      ],
+      [
+       "A",
+       "B",
+       "E",
+       "74°",
+       "claim",
+       48,
+       "",
+       [
+        10,
+        6
+       ]
+      ]
+     ],
+     "ref": "(∠s in the same segment); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle ABD = 32^\\circ",
+      "\\angle BAE = 74^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "相減求 $\\angle DAE$：$\\angle DAE = (65^\\circ + 32^\\circ) - 74^\\circ = 23^\\circ$。",
+     "en": "Subtract to find $\\angle DAE$: $\\angle DAE = (65^\\circ + 32^\\circ) - 74^\\circ = 23^\\circ$.",
+     "arcs": [
+      [
+       "C",
+       "A",
+       "B",
+       "51°",
+       "accent",
+       32
+      ],
+      [
+       "A",
+       "D",
+       "E",
+       "23°",
+       "accent",
+       44
+      ]
+     ],
+     "mathLines": [
+      "\\angle DAE = 97^\\circ - 74^\\circ = 23^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠ACB = 51°, ∠DAE = 23°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "C",
+     "A",
+     "B",
+     "∠ACB"
+    ],
+    [
+     "A",
+     "D",
+     "E",
+     "∠DAE",
+     "goal",
+     52
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "D",
+      1
+     ],
+     [
+      "C",
+      "D",
+      1
+     ],
+     [
+      "A",
+      "B",
+      2
+     ],
+     [
+      "B",
+      "E",
+      2
+     ]
+    ],
+    "arcs": [
+     [
+      "A",
+      "B",
+      "C",
+      "65°",
+      "given",
+      22
+     ],
+     [
+      "C",
+      "A",
+      "D",
+      "32°",
+      "given",
+      28
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q6: Circle ABCD with AB = BE and AD = CD"
+   }
+  },
+  "eph-en09-q7": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 130
+    },
+    "B": {
+     "at": 230
+    },
+    "C": {
+     "at": 310
+    },
+    "D": {
+     "at": 50
+    },
+    "E": {
+     "at": 88
+    },
+    "F": {
+     "cross": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      -14,
+      4
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "在圓內接四邊形 $ABDE$ 中，對角互補：$x = 180^\\circ - \\theta$。",
+     "en": "In cyclic quadrilateral $ABDE$, opposite angles are supplementary: $x = 180^\\circ - \\theta$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "180° − θ",
+       "claim",
+       36,
+       "",
+       [
+        14,
+        -4
+       ]
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "x = 180^\\circ - \\theta"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "由 $AB // DC$ 的內錯角得 $\\angle BDC = x$：$\\angle BDC = \\angle ABD = x$。",
+     "en": "By alternate angles ($AB // DC$), $\\angle BDC = x$: $\\angle BDC = \\angle ABD = x$.",
+     "arcs": [
+      [
+       "D",
+       "B",
+       "C",
+       "x",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(alt. ∠s, AB // DC)",
+     "mathLines": [
+      "\\angle BDC = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "由同弓形內圓周角得 $\\angle ACD = x$：$\\angle ACD = \\angle ABD = x$。",
+     "en": "By angles in the same segment on arc $AD$: $\\angle ACD = \\angle ABD = x$.",
+     "circleArcs": [
+      [
+       "A",
+       "D",
+       "B",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "A",
+       "D",
+       "x",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle ACD = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle CFD$ 用三角形內角和求 $y$：$y = 180^\\circ - 2(180^\\circ - \\theta) = 2\\theta - 180^\\circ$。",
+     "en": "By the angle sum of $\\triangle CFD$: $y = 180^\\circ - 2(180^\\circ - \\theta) = 2\\theta - 180^\\circ$.",
+     "polygons": [
+      [
+       "C",
+       "F",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "F",
+       "C",
+       "D",
+       "2θ − 180°",
+       "accent",
+       24,
+       "",
+       [
+        22,
+        0
+       ]
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "y = 180^\\circ - 2x = 2\\theta - 180^\\circ"
+     ],
+     "final": true,
+     "answer": "x = 180° − θ, y = 2θ − 180°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    }
+   ],
+   "goal": [],
+   "givens": {
+    "parallel": [
+     [
+      "A",
+      "B",
+      0.5,
+      1
+     ],
+     [
+      "D",
+      "C",
+      0.5,
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "E",
+      "A",
+      "D",
+      "θ",
+      "given",
+      22
+     ],
+     [
+      "B",
+      "A",
+      "D",
+      "x",
+      "given",
+      34
+     ],
+     [
+      "F",
+      "C",
+      "D",
+      "y",
+      "given",
+      22
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q7: Express x and y in terms of theta"
+   },
+   "replaceSolvedGivens": true
+  },
+  "eph-en09-q8": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "B": {
+     "at": 65
+    },
+    "D": {
+     "at": 245
+    },
+    "A": {
+     "at": 138.74
+    },
+    "C": {
+     "at": 351.26
+    },
+    "E": {
+     "between": [
+      "D",
+      "B",
+      0.64
+     ],
+     "labelOffset": [
+      -13,
+      10
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "(a) 由同弓形角及對頂角證相似：$\\triangle ABE \\sim \\triangle DCE$。",
+     "en": "(a) By angles in the same segment and vertically opposite angles: $\\triangle ABE \\sim \\triangle DCE$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ],
+      [
+       "D",
+       "C",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "E",
+       "α",
+       "claim",
+       24
+      ],
+      [
+       "D",
+       "C",
+       "E",
+       "α",
+       "claim",
+       24
+      ],
+      [
+       "B",
+       "A",
+       "E",
+       "β",
+       "accent",
+       24
+      ],
+      [
+       "C",
+       "D",
+       "E",
+       "β",
+       "accent",
+       24
+      ]
+     ],
+     "ref": "(∠s in the same segment); (vert. opp. ∠s); (AAA)",
+     "mathLines": [
+      "\\triangle ABE \\sim \\triangle DCE"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "(a) 由對應邊比例求 $BE$：$\\frac{BE}{12} = \\frac{12}{16} \\implies BE = 9\\text{ cm}$。",
+     "en": "(a) Corresponding sides give $BE$: $\\frac{BE}{12} = \\frac{12}{16} \\implies BE = 9\\text{ cm}$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ],
+      [
+       "D",
+       "C",
+       "E"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "B",
+        "E"
+       ],
+       "text": "BE = 9 cm",
+       "id": "BE",
+       "dx": 22,
+       "dy": 2,
+       "colour": "claim"
+      }
+     ],
+     "ref": "(corr. sides, ~ △s)",
+     "mathLines": [
+      "BE = \\frac{12 \\times 12}{16} = 9\\text{ cm}"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "(b) 加上 $AB = 15\\text{ cm}$，檢驗 $\\triangle ABE$ 三邊：$12^{2} + 9^{2} = 225 = 15^{2}$。",
+     "en": "(b) Given $AB = 15\\text{ cm}$, test $\\triangle ABE$: $12^{2} + 9^{2} = 225 = 15^{2}$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "A",
+        "B"
+       ],
+       "text": "15 cm",
+       "id": "AB",
+       "dx": -12,
+       "dy": -14,
+       "colour": "given"
+      }
+     ],
+     "mathLines": [
+      "AE^{2} + BE^{2} = 12^{2} + 9^{2} = 225 = AB^{2}"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "(b) 由畢氏定理逆定理得直角，故互相垂直：$\\angle AEB = 90^\\circ$。",
+     "en": "(b) By the converse of Pythagoras' theorem, $AC$ and $BD$ are perpendicular: $\\angle AEB = 90^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "B",
+       "90°",
+       "accent",
+       20
+      ]
+     ],
+     "ref": "(converse of Pyth. theorem)",
+     "mathLines": [
+      "\\therefore \\angle AEB = 90^\\circ \\text{ (Yes, } AC \\perp BD\\text{)}"
+     ],
+     "final": true,
+     "answer": "BE = 9 cm; Yes (AC ⊥ BD)",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [],
+   "givens": {
+    "segmentLabels": [
+     {
+      "between": [
+       "A",
+       "E"
+      ],
+      "text": "12 cm",
+      "id": "AE",
+      "dx": -14,
+      "dy": 12,
+      "colour": "given"
+     },
+     {
+      "between": [
+       "C",
+       "E"
+      ],
+      "text": "12 cm",
+      "id": "CE",
+      "dx": 14,
+      "dy": 12,
+      "colour": "given"
+     },
+     {
+      "between": [
+       "D",
+       "E"
+      ],
+      "text": "16 cm",
+      "id": "DE",
+      "dx": 18,
+      "dy": 6,
+      "colour": "given"
+     }
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q8: Similar triangles and converse of Pythagoras"
+   }
+  },
+  "eph-en09-m1": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "P": {
+     "at": 95
+    },
+    "R": {
+     "at": 275
+    },
+    "S": {
+     "at": 327
+    },
+    "T": {
+     "at": 50
+    },
+    "Q": {
+     "at": 215
+    }
+   },
+   "segments": [
+    [
+     "P",
+     "Q"
+    ],
+    [
+     "Q",
+     "R"
+    ],
+    [
+     "R",
+     "S"
+    ],
+    [
+     "S",
+     "T"
+    ],
+    [
+     "T",
+     "P"
+    ],
+    [
+     "P",
+     "R"
+    ],
+    [
+     "Q",
+     "S"
+    ],
+    [
+     "R",
+     "T"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "$PR$ 為直徑，半圓上的圓周角是直角：$\\angle PTR = 90^\\circ$。",
+     "en": "Since $PR$ is a diameter, the angle in the semi-circle is $90^\\circ$: $\\angle PTR = 90^\\circ$.",
+     "polygons": [
+      [
+       "P",
+       "T",
+       "R"
+      ]
+     ],
+     "arcs": [
+      [
+       "T",
+       "P",
+       "R",
+       "90°",
+       "claim",
+       22
+      ]
+     ],
+     "ref": "(∠ in semi-circle)",
+     "mathLines": [
+      "\\angle PTR = 90^\\circ"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "將 $\\angle PTR$ 與 $\\angle RTS$ 相加求 $\\angle PTS$：$\\angle PTS = 90^\\circ + 26^\\circ = 116^\\circ$。",
+     "en": "Add $\\angle PTR$ and $\\angle RTS$: $\\angle PTS = 90^\\circ + 26^\\circ = 116^\\circ$.",
+     "arcs": [
+      [
+       "T",
+       "P",
+       "S",
+       "116°",
+       "claim",
+       28
+      ]
+     ],
+     "mathLines": [
+      "\\angle PTS = 90^\\circ + 26^\\circ = 116^\\circ"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形 $PQST$ 對角互補：$\\angle PQS = 180^\\circ - 116^\\circ = 64^\\circ$。",
+     "en": "Opposite angles of cyclic quad. $PQST$ are supplementary: $\\angle PQS = 180^\\circ - 116^\\circ = 64^\\circ$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "S",
+       "T"
+      ]
+     ],
+     "arcs": [
+      [
+       "Q",
+       "P",
+       "S",
+       "64°",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle PQS = 180^\\circ - 116^\\circ = 64^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 64°",
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "Q",
+     "P",
+     "S",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "T",
+      "R",
+      "S",
+      "26°",
+      "given",
+      30
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q9: Diameter PR in circle PQRST"
+   }
+  },
+  "eph-en09-m2": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      12,
+      -10
+     ]
+    },
+    "A": {
+     "at": 210
+    },
+    "B": {
+     "at": 110
+    },
+    "C": {
+     "at": 50
+    },
+    "D": {
+     "at": 330
+    },
+    "E": {
+     "at": 270
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "O",
+     "A"
+    ],
+    [
+     "O",
+     "D"
+    ],
+    [
+     "B",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "反角 $\\angle AOD = 240^\\circ$ 與 $\\angle AED$ 對着優弧 $ABCD$：$\\angle AED = \\frac{1}{2}(240^\\circ) = 120^\\circ$。",
+     "en": "Reflex $\\angle AOD = 240^\\circ$ and $\\angle AED$ stand on major arc $ABCD$: $\\angle AED = \\frac{1}{2}(240^\\circ) = 120^\\circ$.",
+     "circleArcs": [
+      [
+       "A",
+       "D",
+       "E",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "D",
+       "120°",
+       "claim",
+       22
+      ]
+     ],
+     "ref": "(∠ at centre twice ∠ at ○ᶜᵉ)",
+     "mathLines": [
+      "\\angle AED = \\frac{1}{2}(240^\\circ) = 120^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "減去 $\\angle AEB = 50^\\circ$ 得 $\\angle BED$：$\\angle BED = 120^\\circ - 50^\\circ = 70^\\circ$。",
+     "en": "Subtract $\\angle AEB = 50^\\circ$: $\\angle BED = 120^\\circ - 50^\\circ = 70^\\circ$.",
+     "arcs": [
+      [
+       "E",
+       "B",
+       "D",
+       "70°",
+       "claim",
+       32
+      ]
+     ],
+     "mathLines": [
+      "\\angle BED = 120^\\circ - 50^\\circ = 70^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形 $BCDE$ 對角互補：$\\angle BCD = 180^\\circ - 70^\\circ = 110^\\circ$。",
+     "en": "In cyclic quad. $BCDE$, opposite angles add to $180^\\circ$: $\\angle BCD = 180^\\circ - 70^\\circ = 110^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "B",
+       "D",
+       "110°",
+       "accent",
+       26
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle BCD = 180^\\circ - 70^\\circ = 110^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 110°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "C",
+     "B",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "E",
+      "A",
+      "B",
+      "50°",
+      "given",
+      28
+     ],
+     [
+      "O",
+      "A",
+      "D",
+      "240°",
+      "given",
+      22,
+      "reflex"
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q10: Reflex angle AOD = 240 degrees"
+   }
+  },
+  "eph-en09-m3": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 180
+    },
+    "D": {
+     "at": 0
+    },
+    "C": {
+     "at": 88
+    },
+    "B": {
+     "at": 134
+    },
+    "E": {
+     "at": 265
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "B",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "連輔助線 $AC$。因 $AD$ 是直徑，半圓直角給出 $\\angle CAD$：$\\angle ACD = 90^\\circ,\\ \\angle CAD = 44^\\circ$。",
+     "en": "Join $AC$. Diameter $AD$ gives $\\angle ACD = 90^\\circ$, so $\\angle CAD = 44^\\circ$.",
+     "lines": [
+      [
+       "A",
+       "C",
+       "ink"
+      ]
+     ],
+     "polygons": [
+      [
+       "A",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "A",
+       "D",
+       "90°",
+       "claim",
+       22
+      ],
+      [
+       "A",
+       "C",
+       "D",
+       "44°",
+       "claim",
+       32
+      ]
+     ],
+     "ref": "(∠ in semi-circle); (∠ sum of △)",
+     "mathLines": [
+      "\\angle ACD = 90^\\circ",
+      "\\angle CAD = 44^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "由 $ABCD$ 對角互補與 $AB = BC$ 求 $\\angle BAC$：$\\angle ABC = 134^\\circ,\\ \\angle BAC = 23^\\circ$。",
+     "en": "Cyclic quad. $ABCD$ gives $\\angle ABC = 134^\\circ$, and $AB = BC$ gives $\\angle BAC = 23^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "C",
+       "134°",
+       "claim",
+       20
+      ],
+      [
+       "A",
+       "B",
+       "C",
+       "23°",
+       "claim",
+       44
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle ABC = 134^\\circ",
+      "\\angle BAC = 23^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "由同弓形圓周角得 $\\angle BED$：$\\angle BED = \\angle BAD = 23^\\circ + 44^\\circ = 67^\\circ$。",
+     "en": "By angles in the same segment on arc $BCD$: $\\angle BED = \\angle BAD = 23^\\circ + 44^\\circ = 67^\\circ$.",
+     "circleArcs": [
+      [
+       "B",
+       "D",
+       "E",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "67°",
+       "accent",
+       26
+      ],
+      [
+       "E",
+       "B",
+       "D",
+       "67°",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle BED = \\angle BAD = 67^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "C: 67°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "B",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "B",
+      1
+     ],
+     [
+      "B",
+      "C",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "D",
+      "A",
+      "C",
+      "46°",
+      "given",
+      28
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q11: Diameter AD and AB = BC"
+   }
+  },
+  "eph-en09-m4": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "D": {
+     "at": 176
+    },
+    "A": {
+     "at": 244
+    },
+    "B": {
+     "at": 312
+    },
+    "C": {
+     "at": 20
+    },
+    "E": {
+     "cross": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      -6,
+      -14
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "設 $\\angle BAC = x$。因 $AB = BC$ 且 $AB // DC$，故 $\\angle BCA = \\angle ACD = x$。",
+     "en": "Let $\\angle BAC = x$. Since $AB = BC$ and $AB // DC$, $\\angle BCA = \\angle ACD = x$.",
+     "arcs": [
+      [
+       "A",
+       "B",
+       "C",
+       "x",
+       "claim",
+       30
+      ],
+      [
+       "C",
+       "A",
+       "B",
+       "x",
+       "claim",
+       28
+      ],
+      [
+       "C",
+       "A",
+       "D",
+       "x",
+       "accent",
+       42
+      ]
+     ],
+     "ref": "(base ∠s, isos. △); (alt. ∠s, AB // DC)",
+     "mathLines": [
+      "\\angle BAC = \\angle BCA = \\angle ACD = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形得 $\\angle BDC = x$；在 $\\triangle BCD$ 解 $x$：$x + 78^\\circ + 2x = 180^\\circ \\implies x = 34^\\circ$。",
+     "en": "Same segment gives $\\angle BDC = x$; in $\\triangle BCD$: $x + 78^\\circ + 2x = 180^\\circ \\implies x = 34^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "D",
+       "B",
+       "C",
+       "34°",
+       "claim",
+       30
+      ]
+     ],
+     "ref": "(∠s in the same segment); (∠ sum of △)",
+     "mathLines": [
+      "3x + 78^\\circ = 180^\\circ \\implies x = 34^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形得 $\\angle ABD = 34^\\circ$，由 $\\triangle ABE$ 外角得 $\\angle AED$：$\\angle AED = 34^\\circ + 34^\\circ = 68^\\circ$。",
+     "en": "Same segment gives $\\angle ABD = 34^\\circ$, so exterior angle of $\\triangle ABE$ is $34^\\circ + 34^\\circ = 68^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "34°",
+       "claim",
+       34
+      ],
+      [
+       "E",
+       "A",
+       "D",
+       "68°",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(∠s in the same segment); (ext. ∠ of △)",
+     "mathLines": [
+      "\\angle AED = 34^\\circ + 34^\\circ = 68^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 68°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "A",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "B",
+      1
+     ],
+     [
+      "B",
+      "C",
+      1
+     ]
+    ],
+    "parallel": [
+     [
+      "A",
+      "B",
+      0.5,
+      1
+     ],
+     [
+      "D",
+      "C",
+      0.5,
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "B",
+      "C",
+      "D",
+      "78°",
+      "given",
+      26
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q12: Circle ABCD with AB = BC and AB // DC"
+   }
+  },
+  "eph-en09-m5": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 230
+    },
+    "D": {
+     "at": 50
+    },
+    "C": {
+     "at": 92
+    },
+    "B": {
+     "at": 134
+    },
+    "E": {
+     "at": 330
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "C",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "圓內接四邊形 $ABCD$ 對角互補：$\\angle BAD = 180^\\circ - 138^\\circ = 42^\\circ$。",
+     "en": "Opposite angles of cyclic quad. $ABCD$ are supplementary: $\\angle BAD = 180^\\circ - 138^\\circ = 42^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "42°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle BAD = 180^\\circ - 138^\\circ = 42^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "連 $AC$。因 $BC = CD$，兩圓周角相等，平分 $42^\\circ$：$\\angle CAD = \\angle BAC = 21^\\circ$。",
+     "en": "Join $AC$. Equal chords $BC = CD$ bisect $\\angle BAD$: $\\angle CAD = \\angle BAC = 21^\\circ$.",
+     "lines": [
+      [
+       "A",
+       "C",
+       "ink"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "21°",
+       "claim",
+       38
+      ]
+     ],
+     "ref": "(equal chords, equal angles)",
+     "mathLines": [
+      "\\angle CAD = \\frac{42^\\circ}{2} = 21^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "$AD$ 是直徑得 $\\angle ACD = 90^\\circ$，故 $\\angle ADC = 69^\\circ$，同弓形得 $\\angle AEC = 69^\\circ$。",
+     "en": "Diameter $AD$ gives $\\angle ACD = 90^\\circ$, so $\\angle ADC = 69^\\circ$, and same segment gives $\\angle AEC = 69^\\circ$.",
+     "arcs": [
+      [
+       "C",
+       "A",
+       "D",
+       "90°",
+       "claim",
+       22
+      ],
+      [
+       "D",
+       "A",
+       "C",
+       "69°",
+       "claim",
+       28
+      ],
+      [
+       "E",
+       "A",
+       "C",
+       "69°",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(∠ in semi-circle); (∠s in the same segment)",
+     "mathLines": [
+      "\\angle ADC = 69^\\circ",
+      "\\angle AEC = \\angle ADC = 69^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 69°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "A",
+     "C",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "B",
+      "C",
+      1
+     ],
+     [
+      "C",
+      "D",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "C",
+      "B",
+      "D",
+      "138°",
+      "given",
+      22
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q13: Diameter AD and BC = CD"
+   }
+  },
+  "eph-en09-m6": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      6,
+      -12
+     ]
+    },
+    "A": {
+     "at": 45
+    },
+    "B": {
+     "at": 165
+    },
+    "C": {
+     "at": 303
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "O",
+     "B"
+    ],
+    [
+     "O",
+     "C"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "對着弧 $BC$ 的圓周角是圓心角的一半：$\\angle BAC = \\frac{1}{2}(138^\\circ) = 69^\\circ$。",
+     "en": "The angle at the circumference is half the angle at the centre: $\\angle BAC = \\frac{1}{2}(138^\\circ) = 69^\\circ$.",
+     "circleArcs": [
+      [
+       "B",
+       "C",
+       "A",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "C",
+       "69°",
+       "claim",
+       26
+      ]
+     ],
+     "ref": "(∠ at centre twice ∠ at ○ᶜᵉ)",
+     "mathLines": [
+      "\\angle BAC = \\frac{1}{2}(138^\\circ) = 69^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "zh": "連半徑 $OA$，$OA = OB$ 得 $\\angle OAB = 30^\\circ$，故 $\\angle OAC = 69^\\circ - 30^\\circ = 39^\\circ$。",
+     "en": "Join $OA$; $OA = OB$ gives $\\angle OAB = 30^\\circ$, so $\\angle OAC = 69^\\circ - 30^\\circ = 39^\\circ$.",
+     "radii": [
+      "A",
+      "B"
+     ],
+     "polygons": [
+      [
+       "O",
+       "A",
+       "B"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "O",
+       "C",
+       "39°",
+       "claim",
+       34
+      ]
+     ],
+     "ref": "(radii of same circle); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle OAB = 30^\\circ",
+      "\\angle OAC = 39^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "zh": "因 $OA = OC$，等腰 $\\triangle OAC$ 底角相等：$\\angle ACO = \\angle OAC = 39^\\circ$。",
+     "en": "Since $OA = OC$, base angles of isosceles $\\triangle OAC$ are equal: $\\angle ACO = 39^\\circ$.",
+     "radii": [
+      "A",
+      "C"
+     ],
+     "polygons": [
+      [
+       "O",
+       "A",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "A",
+       "O",
+       "39°",
+       "accent",
+       30
+      ]
+     ],
+     "ref": "(base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle ACO = \\angle OAC = 39^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "A: 39°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "C",
+     "A",
+     "O",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "B",
+      "A",
+      "O",
+      "30°",
+      "given",
+      30
+     ],
+     [
+      "O",
+      "B",
+      "C",
+      "138°",
+      "given",
+      22
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q14: Circle ABC with centre O"
+   }
+  },
+  "eph-en09-m7": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true,
+     "labelOffset": [
+      -13,
+      -4
+     ]
+    },
+    "A": {
+     "at": 135
+    },
+    "C": {
+     "at": 315
+    },
+    "B": {
+     "at": 223
+    },
+    "D": {
+     "at": 43
+    },
+    "E": {
+     "at": 99
+    },
+    "F": {
+     "cross": [
+      "B",
+      "D",
+      "C",
+      "E"
+     ],
+     "labelOffset": [
+      12,
+      6
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "兩直徑 $AC$、$BD$ 交於圓心 $O$，$OB = OC$ 得等腰底角：$\\angle DBC = \\angle ACB = 44^\\circ$。",
+     "en": "Diameters $AC$ and $BD$ meet at centre $O$; $OB = OC$ gives $\\angle DBC = \\angle ACB = 44^\\circ$.",
+     "show": [
+      "O"
+     ],
+     "radii": [
+      "B",
+      "C"
+     ],
+     "polygons": [
+      [
+       "O",
+       "B",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "C",
+       "D",
+       "44°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(radii of same circle); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle DBC = \\angle ACB = 44^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "合起兩隻已知角求 $\\angle BCE$：$\\angle BCE = 44^\\circ + 18^\\circ = 62^\\circ$。",
+     "en": "Combine the two angles at $C$: $\\angle BCE = 44^\\circ + 18^\\circ = 62^\\circ$.",
+     "arcs": [
+      [
+       "C",
+       "B",
+       "E",
+       "62°",
+       "claim",
+       48,
+       "",
+       [
+        -8,
+        -6
+       ]
+      ]
+     ],
+     "mathLines": [
+      "\\angle BCE = 44^\\circ + 18^\\circ = 62^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "利用 $\\triangle BCF$ 的外角求 $\\angle BFE$：$\\angle BFE = 44^\\circ + 62^\\circ = 106^\\circ$。",
+     "en": "Use the exterior angle of $\\triangle BCF$: $\\angle BFE = 44^\\circ + 62^\\circ = 106^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "F"
+      ]
+     ],
+     "arcs": [
+      [
+       "F",
+       "B",
+       "E",
+       "106°",
+       "accent",
+       24
+      ]
+     ],
+     "ref": "(ext. ∠ of △)",
+     "mathLines": [
+      "\\angle BFE = 44^\\circ + 62^\\circ = 106^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 106°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "F",
+     "B",
+     "E",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "C",
+      "A",
+      "B",
+      "44°",
+      "given",
+      28
+     ],
+     [
+      "C",
+      "A",
+      "E",
+      "18°",
+      "given",
+      40
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q15: Diameters AC and BD"
+   }
+  },
+  "eph-en09-m8": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 160
+    },
+    "B": {
+     "at": 80
+    },
+    "C": {
+     "at": 20
+    },
+    "D": {
+     "at": 300
+    },
+    "E": {
+     "at": 220
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "設 $\\angle CAD = x$；由角平分線與平行線內錯角得：$\\angle DAE = \\angle ACB = x$。",
+     "en": "Let $\\angle CAD = x$; angle bisector and $BC // AD$ give $\\angle DAE = \\angle ACB = x$.",
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "x",
+       "claim",
+       44
+      ],
+      [
+       "A",
+       "D",
+       "E",
+       "x",
+       "claim",
+       30
+      ],
+      [
+       "C",
+       "A",
+       "B",
+       "x",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(alt. ∠s, BC // AD)",
+     "mathLines": [
+      "\\angle CAD = \\angle DAE = \\angle ACB = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "連 $CE$；由 $\\triangle ABC$ 與四點共圓 $ABCE$ 及同弓形得：$\\angle AED = 30^\\circ + 2x$。",
+     "en": "Join $CE$; cyclic quad. $ABCE$ gives $\\angle AEC = 30^\\circ + x$, and same segment $\\angle CED = x$, so $\\angle AED = 30^\\circ + 2x$.",
+     "lines": [
+      [
+       "C",
+       "E",
+       "ink"
+      ]
+     ],
+     "polygons": [
+      [
+       "A",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "C",
+       "30°+x",
+       "claim",
+       28
+      ],
+      [
+       "E",
+       "C",
+       "D",
+       "x",
+       "accent",
+       34
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.); (∠s in the same segment)",
+     "mathLines": [
+      "\\angle AED = 30^\\circ + 2x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle ADE$ 解出 $x = 40^\\circ$，再由 $ACDE$ 對角互補得：$\\angle ACD = 70^\\circ$。",
+     "en": "In $\\triangle ADE$, $3x + 60^\\circ = 180^\\circ \\implies x = 40^\\circ$; cyclic quad. $ACDE$ gives $\\angle ACD = 70^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "C",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "A",
+       "D",
+       "70°",
+       "accent",
+       26
+      ]
+     ],
+     "ref": "(∠ sum of △); (opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "x = 40^\\circ \\implies \\angle AED = 110^\\circ",
+      "\\angle ACD = 180^\\circ - 110^\\circ = 70^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "C: 70°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "C",
+     "A",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "parallel": [
+     [
+      "B",
+      "C",
+      0.5,
+      1
+     ],
+     [
+      "A",
+      "D",
+      0.5,
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "A",
+      "B",
+      "C",
+      "30°",
+      "given",
+      34
+     ],
+     [
+      "D",
+      "A",
+      "E",
+      "30°",
+      "given",
+      32
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "CW Q16: Circle ABCDE with BC // AD"
+   }
+  },
+  "eph-en09-q9": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "D": {
+     "at": 105
+    },
+    "C": {
+     "at": 49
+    },
+    "B": {
+     "at": 251
+    },
+    "A": {
+     "at": 195
+    },
+    "E": {
+     "cross": [
+      "A",
+      "C",
+      "B",
+      "D"
+     ],
+     "labelOffset": [
+      14,
+      4
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "因為 $AD // BC$，內錯角相等：$\\angle ADB = \\angle CBD = 28^\\circ$。",
+     "en": "Since $AD // BC$, alternate angles are equal: $\\angle ADB = \\angle CBD = 28^\\circ$.",
+     "arcs": [
+      [
+       "D",
+       "A",
+       "B",
+       "28°",
+       "claim",
+       32
+      ]
+     ],
+     "ref": "(alt. ∠s, AD // BC)",
+     "mathLines": [
+      "\\angle ADB = \\angle CBD = 28^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形內的圓周角都對着弧 $CD$：$\\angle CAD = \\angle CBD = 28^\\circ$。",
+     "en": "Angles in the same segment on arc $CD$ are equal: $\\angle CAD = \\angle CBD = 28^\\circ$.",
+     "circleArcs": [
+      [
+       "C",
+       "D",
+       "B",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "28°",
+       "claim",
+       32
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle CAD = \\angle CBD = 28^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle ADE$ 中用三角形內角和求 $\\angle AED$：$\\angle AED = 180^\\circ - 28^\\circ - 28^\\circ = 124^\\circ$。",
+     "en": "By the angle sum of $\\triangle ADE$: $\\angle AED = 180^\\circ - 28^\\circ - 28^\\circ = 124^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "D",
+       "124°",
+       "accent",
+       24
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle AED = 180^\\circ - 28^\\circ - 28^\\circ = 124^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠AED = 124°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "A",
+     "D",
+     "∠AED"
+    ]
+   ],
+   "givens": {
+    "parallel": [
+     [
+      "A",
+      "D",
+      0.5,
+      1
+     ],
+     [
+      "B",
+      "C",
+      0.5,
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "B",
+      "C",
+      "D",
+      "28°",
+      "given",
+      32
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q1: Circle ABCD with AD // BC"
+   }
+  },
+  "eph-en09-q10": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      -13,
+      -6
+     ]
+    },
+    "P": {
+     "at": 90
+    },
+    "S": {
+     "at": 270
+    },
+    "T": {
+     "at": 226
+    },
+    "R": {
+     "at": 338
+    },
+    "Q": {
+     "at": 50
+    },
+    "U": {
+     "cross": [
+      "O",
+      "S",
+      "R",
+      "T"
+     ],
+     "labelOffset": [
+      12,
+      12
+     ]
+    }
+   },
+   "segments": [
+    [
+     "P",
+     "Q"
+    ],
+    [
+     "Q",
+     "R"
+    ],
+    [
+     "R",
+     "S"
+    ],
+    [
+     "S",
+     "T"
+    ],
+    [
+     "T",
+     "P"
+    ],
+    [
+     "P",
+     "S"
+    ],
+    [
+     "O",
+     "R"
+    ],
+    [
+     "O",
+     "T"
+    ],
+    [
+     "R",
+     "T"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "(a) 圓內接四邊形 $PQRT$ 對角互補：$\\angle PTR = 180^\\circ - 124^\\circ = 56^\\circ$。",
+     "en": "(a) Opposite angles of cyclic quad. $PQRT$ are supplementary: $\\angle PTR = 56^\\circ$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "R",
+       "T"
+      ]
+     ],
+     "arcs": [
+      [
+       "T",
+       "P",
+       "R",
+       "56°",
+       "claim",
+       26
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle PTR = 180^\\circ - 124^\\circ = 56^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "zh": "(a) $PS$ 為直徑得 $\\angle PTS = 90^\\circ$，故 $\\angle STU = 90^\\circ - 56^\\circ = 34^\\circ$。",
+     "en": "(a) Diameter $PS$ gives $\\angle PTS = 90^\\circ$, so $\\angle STU = 90^\\circ - 56^\\circ = 34^\\circ$.",
+     "arcs": [
+      [
+       "T",
+       "P",
+       "S",
+       "90°",
+       "claim",
+       20
+      ],
+      [
+       "T",
+       "S",
+       "U",
+       "34°",
+       "accent",
+       34
+      ]
+     ],
+     "ref": "(∠ in semi-circle)",
+     "mathLines": [
+      "\\angle PTS = 90^\\circ",
+      "\\angle STU = 34^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "zh": "(b) 加入 $OR // TS$；由內錯角及半徑 $OT = OR$ 得：$\\angle OTS = 34^\\circ + 34^\\circ = 68^\\circ$。",
+     "en": "(b) With $OR // TS$, alternate angles and radii $OT = OR$ give $\\angle OTS = 68^\\circ$.",
+     "parallel": [
+      [
+       "O",
+       "R",
+       0.5,
+       1
+      ],
+      [
+       "T",
+       "S",
+       0.5,
+       1
+      ]
+     ],
+     "radii": [
+      "T",
+      "R"
+     ],
+     "arcs": [
+      [
+       "R",
+       "O",
+       "T",
+       "34°",
+       "claim",
+       30
+      ],
+      [
+       "T",
+       "O",
+       "R",
+       "34°",
+       "claim",
+       34
+      ]
+     ],
+     "ref": "(alt. ∠s, OR // TS); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle ORT = \\angle OTR = 34^\\circ",
+      "\\angle OTS = 68^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "zh": "(b) 在等腰 $\\triangle OST$（$OT = OS$）中求扇形圓心角：$\\angle SOT = 180^\\circ - 2(68^\\circ) = 44^\\circ$。",
+     "en": "(b) In isosceles $\\triangle OST$ ($OT = OS$): $\\angle SOT = 180^\\circ - 2(68^\\circ) = 44^\\circ$.",
+     "polygons": [
+      [
+       "O",
+       "S",
+       "T"
+      ]
+     ],
+     "radii": [
+      "T",
+      "S"
+     ],
+     "arcs": [
+      [
+       "O",
+       "S",
+       "T",
+       "44°",
+       "claim",
+       30
+      ]
+     ],
+     "ref": "(base ∠s, isos. △); (∠ sum of △)",
+     "mathLines": [
+      "\\angle OST = 68^\\circ",
+      "\\angle SOT = 44^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+     ]
+    },
+    {
+     "zh": "(b) 計算扇形 $OST$ 周界（兩半徑加弧長）並與 $70\\text{ cm}$ 比較：$50 + \\frac{55}{9}\\pi \\approx 69.2\\text{ cm} < 70\\text{ cm}$。",
+     "en": "(b) Perimeter of sector $OST$ (two radii + arc) is $50 + \\frac{55}{9}\\pi \\approx 69.2\\text{ cm} < 70\\text{ cm}$ (No).",
+     "polygons": [
+      [
+       "O",
+       "S",
+       "T"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "O",
+        "T"
+       ],
+       "text": "25 cm",
+       "id": "OT",
+       "dx": -22,
+       "dy": -6,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "O",
+        "S"
+       ],
+       "text": "25 cm",
+       "id": "OS",
+       "dx": 22,
+       "dy": 8,
+       "colour": "given"
+      }
+     ],
+     "arcMeasures": [
+      {
+       "from": "T",
+       "to": "S",
+       "avoid": "P",
+       "text": "55π/9 cm",
+       "offset": 20,
+       "dy": 6
+      }
+     ],
+     "mathLines": [
+      "25 + 25 + 2\\pi(25)\\cdot\\frac{44^\\circ}{360^\\circ} \\approx 69.2\\text{ cm} < 70\\text{ cm}"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "(a) 34°; (b) ≈ 69.2 cm < 70 cm (No)",
+     "clearAngle": [
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "T",
+     "S",
+     "U",
+     "∠STU"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "Q",
+      "P",
+      "R",
+      "124°",
+      "given",
+      24
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q2: Circle PQRST and sector OST"
+   }
+  },
+  "eph-en09-q11": {
+   "cx": 250,
+   "cy": 195,
+   "r": 85,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "Q": {
+     "at": 28
+    },
+    "P": {
+     "at": 208,
+     "labelOffset": [
+      -10,
+      -10
+     ]
+    },
+    "S": {
+     "at": 208,
+     "r": 2.1,
+     "labelOffset": [
+      -14,
+      8
+     ]
+    },
+    "R": {
+     "at": 269.5579,
+     "labelOffset": [
+      0,
+      16
+     ]
+    }
+   },
+   "segments": [
+    [
+     "Q",
+     "S"
+    ],
+    [
+     "Q",
+     "R"
+    ],
+    [
+     "P",
+     "R"
+    ],
+    [
+     "R",
+     "S"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "(a) 由交錯弓形角定理及公共角 $\\angle S$，得相似三角形：$\\triangle PRS \\sim \\triangle RQS$。",
+     "en": "(a) By angle in the alternate segment ($\\angle PRS = \\angle RQS$) and common $\\angle S$: $\\triangle PRS \\sim \\triangle RQS$.",
+     "polygons": [
+      [
+       "P",
+       "R",
+       "S"
+      ],
+      [
+       "R",
+       "Q",
+       "S"
+      ]
+     ],
+     "arcs": [
+      [
+       "R",
+       "P",
+       "S",
+       "α",
+       "claim",
+       26
+      ],
+      [
+       "Q",
+       "P",
+       "R",
+       "α",
+       "claim",
+       28
+      ],
+      [
+       "S",
+       "P",
+       "R",
+       "β",
+       "accent",
+       34
+      ]
+     ],
+     "ref": "(∠ in alt. segment); (common ∠); (AAA)",
+     "mathLines": [
+      "\\angle PRS = \\angle RQS",
+      "\\triangle PRS \\sim \\triangle RQS"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "zh": "(b)(i) 代入 $PS=90$、$RS=120$，由相似比例求 $QS$ 與直徑 $PQ$：$QS = 160\\text{ cm},\\ PQ = 70\\text{ cm}$。",
+     "en": "(b)(i) Using $\\frac{QS}{120} = \\frac{120}{90}$: $QS = 160\\text{ cm}$, so diameter $PQ = 70\\text{ cm}$.",
+     "segmentLabels": [
+      {
+       "between": [
+        "P",
+        "S"
+       ],
+       "text": "90 cm",
+       "id": "PS",
+       "dx": -10,
+       "dy": -12,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "R",
+        "S"
+       ],
+       "text": "120 cm",
+       "id": "RS",
+       "dx": 4,
+       "dy": 16,
+       "colour": "given"
+      },
+      {
+       "between": [
+        "P",
+        "Q"
+       ],
+       "text": "70 cm",
+       "id": "PQ",
+       "dx": -14,
+       "dy": -16,
+       "colour": "claim"
+      }
+     ],
+     "ref": "(corr. sides, ~ △s)",
+     "mathLines": [
+      "QS = \\frac{120^2}{90} = 160\\text{ cm}",
+      "PQ = 70\\text{ cm},\\ C = 70\\pi\\text{ cm}"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "zh": "(b)(ii) $PQ$ 為直徑得 $\\angle PRQ = 90^\\circ$，且 $PR:RQ = 90:120 = 3:4$：$\\angle PRQ = 90^\\circ,\\ PR:RQ = 3:4$。",
+     "en": "(b)(ii) Diameter $PQ$ gives $\\angle PRQ = 90^\\circ$, and similarity gives $PR:RQ = 3:4$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "R"
+      ]
+     ],
+     "arcs": [
+      [
+       "R",
+       "P",
+       "Q",
+       "90°",
+       "claim",
+       18
+      ]
+     ],
+     "ref": "(∠ in semi-circle); (corr. sides, ~ △s)",
+     "mathLines": [
+      "\\angle PRQ = 90^\\circ",
+      "PR : RQ = 3 : 4"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    },
+    {
+     "zh": "(b)(ii) 由畢氏定理算得 $PR = 42$、$RQ = 56$，周界 $= 168\\text{ cm} < 170\\text{ cm}$：$42 + 56 + 70 = 168\\text{ cm}$。",
+     "en": "(b)(ii) Pythagoras gives $PR = 42\\text{ cm}$, $RQ = 56\\text{ cm}$, so perimeter $= 168\\text{ cm} < 170\\text{ cm}$ (Disagree).",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "R"
+      ]
+     ],
+     "segmentLabels": [
+      {
+       "between": [
+        "P",
+        "R"
+       ],
+       "text": "42 cm",
+       "id": "PR",
+       "dx": -18,
+       "dy": 10,
+       "colour": "claim"
+      },
+      {
+       "between": [
+        "Q",
+        "R"
+       ],
+       "text": "56 cm",
+       "id": "QR",
+       "dx": 22,
+       "dy": 8,
+       "colour": "claim"
+      }
+     ],
+     "ref": "(Pyth. theorem)",
+     "mathLines": [
+      "PR = 42,\\ RQ = 56",
+      "\\text{Perimeter} = 168\\text{ cm} < 170\\text{ cm}"
+     ],
+     "final": true,
+     "answer": "(b)(i) 70π cm; (ii) 168 cm (Disagree)",
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    }
+   ],
+   "goal": [],
+   "givens": {},
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q3: Tangent RS and secant QPS"
+   }
+  },
+  "eph-en09-m9": {
+   "cx": 165,
+   "cy": 205,
+   "r": 118,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      -14,
+      0
+     ]
+    },
+    "D": {
+     "at": 80
+    },
+    "C": {
+     "at": 0,
+     "labelOffset": [
+      12,
+      -10
+     ]
+    },
+    "A": {
+     "at": 310
+    },
+    "B": {
+     "at": 335,
+     "r": 1.81261557
+    },
+    "E": {
+     "cross": [
+      "O",
+      "C",
+      "A",
+      "D"
+     ],
+     "labelOffset": [
+      12,
+      14
+     ]
+    }
+   },
+   "segments": [
+    [
+     "O",
+     "A"
+    ],
+    [
+     "O",
+     "C"
+    ],
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "D"
+    ],
+    [
+     "A",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "$OABC$ 是菱形（$OA // BC$），求圓心角 $\\angle AOC$：$\\angle AOC = 180^\\circ - 130^\\circ = 50^\\circ$。",
+     "en": "Since $OABC$ is a rhombus ($OA // BC$), $\\angle AOC = 180^\\circ - 130^\\circ = 50^\\circ$.",
+     "polygons": [
+      [
+       "O",
+       "A",
+       "B",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "O",
+       "A",
+       "C",
+       "50°",
+       "claim",
+       20,
+       "",
+       [
+        -10,
+        4
+       ]
+      ]
+     ],
+     "ref": "(int. ∠s, OA // BC)",
+     "mathLines": [
+      "\\angle AOC = 180^\\circ - 130^\\circ = 50^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "圓周角等於圓心角一半，加上直線 $BCD$ 鄰角：$\\angle ADC = 25^\\circ,\\ \\angle OCD = 50^\\circ$。",
+     "en": "Half the centre angle gives $\\angle ADC = 25^\\circ$, and straight line $BCD$ gives $\\angle OCD = 50^\\circ$.",
+     "arcs": [
+      [
+       "D",
+       "A",
+       "C",
+       "25°",
+       "claim",
+       36
+      ],
+      [
+       "C",
+       "O",
+       "D",
+       "50°",
+       "claim",
+       26
+      ]
+     ],
+     "ref": "(∠ at centre twice ∠ at ○ᶜᵉ); (adj. ∠s on st. line)",
+     "mathLines": [
+      "\\angle ADC = 25^\\circ",
+      "\\angle OCD = 50^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle CDE$ 用內角和求 $\\angle CED$：$\\angle CED = 180^\\circ - 50^\\circ - 25^\\circ = 105^\\circ$。",
+     "en": "By the angle sum of $\\triangle CDE$: $\\angle CED = 180^\\circ - 50^\\circ - 25^\\circ = 105^\\circ$.",
+     "polygons": [
+      [
+       "C",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "C",
+       "D",
+       "105°",
+       "accent",
+       22
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle CED = 180^\\circ - 50^\\circ - 25^\\circ = 105^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 105°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "C",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "C",
+      "O",
+      "B",
+      "130°",
+      "given",
+      22
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q4: Rhombus OABC and circle ACD"
+   }
+  },
+  "eph-en09-m10": {
+   "cx": 138,
+   "cy": 205,
+   "r": 92,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 226
+    },
+    "D": {
+     "at": 314,
+     "labelOffset": [
+      0,
+      16
+     ]
+    },
+    "C": {
+     "at": 18,
+     "labelOffset": [
+      10,
+      -10
+     ]
+    },
+    "B": {
+     "at": 98
+    },
+    "E": {
+     "cross": [
+      "A",
+      "D",
+      "B",
+      "C"
+     ],
+     "labelOffset": [
+      12,
+      4
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "E"
+    ],
+    [
+     "A",
+     "E"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "設 $\\angle DEC = x$；由 $AC = CE$ 得等腰底角：$\\angle CAD = \\angle CEA = x$。",
+     "en": "Let $\\angle DEC = x$; since $AC = CE$, base angles give $\\angle CAD = \\angle CEA = x$.",
+     "polygons": [
+      [
+       "A",
+       "C",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "x",
+       "claim",
+       36
+      ],
+      [
+       "E",
+       "C",
+       "D",
+       "x",
+       "claim",
+       32
+      ]
+     ],
+     "ref": "(base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle CAD = \\angle CEA = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形得 $\\angle CBD = x$，故 $\\triangle ABE$ 三隻內角均可用 $x$ 表示：$\\angle ABE = 44^\\circ + x$。",
+     "en": "Same segment gives $\\angle CBD = x$, so in $\\triangle ABE$, $\\angle ABE = 44^\\circ + x$.",
+     "circleArcs": [
+      [
+       "C",
+       "D",
+       "A",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "C",
+       "D",
+       "x",
+       "accent",
+       34
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle CBD = x",
+      "\\angle ABE = 44^\\circ + x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle ABE$ 用內角和解出 $x$：$3x + 84^\\circ = 180^\\circ \\implies x = 32^\\circ$。",
+     "en": "By the angle sum of $\\triangle ABE$: $3x + 84^\\circ = 180^\\circ \\implies x = 32^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "C",
+       "D",
+       "32°",
+       "accent",
+       32
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "(40^\\circ+x)+(44^\\circ+x)+x=180^\\circ",
+      "x = 32^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "A: 32°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "C",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "C",
+      1
+     ],
+     [
+      "C",
+      "E",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "B",
+      "A",
+      "D",
+      "44°",
+      "given",
+      28
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "40°",
+      "given",
+      30
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q5: Produced chords meeting at E"
+   }
+  },
+  "eph-en09-m11": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 175
+    },
+    "E": {
+     "at": 77
+    },
+    "D": {
+     "at": 53
+    },
+    "C": {
+     "at": 315
+    },
+    "B": {
+     "at": 245
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "A",
+     "D"
+    ],
+    [
+     "C",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "圓內接四邊形 $ABCD$ 對角互補：$\\angle ADC = 180^\\circ - 110^\\circ = 70^\\circ$。",
+     "en": "Opposite angles of cyclic quad. $ABCD$ are supplementary: $\\angle ADC = 70^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "D",
+       "A",
+       "C",
+       "70°",
+       "claim",
+       26
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle ADC = 180^\\circ - 110^\\circ = 70^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形得 $\\angle DAE = 12^\\circ$，且等弦 $AD = CE$ 給出等角：$\\angle ACD = \\angle CAE = x + 12^\\circ$。",
+     "en": "Same segment gives $\\angle DAE = 12^\\circ$, and equal chords $AD = CE$ give $\\angle ACD = \\angle CAE = x + 12^\\circ$.",
+     "arcs": [
+      [
+       "A",
+       "D",
+       "E",
+       "12°",
+       "claim",
+       40
+      ],
+      [
+       "C",
+       "A",
+       "D",
+       "x+12°",
+       "accent",
+       30
+      ]
+     ],
+     "ref": "(∠s in the same segment); (equal chords, equal angles)",
+     "mathLines": [
+      "\\angle DAE = 12^\\circ",
+      "\\angle ACD = \\angle CAE = x + 12^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle ACD$ 解出 $\\angle CAD = x$：$x + 70^\\circ + (x + 12^\\circ) = 180^\\circ \\implies x = 49^\\circ$。",
+     "en": "In $\\triangle ACD$, solve for $\\angle CAD = x$: $2x + 82^\\circ = 180^\\circ \\implies x = 49^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "C",
+       "D",
+       "49°",
+       "accent",
+       34
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "2x + 82^\\circ = 180^\\circ \\implies \\angle CAD = 49^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "B: 49°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "A",
+     "C",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "D",
+      1
+     ],
+     [
+      "C",
+      "E",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "B",
+      "A",
+      "C",
+      "110°",
+      "given",
+      22
+     ],
+     [
+      "C",
+      "D",
+      "E",
+      "12°",
+      "given",
+      34
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q6: Circle ABCDE with AD = CE"
+   }
+  },
+  "eph-en09-m12": {
+   "cx": 160,
+   "cy": 255,
+   "r": 102,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 207,
+     "labelOffset": [
+      -12,
+      8
+     ]
+    },
+    "B": {
+     "at": 333,
+     "labelOffset": [
+      -4,
+      15
+     ]
+    },
+    "C": {
+     "at": 15,
+     "labelOffset": [
+      13,
+      -4
+     ]
+    },
+    "D": {
+     "at": 57,
+     "labelOffset": [
+      -12,
+      -8
+     ]
+    },
+    "E": {
+     "cross": [
+      "A",
+      "B",
+      "D",
+      "C"
+     ],
+     "labelOffset": [
+      14,
+      6
+     ]
+    },
+    "F": {
+     "cross": [
+      "A",
+      "D",
+      "B",
+      "C"
+     ],
+     "labelOffset": [
+      0,
+      -12
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "E"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "A",
+     "F"
+    ],
+    [
+     "B",
+     "F"
+    ],
+    [
+     "B",
+     "D"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "設 $\\angle DAB = a$；分別在 $\\triangle ABF$ 與 $\\triangle ADE$ 表出對角：$\\angle ABC = 138^\\circ - a,\\ \\angle ADC = 126^\\circ - a$。",
+     "en": "Let $\\angle DAB = a$; in $\\triangle ABF$ and $\\triangle ADE$, $\\angle ABC = 138^\\circ - a$ and $\\angle ADC = 126^\\circ - a$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "F"
+      ],
+      [
+       "A",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "a",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle ABC = 138^\\circ - a",
+      "\\angle ADC = 126^\\circ - a"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形 $ABCD$ 對角互補解得 $a = 42^\\circ$，故 $\\angle ADC = 84^\\circ,\\ \\angle BCD = 138^\\circ$。",
+     "en": "Cyclic quad. $ABCD$ gives $a = 42^\\circ$, so $\\angle ADC = 84^\\circ$ and $\\angle BCD = 138^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "42°",
+       "claim",
+       28
+      ],
+      [
+       "C",
+       "B",
+       "D",
+       "138°",
+       "claim",
+       20
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "a = 42^\\circ",
+      "\\angle ADC = 84^\\circ,\\ \\angle BCD = 138^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    },
+    {
+     "zh": "由 $BC = CD$ 得 $\\angle CDB = 21^\\circ$，相減即求得：$\\angle ADB = 84^\\circ - 21^\\circ = 63^\\circ$。",
+     "en": "$BC = CD$ gives $\\angle CDB = 21^\\circ$, so $\\angle ADB = 84^\\circ - 21^\\circ = 63^\\circ$.",
+     "polygons": [
+      [
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "D",
+       "B",
+       "C",
+       "21°",
+       "claim",
+       32
+      ],
+      [
+       "D",
+       "A",
+       "B",
+       "63°",
+       "accent",
+       26
+      ]
+     ],
+     "ref": "(base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle CDB = 21^\\circ",
+      "\\angle ADB = 63^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "A: 63°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "D",
+     "A",
+     "B",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "B",
+      "C",
+      1
+     ],
+     [
+      "C",
+      "D",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "E",
+      "A",
+      "D",
+      "54°",
+      "given",
+      26
+     ],
+     [
+      "F",
+      "A",
+      "B",
+      "42°",
+      "given",
+      30
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q7: Cyclic quadrilateral ABCD with BC = CD"
+   },
+   "circle": false
+  },
+  "eph-en09-m13": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 148
+    },
+    "B": {
+     "at": 76
+    },
+    "C": {
+     "at": 0
+    },
+    "D": {
+     "at": 300
+    },
+    "E": {
+     "at": 224
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "E"
+    ],
+    [
+     "E",
+     "A"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "E",
+     "C"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "設 $\\angle ACE = x$；由角平分線與 $AB // EC$ 內錯角得：$\\angle ECD = \\angle BAC = x$。",
+     "en": "Let $\\angle ACE = x$; angle bisector and $AB // EC$ give $\\angle ECD = \\angle BAC = x$.",
+     "arcs": [
+      [
+       "C",
+       "A",
+       "E",
+       "x",
+       "claim",
+       44
+      ],
+      [
+       "C",
+       "D",
+       "E",
+       "x",
+       "claim",
+       32
+      ],
+      [
+       "A",
+       "B",
+       "C",
+       "x",
+       "accent",
+       30
+      ]
+     ],
+     "ref": "(alt. ∠s, AB // EC)",
+     "mathLines": [
+      "\\angle ACE = \\angle ECD = \\angle BAC = x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $ABCE$ 與 $ACDE$ 用對角互補列出 $\\angle AEC$：$36^\\circ + x = 150^\\circ - 2x$。",
+     "en": "Cyclic quads $ABCE$ and $ACDE$ give two forms for $\\angle AEC$: $36^\\circ + x = 150^\\circ - 2x$.",
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "C",
+       "144°−x",
+       "claim",
+       20
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle AEC = 36^\\circ + x = 150^\\circ - 2x"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "解得 $x = 38^\\circ$，代回求 $\\angle AEC$：$\\angle AEC = 36^\\circ + 38^\\circ = 74^\\circ$。",
+     "en": "Solve to get $x = 38^\\circ$, then substitute: $\\angle AEC = 36^\\circ + 38^\\circ = 74^\\circ$.",
+     "polygons": [
+      [
+       "A",
+       "C",
+       "D",
+       "E"
+      ]
+     ],
+     "arcs": [
+      [
+       "E",
+       "A",
+       "C",
+       "74°",
+       "accent",
+       28
+      ]
+     ],
+     "mathLines": [
+      "x = 38^\\circ",
+      "\\angle AEC = 74^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "D: 74°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "E",
+     "A",
+     "C",
+     "?"
+    ]
+   ],
+   "givens": {
+    "parallel": [
+     [
+      "A",
+      "B",
+      0.5,
+      1
+     ],
+     [
+      "E",
+      "C",
+      0.5,
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "C",
+      "A",
+      "B",
+      "36°",
+      "given",
+      34
+     ],
+     [
+      "E",
+      "C",
+      "D",
+      "30°",
+      "given",
+      32
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q8: Circle ABCDE with AB // EC"
+   }
+  },
+  "eph-en09-m14": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "labelOffset": [
+      -10,
+      14
+     ]
+    },
+    "D": {
+     "at": 110
+    },
+    "C": {
+     "at": 14
+    },
+    "A": {
+     "at": 174
+    },
+    "B": {
+     "at": 315
+    },
+    "E": {
+     "cross": [
+      "A",
+      "C",
+      "O",
+      "D"
+     ],
+     "labelOffset": [
+      -12,
+      12
+     ]
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "C"
+    ],
+    [
+     "O",
+     "D"
+    ],
+    [
+     "O",
+     "C"
+    ],
+    [
+     "D",
+     "C"
+    ],
+    [
+     "D",
+     "B"
+    ],
+    [
+     "A",
+     "B"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "半徑 $OD = OC$，在等腰 $\\triangle OCD$ 求底角：$\\angle EDC = \\frac{180^\\circ - 96^\\circ}{2} = 42^\\circ$。",
+     "en": "Radii $OD = OC$ make $\\triangle OCD$ isosceles: $\\angle EDC = \\frac{180^\\circ - 96^\\circ}{2} = 42^\\circ$.",
+     "radii": [
+      "D",
+      "C"
+     ],
+     "polygons": [
+      [
+       "O",
+       "C",
+       "D"
+      ]
+     ],
+     "arcs": [
+      [
+       "D",
+       "O",
+       "C",
+       "42°",
+       "claim",
+       28
+      ]
+     ],
+     "ref": "(radii of same circle); (base ∠s, isos. △)",
+     "mathLines": [
+      "\\angle EDC = 42^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "在 $\\triangle DEC$ 用三角形內角和求 $\\angle DCE$：$\\angle DCE = 180^\\circ - 106^\\circ - 42^\\circ = 32^\\circ$。",
+     "en": "By the angle sum of $\\triangle DEC$: $\\angle DCE = 180^\\circ - 106^\\circ - 42^\\circ = 32^\\circ$.",
+     "polygons": [
+      [
+       "D",
+       "E",
+       "C"
+      ]
+     ],
+     "arcs": [
+      [
+       "C",
+       "A",
+       "D",
+       "32°",
+       "claim",
+       30
+      ]
+     ],
+     "ref": "(∠ sum of △)",
+     "mathLines": [
+      "\\angle DCE = 180^\\circ - 106^\\circ - 42^\\circ = 32^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "同弓形內圓周角對着同一條弧 $AD$：$\\angle DBA = \\angle DCA = 32^\\circ$。",
+     "en": "Angles in the same segment on arc $AD$ are equal: $\\angle DBA = \\angle DCA = 32^\\circ$.",
+     "circleArcs": [
+      [
+       "A",
+       "D",
+       "B",
+       "accent"
+      ]
+     ],
+     "arcs": [
+      [
+       "B",
+       "A",
+       "D",
+       "32°",
+       "accent",
+       32
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle DBA = \\angle DCA = 32^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "D: 32°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "B",
+     "A",
+     "D",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "O",
+      "C",
+      "D",
+      "96°",
+      "given",
+      24
+     ],
+     [
+      "E",
+      "C",
+      "D",
+      "106°",
+      "given",
+      24
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "HW Q9: Circle ABCD with centre O"
+   }
+  }
+ },
+ "cards": {
+  "en9-c1": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true
+    },
+    "A": {
+     "at": 215
+    },
+    "B": {
+     "at": 325
+    },
+    "P": {
+     "at": 80
+    }
+   },
+   "segments": [
+    [
+     "O",
+     "A"
+    ],
+    [
+     "O",
+     "B"
+    ],
+    [
+     "P",
+     "A"
+    ],
+    [
+     "P",
+     "B"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "觀察圓周角與圓心角是否對着同一條弧 AB：$\\widehat{AB}$。",
+     "en": "Check that both angles stand on the same arc AB: $\\widehat{AB}$.",
+     "circleArcs": [
+      [
+       "A",
+       "B",
+       "P",
+       "accent"
+      ]
+     ],
+     "mathLines": [
+      "\\text{Same arc } AB"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "P"
+     ]
+    },
+    {
+     "zh": "同弧上的圓心角永遠是圓周角的兩倍：$\\angle AOB = 2\\angle APB = 2x$。",
+     "en": "The angle at the centre is twice the angle at the circumference: $\\angle AOB = 2\\angle APB = 2x$.",
+     "arcs": [
+      [
+       "O",
+       "A",
+       "B",
+       "2x",
+       "claim",
+       28
+      ]
+     ],
+     "circleArcs": [
+      [
+       "A",
+       "B",
+       "P",
+       "accent"
+      ]
+     ],
+     "ref": "(∠ at centre twice ∠ at ○ᶜᵉ)",
+     "mathLines": [
+      "\\angle AOB = 2\\angle APB = 2x"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠AOB = 2∠APB",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "P"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "O",
+     "A",
+     "B",
+     "2x"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "P",
+      "A",
+      "B",
+      "x",
+      "given",
+      28
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Angle at centre twice angle at circumference"
+   }
+  },
+  "en9-c2": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true
+    },
+    "A": {
+     "at": 180
+    },
+    "B": {
+     "at": 0
+    },
+    "P": {
+     "at": 115
+    },
+    "Q": {
+     "at": 62
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "P",
+     "A"
+    ],
+    [
+     "P",
+     "B"
+    ],
+    [
+     "Q",
+     "A"
+    ],
+    [
+     "Q",
+     "B"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "AB 為直徑，半圓上的圓周角必為直角：$\\angle APB = 90^\\circ$。",
+     "en": "AB is a diameter, so the angle in the semi-circle is right: $\\angle APB = 90^\\circ$.",
+     "arcs": [
+      [
+       "P",
+       "A",
+       "B",
+       "90°",
+       "claim",
+       24
+      ]
+     ],
+     "polygons": [
+      [
+       "A",
+       "P",
+       "B"
+      ]
+     ],
+     "ref": "(∠ in semi-circle)",
+     "mathLines": [
+      "\\angle APB = 90^\\circ"
+     ],
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "P",
+      "Q"
+     ]
+    },
+    {
+     "zh": "同弓形內的圓周角對着同一條弧 AB，所以大小相等：$\\angle AQB = \\angle APB = 90^\\circ$。",
+     "en": "Angles in the same segment stand on the same arc AB and are equal: $\\angle AQB = \\angle APB = 90^\\circ$.",
+     "arcs": [
+      [
+       "Q",
+       "A",
+       "B",
+       "90°",
+       "accent",
+       24
+      ]
+     ],
+     "circleArcs": [
+      [
+       "A",
+       "B",
+       "P",
+       "accent"
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle AQB = \\angle APB = 90^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠APB = ∠AQB = 90°",
+     "clearAngle": [
+      "O",
+      "A",
+      "B",
+      "P",
+      "Q"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "P",
+     "A",
+     "B",
+     "?"
+    ]
+   ],
+   "givens": {},
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Angle in semi-circle and angles in the same segment"
+   }
+  },
+  "en9-c3": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 160
+    },
+    "B": {
+     "at": 100
+    },
+    "C": {
+     "at": 40
+    },
+    "D": {
+     "at": 260
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "D",
+     "B"
+    ],
+    [
+     "D",
+     "C"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "兩條相鄰弦 AB 與 BC 等長，對應弧也相等：$AB = BC \\implies \\widehat{AB} = \\widehat{BC}$。",
+     "en": "Equal chords AB and BC subtend equal arcs: $AB = BC \\implies \\widehat{AB} = \\widehat{BC}$.",
+     "circleArcs": [
+      [
+       "A",
+       "B",
+       "D",
+       "accent"
+      ],
+      [
+       "B",
+       "C",
+       "D",
+       "accent"
+      ]
+     ],
+     "ticks": [
+      [
+       "A",
+       "B",
+       1
+      ],
+      [
+       "B",
+       "C",
+       1
+      ]
+     ],
+     "ref": "(equal chords, equal arcs)",
+     "mathLines": [
+      "AB = BC \\implies \\widehat{AB} = \\widehat{BC}"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    },
+    {
+     "zh": "等弦所對的圓周角相等：$\\angle BDC = \\angle ADB = 30^\\circ$。",
+     "en": "Equal chords subtend equal angles at the circumference: $\\angle BDC = \\angle ADB = 30^\\circ$.",
+     "arcs": [
+      [
+       "D",
+       "B",
+       "C",
+       "30°",
+       "claim",
+       34
+      ]
+     ],
+     "ref": "(equal chords, equal angles)",
+     "mathLines": [
+      "\\angle BDC = \\angle ADB = 30^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠BDC = 30°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "D",
+     "B",
+     "C",
+     "?"
+    ]
+   ],
+   "givens": {
+    "ticks": [
+     [
+      "A",
+      "B",
+      1
+     ],
+     [
+      "B",
+      "C",
+      1
+     ]
+    ],
+    "arcs": [
+     [
+      "D",
+      "A",
+      "B",
+      "30°",
+      "given",
+      34
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Equal chords and equal angles"
+   }
+  },
+  "en9-c4": {
+   "cx": 195,
+   "cy": 200,
+   "r": 125,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "A": {
+     "at": 140
+    },
+    "B": {
+     "at": 55
+    },
+    "C": {
+     "at": 335
+    },
+    "D": {
+     "at": 215
+    },
+    "E": {
+     "extend": [
+      "D",
+      "C"
+     ],
+     "k": 0.55
+    }
+   },
+   "segments": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "D"
+    ],
+    [
+     "D",
+     "A"
+    ],
+    [
+     "C",
+     "E"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "圓內接四邊形對角互補：$\\angle BCD = 180^\\circ - 105^\\circ = 75^\\circ$。",
+     "en": "Opposite angles of a cyclic quadrilateral are supplementary: $\\angle BCD = 180^\\circ - 105^\\circ = 75^\\circ$.",
+     "arcs": [
+      [
+       "C",
+       "B",
+       "D",
+       "75°",
+       "claim",
+       26
+      ]
+     ],
+     "polygons": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ]
+     ],
+     "ref": "(opp. ∠s, cyclic quad.)",
+     "mathLines": [
+      "\\angle BCD = 180^\\circ - 105^\\circ = 75^\\circ"
+     ],
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    {
+     "zh": "圓內接四邊形外角等於內對角：$\\angle BCE = \\angle BAD = 105^\\circ$。",
+     "en": "An exterior angle of a cyclic quad. equals the interior opposite angle: $\\angle BCE = \\angle BAD = 105^\\circ$.",
+     "arcs": [
+      [
+       "C",
+       "B",
+       "E",
+       "105°",
+       "accent",
+       28
+      ]
+     ],
+     "ref": "(ext. ∠, cyclic quad.)",
+     "mathLines": [
+      "\\angle BCE = \\angle BAD = 105^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠BCD = 75°, ∠BCE = 105°",
+     "clearAngle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "C",
+     "B",
+     "D",
+     "?"
+    ],
+    [
+     "C",
+     "B",
+     "E",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "A",
+      "D",
+      "B",
+      "105°",
+      "given",
+      26
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Cyclic quadrilateral properties"
+   }
+  },
+  "en9-c5": {
+   "cx": 210,
+   "cy": 200,
+   "r": 135,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "P": {
+     "at": 165
+    },
+    "Q": {
+     "at": 55
+    },
+    "R": {
+     "at": 335
+    },
+    "S": {
+     "at": 210
+    },
+    "T": {
+     "cross": [
+      "P",
+      "R",
+      "Q",
+      "S"
+     ]
+    }
+   },
+   "segments": [
+    [
+     "P",
+     "Q"
+    ],
+    [
+     "R",
+     "S"
+    ],
+    [
+     "P",
+     "R"
+    ],
+    [
+     "Q",
+     "S"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "兩對同弓形圓周角分別相等：$\\angle QPT = \\angle RST$，$\\angle PQT = \\angle SRT$。",
+     "en": "Two pairs of circumference angles stand on the same arcs: $\\angle QPT = \\angle RST,\\ \\angle PQT = \\angle SRT$.",
+     "arcs": [
+      [
+       "P",
+       "Q",
+       "T",
+       "α",
+       "claim",
+       26
+      ],
+      [
+       "S",
+       "R",
+       "T",
+       "α",
+       "claim",
+       26
+      ],
+      [
+       "Q",
+       "P",
+       "T",
+       "β",
+       "accent",
+       26
+      ],
+      [
+       "R",
+       "S",
+       "T",
+       "β",
+       "accent",
+       26
+      ]
+     ],
+     "ref": "(∠s in the same segment)",
+     "mathLines": [
+      "\\angle QPT = \\angle RST",
+      "\\angle PQT = \\angle SRT"
+     ],
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    },
+    {
+     "zh": "配對頂角 $\\angle PTQ = \\angle STR$，得 AAA 相似：$\\triangle PQT \\sim \\triangle SRT$。",
+     "en": "With vertically opposite angles at T, AAA similarity gives $\\triangle PQT \\sim \\triangle SRT$.",
+     "polygons": [
+      [
+       "P",
+       "Q",
+       "T"
+      ],
+      [
+       "S",
+       "R",
+       "T"
+      ]
+     ],
+     "arcs": [
+      [
+       "T",
+       "P",
+       "Q",
+       "γ",
+       "given",
+       22
+      ],
+      [
+       "T",
+       "S",
+       "R",
+       "γ",
+       "given",
+       22
+      ]
+     ],
+     "ref": "(vert. opp. ∠s); (AAA)",
+     "mathLines": [
+      "\\triangle PQT \\sim \\triangle SRT"
+     ],
+     "final": true,
+     "answer": "△PQT ~ △SRT (AAA)",
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T"
+     ]
+    }
+   ],
+   "goal": [],
+   "givens": {},
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Similar triangles from intersecting chords"
+   }
+  },
+  "en9-c6": {
+   "cx": 250,
+   "cy": 195,
+   "r": 85,
+   "points": {
+    "O": {
+     "centre": true,
+     "hidden": true
+    },
+    "Q": {
+     "at": 28
+    },
+    "P": {
+     "at": 208
+    },
+    "S": {
+     "at": 208,
+     "r": 2.05
+    },
+    "R": {
+     "at": 269.18
+    }
+   },
+   "segments": [
+    [
+     "P",
+     "Q"
+    ],
+    [
+     "Q",
+     "R"
+    ],
+    [
+     "P",
+     "R"
+    ],
+    [
+     "Q",
+     "S"
+    ],
+    [
+     "R",
+     "S"
+    ]
+   ],
+   "steps": [
+    {
+     "zh": "弦 $PR$ 將圓分成兩側，切線角 $\\angle PRS$ 對着另一側弓形的圓周角 $\\angle RQS$：$\\angle RQS = \\angle PRS = 40^\\circ$。",
+     "en": "Chord $PR$ separates the circle; the tangent–chord angle equals the angle in the alternate segment: $\\angle RQS = \\angle PRS = 40^\\circ$.",
+     "arcs": [
+      [
+       "Q",
+       "P",
+       "R",
+       "40°",
+       "claim",
+       28
+      ]
+     ],
+     "rays": [
+      [
+       "P",
+       "R",
+       "accent"
+      ],
+      [
+       "R",
+       "S",
+       "given"
+      ],
+      [
+       "Q",
+       "P",
+       "claim"
+      ],
+      [
+       "Q",
+       "R",
+       "claim"
+      ]
+     ],
+     "ref": "(∠ in alt. segment)",
+     "mathLines": [
+      "\\angle RQS = \\angle PRS = 40^\\circ"
+     ],
+     "final": true,
+     "clearGoal": true,
+     "answer": "∠RQS = ∠PRS",
+     "clearAngle": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ]
+    }
+   ],
+   "goal": [
+    [
+     "Q",
+     "P",
+     "R",
+     "?"
+    ]
+   ],
+   "givens": {
+    "arcs": [
+     [
+      "R",
+      "P",
+      "S",
+      "40°",
+      "given",
+      26
+     ]
+    ]
+   },
+   "layout": "side-by-side",
+   "readable": true,
+   "hideSolvedGoals": true,
+   "intro": {
+    "zh": "先看原圖的已知條件與所求目標，按「下一步」逐層高亮圖形並追蹤推理。",
+    "en": "Study the givens and target in the figure, then press Next step to follow the visual proof."
+   },
+   "label": {
+    "en": "Angle in the alternate segment"
+   }
+  }
+ }
+}
